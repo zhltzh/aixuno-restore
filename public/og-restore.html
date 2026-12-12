@@ -30,9 +30,18 @@
   .before-after { position:absolute; right:56px; top:132px; width:400px; height:330px; }
   .photo { position:absolute; border-radius:18px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,.4);
     border:5px solid rgba(255,255,255,.92); }
-  .photo img { display:block; width:100%; height:100%; object-fit:cover; }
-  .photo.before { width:230px; height:158px; left:0; top:40px; transform:rotate(-7deg); }
-  .photo.after { width:250px; height:172px; left:130px; top:104px; transform:rotate(4deg); }
+  .photo.before { width:230px; height:158px; left:0; top:40px; transform:rotate(-7deg);
+    background:
+      radial-gradient(circle at 30% 25%, rgba(255,255,255,.35), transparent 55%),
+      linear-gradient(160deg,#e3d0a8 0%,#cdb289 45%,#a98d5f 100%); }
+  .photo.before::after { content:""; position:absolute; inset:0;
+    background:radial-gradient(circle at 75% 80%, rgba(90,62,28,.45), transparent 60%); }
+  .photo.after { width:250px; height:172px; left:130px; top:104px; transform:rotate(4deg);
+    background:
+      radial-gradient(circle at 68% 28%, rgba(255,255,255,.85), transparent 50%),
+      linear-gradient(150deg,#f8faff 0%,#dbe6ff 55%,#c3d4f7 100%); }
+  .photo.after::after { content:""; position:absolute; inset:0;
+    background:radial-gradient(circle at 22% 70%, rgba(120,150,220,.30), transparent 55%); }
   .tag { position:absolute; font-size:13px; font-weight:800; color:#fff; background:rgba(17,24,39,.72);
     border-radius:999px; padding:5px 14px; letter-spacing:.04em; }
   .tag.b { left:18px; top:150px; transform:rotate(-7deg); }
@@ -43,7 +52,7 @@
     border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:9px 22px; }
   .domain { font-size:21px; font-weight:700; color:#c7d2fe; }
 </style>
-</head>
+  </head>
 <body>
   <div class="grid"></div>
   <div class="glow1"></div>
@@ -56,26 +65,25 @@
   </div>
 
   <div class="main">
-    <p class="eyebrow">FREE 路 NO SIGN-UP 路 AI POWERED</p>
-    <h1>鑰佺収鐗囦慨澶?br>鍏嶈垂鍦ㄧ嚎瀹屾垚</h1>
-    <p class="sub">瑜壊銆佹硾榛勩€佸垝鐥曘€佹ā绯娾€斺€?br>鏈湴鍗虫椂淇锛孉I 娣卞害澧炲己</p>
+    <p class="eyebrow">FREE · NO SIGN-UP · AI POWERED</p>
+    <h1>老照片修复<br>免费在线完成</h1>
+    <p class="sub">褪色、泛黄、划痕、模糊——<br>本地即时修复，AI 深度增强</p>
   </div>
 
   <div class="before-after">
-    <div class="photo before"><img src="file:///D:/鐪熺殑娓告垙/aixuno-restore/public/examples/example-1-before.jpg"></div>
-    <div class="photo after"><img src="file:///D:/鐪熺殑娓告垙/aixuno-restore/public/examples/example-1-after.jpg"></div>
+    <div class="photo before"></div>
+    <div class="photo after"></div>
     <span class="tag b">BEFORE</span>
     <span class="tag a">AFTER</span>
   </div>
 
   <div class="foot">
     <div class="chips">
-      <span class="chip">鍏嶈垂浣跨敤</span>
-      <span class="chip">鏃犻渶娉ㄥ唽</span>
-      <span class="chip">AI 浜鸿劯澧炲己 路 瓒呭垎</span>
+      <span class="chip">免费使用</span>
+      <span class="chip">无需注册</span>
+      <span class="chip">AI 人脸增强 · 超分</span>
     </div>
     <span class="domain">restore.aixuno.com</span>
   </div>
 </body>
 </html>
-
