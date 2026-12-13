@@ -10,12 +10,12 @@ Free online old photo restoration. Local browser fixes (fade correction, sharpen
 - Privacy: https://restore.aixuno.com/privacy.html
 
 ## Aixuno tool ecosystem
-- Markdown conversion: https://aixuno.com/
+- Markdown conversion: https://md.aixuno.com/
 - Image tools: https://image.aixuno.com/
 - File compression: https://compress.aixuno.com/
 - PDF tools: https://pdf.aixuno.com/
 - AI background removal: https://bg.aixuno.com/
 - Document scanner: https://scan.aixuno.com/
-- ID photo maker: https://idphoto.aixuno.com/
+- ID photo maker: https://aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
