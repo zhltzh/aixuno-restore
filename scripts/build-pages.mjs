@@ -18,6 +18,11 @@ const SUPPORT = [
       desc: 'Aixuno 老照片修复是免费在线照片修复工具，支持浏览器本地修复与 AI 深度修复。',
       body: `<p>Aixuno 老照片修复帮助你让旧照片重获新生。褪色、泛黄的扫描件、轻度划痕与颗粒噪点，都可以在浏览器里几秒内改善。</p><h2>本地优先，需要时再用 AI</h2><p>即时修复使用 Canvas 在本地完成，不上传任何内容。当照片需要更多帮助时，AI 增强会在服务器上运行开源模型——GFPGAN 人脸增强与 Real-ESRGAN 2–4 倍超分，上传与结果均在 24 小时内删除。</p><h2>Aixuno 工具家族</h2><p>Aixuno 提供免费、注重隐私的浏览器工具：Markdown 转换、图片工具、文件压缩、PDF 工具、AI 抠图、文档扫描、老照片修复与视频去水印。</p>`,
     },
+    ko: {
+      title: 'Aixuno Restore 소개',
+      desc: 'Aixuno Restore는 브라우저 로컬 보정과 AI 딥 복원을 지원하는 무료 온라인 옛날사진 복원 도구입니다.',
+      body: `<p>Aixuno Restore는 바랜 옛날 사진에 생기를 되살려 드립니다. 변색된 인화지, 누렇게 바랜 스캔본, 가벼운 흠집과 입자까지 몇 초 만에 브라우저에서 개선할 수 있습니다.</p><h2>로컬 우선, 필요할 때 AI</h2><p>빠른 보정은 Canvas 처리로 어떤 것도 기기를 벗어나지 않습니다. 사진이 더 큰 도움이 필요할 때는 AI 향상이 서버에서 오픈소스 모델 — 얼굴 보정용 GFPGAN, 2배–4배 업스케일링용 Real-ESRGAN — 을 실행하며, 업로드 파일과 결과물은 24시간 이내에 삭제됩니다.</p><h2>Aixuno 도구 가족</h2><p>Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 만듭니다: 마크다운 변환, 이미지 도구, 파일 압축, PDF 도구, AI 배경 제거, 문서 스캔, 옛날사진 복원, 영상 워터마크 제거.</p>`,
+    },
   },
   {
     slug: 'contact',
@@ -31,18 +36,28 @@ const SUPPORT = [
       desc: '联系 Aixuno 老照片修复团队，反馈问题或提出建议。',
       body: `<p>我们会阅读每一条消息，通常在几天内回复。</p><h2>邮箱</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>问题反馈</h2><p>发现 bug 或有功能建议？请告诉我们你使用的浏览器，并尽量附上示例图片（请勿发送私密家庭照片）。</p>`,
     },
+    ko: {
+      title: '문의하기',
+      desc: 'Aixuno Restore 팀에 궁금한 점, 피드백 또는 제안을 보내주세요.',
+      body: `<p>보내주신 모든 메시지를 확인하며, 보통 며칠 이내에 답변드립니다.</p><h2>이메일</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>피드백</h2><p>버그를 발견하셨거나 기능 제안이 있으신가요? 사용하신 브라우저를 알려주시고, 가능하다면 예시 이미지를 함께 첨부해 주세요(사적인 가족 사진은 보내지 말아 주세요).</p>`,
+    },
   },
   {
     slug: 'changelog',
     en: {
       title: 'Changelog',
       desc: 'Release history of Aixuno Restore.',
-      body: `<h2>v1.0.0 — 2026-11-17</h2><ul><li>Initial release: local fade correction, sharpening and scratch smoothing.</li><li>AI Enhance with GFPGAN face enhancement and Real-ESRGAN upscaling.</li><li>Before/after comparison slider and PNG download.</li><li>English and Chinese versions, guides, FAQ and full policy pages.</li></ul>`,
+      body: `<h2>v1.1.0 — 2026-11-26</h2><ul><li>Korean version added: full site, guides and policy pages.</li></ul><h2>v1.0.0 — 2026-11-17</h2><ul><li>Initial release: local fade correction, sharpening and scratch smoothing.</li><li>AI Enhance with GFPGAN face enhancement and Real-ESRGAN upscaling.</li><li>Before/after comparison slider and PNG download.</li><li>English and Chinese versions, guides, FAQ and full policy pages.</li></ul>`,
     },
     zh: {
       title: '更新日志',
       desc: 'Aixuno 老照片修复的版本记录。',
-      body: `<h2>v1.0.0 — 2026-11-17</h2><ul><li>首次发布：本地褪色校正、锐化与划痕平滑。</li><li>AI 增强：GFPGAN 人脸增强与 Real-ESRGAN 超分。</li><li>前后对比滑块与 PNG 下载。</li><li>中英文版本、修复教程、FAQ 与完整政策页面。</li></ul>`,
+      body: `<h2>v1.1.0 — 2026-11-26</h2><ul><li>新增韩语版本：全站页面、教程与政策页。</li></ul><h2>v1.0.0 — 2026-11-17</h2><ul><li>首次发布：本地褪色校正、锐化与划痕平滑。</li><li>AI 增强：GFPGAN 人脸增强与 Real-ESRGAN 超分。</li><li>前后对比滑块与 PNG 下载。</li><li>中英文版本、修复教程、FAQ 与完整政策页面。</li></ul>`,
+    },
+    ko: {
+      title: '업데이트 내역',
+      desc: 'Aixuno Restore 출시 이력입니다.',
+      body: `<h2>v1.1.0 — 2026년 11월 26일</h2><ul><li>한국어 버전 추가: 전체 페이지, 복원 가이드, 정책 페이지.</li></ul><h2>v1.0.0 — 2026년 11월 17일</h2><ul><li>첫 출시: 로컬 변색 보정, 선명도 강화, 흠집 완화.</li><li>AI 향상: GFPGAN 얼굴 보정 및 Real-ESRGAN 업스케일링.</li><li>비포/애프터 비교 슬라이더와 PNG 다운로드.</li><li>영어·중국어 버전, 복원 가이드, FAQ, 전체 정책 페이지.</li></ul>`,
     },
   },
   {
@@ -57,6 +72,11 @@ const SUPPORT = [
       desc: 'Aixuno 老照片修复如何处理你的照片：本地修复不离开设备，云端任务 24 小时内删除。',
       body: `<p class="updated">最后更新：2026-11-17</p><h2>本地工具——数据不离开你的设备</h2><p>照片即时修复完全在浏览器中完成，图片不会被上传，关闭页面即全部丢弃。</p><h2>云端工具——临时处理</h2><ul><li>你上传的文件只用于完成你请求的任务。</li><li>上传文件与结果都会在 24 小时内自动删除。</li><li>无需注册账号，我们不出售或共享你的文件。</li><li>AI 修复仅将照片发送给处理服务，用于生成修复后的图像。</li></ul><h2>我们存储什么</h2><p>只保存完成任务所需的文件与任务状态记录，两者都会在 24 小时内删除。语言偏好只保存在你的浏览器本地。</p><h2>有疑问？</h2><p>如对本政策有任何疑问，请联系 privacy@aixuno.com。</p>`,
     },
+    ko: {
+      title: '개인정보처리방침',
+      desc: 'Aixuno Restore가 사진을 처리하는 방식: 로컬 보정은 기기를 벗어나지 않으며, 클라우드 작업은 24시간 이내에 삭제됩니다.',
+      body: `<p class="updated">최종 업데이트: 2026년 11월 17일</p><h2>로컬 도구 — 어떤 것도 기기를 벗어나지 않습니다</h2><p>빠른 사진 보정은 브라우저에서 전적으로 처리됩니다. 이미지는 업로드되지 않으며, 탭을 닫으면 모두 사라집니다.</p><h2>클라우드 도구 — 임시 처리</h2><ul><li>업로드하신 파일은 요청하신 작업을 수행하기 위해서만 보관됩니다.</li><li>업로드 파일과 결과물은 24시간 이내에 자동 삭제됩니다.</li><li>계정 가입이 필요 없으며, 파일을 판매하거나 제3자와 공유하지 않습니다.</li><li>AI 복원은 복원 이미지를 만들기 위해서만 사진을 처리 서버로 전송합니다.</li></ul><h2>보관하는 항목</h2><p>작업 수행에 필요한 파일과 작업 상태 기록만 보관하며, 둘 다 24시간 이내에 삭제됩니다. 언어 설정은 브라우저에만 저장됩니다.</p><h2>궁금한 점이 있으신가요?</h2><p>본 방침에 대한 문의는 privacy@aixuno.com으로 보내주세요.</p>`,
+    },
   },
   {
     slug: 'terms',
@@ -70,6 +90,11 @@ const SUPPORT = [
       desc: 'Aixuno 老照片修复的使用条款。',
       body: `<p class="updated">最后更新：2026-11-17</p><h2>服务内容</h2><p>Aixuno 老照片修复提供免费在线照片修复，包括浏览器本地处理与可选的云端 AI 增强。服务按"现状"提供，不作任何形式的保证。</p><h2>可接受使用</h2><p>你承诺只上传自己拥有或有权编辑的照片，不得将本服务用于违法、侵权或有害内容。</p><h2>公平使用</h2><p>为保证免费服务对所有人可用，我们可能设置合理的每日配额或文件大小限制。</p><h2>责任限制</h2><p>我们不对间接损失、数据丢失或修复效果不满意承担责任。请始终保留原始照片的副本。</p>`,
     },
+    ko: {
+      title: '서비스 이용약관',
+      desc: 'Aixuno Restore 이용약관입니다.',
+      body: `<p class="updated">최종 업데이트: 2026년 11월 17일</p><h2>서비스</h2><p>Aixuno Restore는 브라우저 로컬 처리와 선택적 클라우드 AI 향상을 포함한 무료 온라인 사진 복원을 제공합니다. 서비스는 어떠한 보증도 없이 "있는 그대로" 제공됩니다.</p><h2>이용 준수</h2><p>본인이 소유하거나 편집할 권리가 있는 사진만 업로드하셔야 하며, 불법적이거나 권리를 침해하거나 유해한 목적으로 서비스를 사용해서는 안 됩니다.</p><h2>공정 이용</h2><p>무료 서비스를 모두에게 지속적으로 제공하기 위해 합리적인 일일 사용량이나 파일 크기 제한을 적용할 수 있습니다.</p><h2>책임 제한</h2><p>간접 손해, 데이터 손실, 복원 결과에 대한 불만에 대해서는 책임을 지지 않습니다. 원본 사진은 항상 별도로 보관해 주세요.</p>`,
+    },
   },
   {
     slug: 'disclaimer',
@@ -82,6 +107,11 @@ const SUPPORT = [
       title: '免责声明',
       desc: 'Aixuno 老照片修复关于修复效果与版权责任的声明。',
       body: `<h2>修复效果</h2><p>照片修复是自动化过程，效果因图片质量而异，我们不保证任何照片都能达到特定标准。轻度划痕、颗粒与褪色效果最佳；撕裂或严重破损的照片需要人工修图。</p><h2>你的责任</h2><p>你需对上传的照片负责，并确保拥有编辑它们的权利。请勿上传侵犯第三方版权、隐私或其他权利的内容。</p><h2>非专业建议</h2><p>本站内容不构成专业的档案保存或修复建议。</p>`,
+    },
+    ko: {
+      title: '면책조항',
+      desc: 'Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입니다.',
+      body: `<h2>복원 결과</h2><p>사진 복원은 자동화된 과정입니다. 결과는 이미지 품질에 따라 달라지며, 특정 기준까지 복원됨을 보장하지 않습니다. 가벼운 흠집, 입자, 변색에 가장 효과적이며, 찢어지거나 크게 손상된 사진은 수작업 보정이 필요합니다.</p><h2>이용자 책임</h2><p>업로드하는 사진과 그 편집 권리에 대한 책임은 이용자에게 있습니다. 제3자의 저작권, 프라이버시 또는 기타 권리를 침해하는 콘텐츠는 업로드하지 말아 주세요.</p><h2>전문적 조언이 아닙니다</h2><p>본 사이트의 내용은 전문적인 아카이빙이나 보존 처리에 대한 조언이 아닙니다.</p>`,
     },
   },
 ];
@@ -99,6 +129,11 @@ const GUIDES = [
       desc: '泛黄、发白家庭老照片的实操修复流程：扫描、校正、锐化与放大。',
       body: `<p>家庭老照片通常有三种问题：纸张泛黄、对比度发白、颗粒变多。好消息是，这三类问题都很适合自动化校正。</p><h2>1. 获得清晰的数字副本</h2><p>有条件就用 300 dpi 以上扫描。没有扫描仪时，用手机在明亮、均匀、无直射光的环境下翻拍也可以，避免闪光灯和阴影。</p><h2>2. 先用本地修复</h2><p>把照片上传到 Aixuno 老照片修复。褪色校正通过灰世界白平衡去除黄色色偏，自动色阶把直方图拉回到完整对比度。对大多数照片来说，这一步就有明显改善。</p><h2>3. 适度锐化</h2><p>锐化保持适中，过度锐化会在人脸边缘产生光晕，并让颗粒更明显。扫描件噪点较多时，先开启划痕与噪点去除，再锐化。</p><h2>4. 人脸与小尺寸照片用 AI</h2><p>人脸模糊或原图尺寸较小时，点击 AI 增强。GFPGAN 重建面部细节，Real-ESRGAN 放大 2–4 倍，让照片可以再次冲印。</p><h2>5. 保存与归档</h2><p>下载 PNG，保留原始扫描件不动，两者一起保存。未来的工具只会更好。</p>`,
     },
+    ko: {
+      title: '바랜 가족사진 온라인 복원 방법',
+      desc: '변색되고 흐려진 옛날 가족사진을 위한 실전 복원 워크플로: 스캔, 보정, 선명화, 업스케일.',
+      body: `<p>옛날 가족 인화지는 보통 세 가지 문제를 겪습니다. 종이가 누렇게 변하고, 대비가 빠지고, 입자가 생깁니다. 다행히 세 가지 모두 자동 보정에 잘 반응합니다.</p><h2>1. 좋은 디지털 사본 만들기</h2><p>가능하면 300 dpi 이상으로 스캔하세요. 스캐너가 없다면 밝고 고른 간접광 아래에서 휴대폰으로 촬영해도 좋습니다. 플래시와 그림자는 피하세요.</p><h2>2. 로컬 보정으로 시작하기</h2><p>사진을 Aixuno Restore에 업로드하세요. 변색 보정은 그레이월드 화이트밸런스로 누런 색조를 제거하고, 자동 레벨이 히스토그램을 원래의 대비로 되돌립니다. 대부분의 인화지는 이 단계만으로도 눈에 띄게 개선됩니다.</p><h2>3. 선명화는 조심스럽게</h2><p>선명도 강화는 적당히 유지하세요. 과하면 얼굴 주변에 헤일로가 생기고 입자가 더 도드라집니다. 스캔본에 노이즈가 많다면 먼저 흠집·입자 제거를 켠 뒤 선명화하세요.</p><h2>4. 얼굴과 작은 사진은 AI로</h2><p>얼굴이 흐릿하거나 원본이 작을 때 AI 향상을 클릭하세요. GFPGAN이 얼굴 디테일을 재구성하고 Real-ESRGAN이 2배–4배 업스케일해 다시 인화할 수 있게 합니다.</p><h2>5. 저장과 아카이빙</h2><p>PNG를 다운로드하고, 원본 스캔본은 그대로 보존한 채 둘 다 저장하세요. 앞으로 나올 도구는 더 좋아질 겁니다.</p>`,
+    },
   },
   {
     slug: 'scratch-and-dust-repair',
@@ -111,6 +146,11 @@ const GUIDES = [
       title: '修复老照片的划痕、灰尘与颗粒',
       desc: '什么时候中值平滑足够，什么时候值得等待 AI 修复。',
       body: `<p>划痕和灰尘通常表现为细亮线或暗线，颗粒则像均匀的斑点。它们的处理方式略有不同。</p><h2>本地工具如何帮忙</h2><p>划痕与噪点滑块使用 3×3 中值滤波：每个像素被邻域的中值替换，可以去除孤立斑点，同时比模糊更好地保留真实边缘。强度会与原图混合，保留更多细节。</p><h2>少量使用</h2><p>从较低数值开始，拖动前后对比滑块检查。中值滤波过度会让皮肤有塑料感，并抹掉头发、织物纹理等细节。</p><h2>什么时候改用 AI</h2><p>穿过人脸的深划痕、大面积污渍或裂纹需要内容感知重建。AI 增强中的 GFPGAN 能重建简单滤镜无法恢复的面部特征。</p><h2>下次扫描前的预防</h2><p>扫描前用干净、干燥、柔软的布擦拭照片，并清洁扫描仪玻璃。物理除尘永远比数字除尘更好。</p>`,
+    },
+    ko: {
+      title: '옛날 사진의 흠집·먼지·입자 복원하기',
+      desc: '미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우.',
+      body: `<p>흠집과 먼지는 가늘고 밝거나 어두운 선으로 나타나고, 입자는 고른 반점처럼 보입니다. 처리 방식은 조금 다릅니다.</p><h2>로컬 도구의 원리</h2><p>흠집·입자 슬라이더는 3×3 미디언 필터를 적용합니다. 각 픽셀이 주변 픽셀의 중앙값으로 대체되어, 블러보다 실제 윤곽을 덜 흐리면서 고립된 반점을 제거합니다. 강도는 원본과 혼합되어 디테일을 지킵니다.</p><h2>아껴서 사용하기</h2><p>낮은 값에서 시작해 비포/애프터 슬라이더로 확인하세요. 미디언 필터를 과하게 적용하면 피부가 플라스틱처럼 보이고, 머리카락이나 직물 결 같은 섬세한 디테일이 지워질 수 있습니다.</p><h2>AI를 선택해야 할 때</h2><p>얼굴을 가로지르는 깊은 흠집, 넓은 얼룩, 균열은 콘텐츠 인식 재구성이 필요합니다. AI 향상의 GFPGAN은 단순 필터로는 되살릴 수 없는 얼굴 특징을 재구성합니다.</p><h2>다음 스캔을 위한 예방</h2><p>스캔 전에 깨끗하고 마른 부드러운 천으로 인화지를 닦고, 스캐너 유리도 깨끗이 닦으세요. 물리적인 먼지 제거가 디지털 제거보다 항상 낫습니다.</p>`,
     },
   },
   {
@@ -125,6 +165,11 @@ const GUIDES = [
       desc: '对比本地浏览器修复与 AI 增强在速度、隐私与修复质量上的差异。',
       body: `<p>Aixuno 老照片修复特意提供两种引擎：即时的本地修复与更重的 AI 增强。选对工具既省时间又保护隐私。</p><h2>速度</h2><p>本地修复几乎即时完成，即使是大图。AI 增强通常需要 10–60 秒，因为模型使用 CPU 推理。</p><h2>隐私</h2><p>本地处理不上传任何内容，适合敏感的家庭照片。AI 增强只上传一次，上传与结果均在 24 小时内删除。</p><h2>各自擅长什么</h2><p>本地：泛黄、褪色、对比度低、轻度颗粒、轻微模糊。AI：面部细节重建、2–4 倍超分、更深的损伤。</p><h2>实用原则</h2><p>先用本地修复并查看前后对比。如果人脸细节仍然不足，或照片太小无法使用，再对该照片运行 AI 增强。</p>`,
     },
+    ko: {
+      title: 'AI 복원 vs 로컬 보정, 무엇을 써야 할까요?',
+      desc: '로컬 브라우저 보정과 AI 향상의 속도·프라이버시·복원 품질을 비교합니다.',
+      body: `<p>Aixuno Restore는 의도적으로 두 가지 엔진을 제공합니다. 즉시 결과를 내는 로컬 보정과 더 깊이 들어가는 AI 향상입니다. 상황에 맞게 고르면 시간도 아끼고 프라이버시도 지킬 수 있습니다.</p><h2>속도</h2><p>로컬 보정은 큰 사진에서도 거의 즉시 끝납니다. AI 향상은 모델이 CPU에서 실행되기 때문에 보통 10–60초 걸립니다.</p><h2>프라이버시</h2><p>로컬 처리는 아무것도 업로드하지 않아 민감한 가족사진에 가장 적합합니다. AI 향상은 한 번만 업로드되며, 업로드 파일과 결과 모두 24시간 이내에 삭제됩니다.</p><h2>각각 잘하는 일</h2><p>로컬: 변색, 누렇게 바램, 낮은 대비, 가벼운 입자, 살짝 흐릿함. AI: 얼굴 디테일 재구성, 2배–4배 업스케일, 더 깊은 손상.</p><h2>실전 요령</h2><p>먼저 로컬 보정을 적용하고 비포/애프터 슬라이더로 확인하세요. 얼굴 디테일이 여전히 부족하거나 사진이 너무 작아 쓰기 어렵다면, 그 사진에만 AI 향상을 사용하세요.</p>`,
+    },
   },
   {
     slug: 'phone-photo-restore-tips',
@@ -138,38 +183,41 @@ const GUIDES = [
       desc: '如何用手机翻拍老照片，让后续修复事半功倍。',
       body: `<p>数字副本的质量决定了后续修复的上限。几个小习惯能带来很大差别。</p><h2>使用均匀、间接的光线</h2><p>窗边的自然光最理想。避免直射阳光、闪光灯和混合光源，它们会产生难以校正的反光与色偏。</p><h2>垂直向下拍摄</h2><p>让手机与照片保持平行。倾斜拍摄会拉伸画面，并降低一侧的有效分辨率。</p><h2>画面填满，但不要裁进照片</h2><p>在照片四周留一点边距。之后可以再裁剪，但未拍到的细节无法找回。</p><h2>保持照片平整</h2><p>把照片放在平面上，用干净干燥的双手或厚书轻压几分钟，抚平卷角。</p><h2>然后开始修复</h2><p>上传到 Aixuno 老照片修复，先用本地修复，仅当人脸或小细节仍然模糊时再使用 AI 增强。</p>`,
     },
+    ko: {
+      title: '복원 효과를 높이는 휴대폰 촬영 요령',
+      desc: '휴대폰으로 옛날 인화지를 잘 촬영하는 방법으로 복원 결과까지 개선하세요.',
+      body: `<p>디지털 사본의 품질이 이후 모든 결과의 한계를 정합니다. 작은 습관 몇 가지가 큰 차이를 만듭니다.</p><h2>고른 간접광 사용하기</h2><p>창가의 자연광이 가장 좋습니다. 직사광선, 플래시, 혼합 조명은 보정하기 어려운 반사와 색캐스트를 만들므로 피하세요.</p><h2>정면에서 수직으로 촬영하기</h2><p>휴대폰을 인화지와 평행하게 두세요. 기울어진 촬영은 이미지를 늘어나게 하고 한쪽의 실효 해상도를 떨어뜨립니다.</p><h2>화면을 채우되, 사진을 잘라내지 않기</h2><p>인화지 주위에 작은 여백을 남기세요. 나중에 잘라낼 수는 있지만, 담지 못한 디테일은 되살릴 수 없습니다.</p><h2>인화지를 평평하게 유지하기</h2><p>평평한 곳에 놓고, 깨끗하고 마른 손이나 두꺼운 책으로 몇 분간 살며시 눌러 뒤집힌 귀퉁이를 펴주세요.</p><h2>그다음 복원하기</h2><p>Aixuno Restore에 업로드하고 로컬 보정으로 시작하세요. 얼굴이나 작은 디테일이 여전히 흐릿할 때만 AI 향상을 사용하세요.</p>`,
+    },
   },
 ];
 
+// 语言注册表：每站新增语言时在此扩展一次即可
+const LANGS = ['en', 'zh', 'ko'];
+const L10N = {
+  en: { htmlLang: 'en', hrefLang: 'en', dir: '', inLanguage: 'en', brandSite: 'Restore', navGuides: 'Guides', navTool: 'Restore tool', footerAbout: 'About', footerContact: 'Contact', footerPrivacy: 'Privacy', footerTerms: 'Terms', footerDisclaimer: 'Disclaimer', footerChangelog: 'Changelog', home: 'Home', guides: 'Guides' },
+  zh: { htmlLang: 'zh-CN', hrefLang: 'zh-CN', dir: '/zh', inLanguage: 'zh-CN', brandSite: '老照片修复', navGuides: '修复教程', navTool: '修复工具', footerAbout: '关于', footerContact: '联系我们', footerPrivacy: '隐私', footerTerms: '条款', footerDisclaimer: '免责声明', footerChangelog: '更新日志', home: '首页', guides: '修复教程' },
+  ko: { htmlLang: 'ko', hrefLang: 'ko-KR', dir: '/ko', inLanguage: 'ko-KR', brandSite: '옛날사진 복원', navGuides: '복원 가이드', navTool: '복원 도구', footerAbout: '소개', footerContact: '문의하기', footerPrivacy: '개인정보', footerTerms: '약관', footerDisclaimer: '면책조항', footerChangelog: '업데이트 내역', home: '홈', guides: '복원 가이드' },
+};
+
 function layout({ lang, title, desc, path, body, isGuide }) {
-  const prefix = lang === 'zh' ? '/zh' : '';
-  const canonical = `https://restore.aixuno.com${prefix}${path}`;
+  const L = L10N[lang];
+  const canonical = `https://restore.aixuno.com${L.dir}${path}`;
   const enUrl = `https://restore.aixuno.com${path}`;
   const zhUrl = `https://restore.aixuno.com/zh${path}`;
-  const homeHref = lang === 'zh' ? '../index.html' : '../index.html';
+  const koUrl = `https://restore.aixuno.com/ko${path}`;
   const cssHref = '/src/site.css';
-  const brandSite = lang === 'zh' ? '老照片修复' : 'Restore';
-  const navGuides = lang === 'zh' ? '修复教程' : 'Guides';
-  const navTool = lang === 'zh' ? '修复工具' : 'Restore tool';
-  const footerAbout = lang === 'zh' ? '关于' : 'About';
-  const footerContact = lang === 'zh' ? '联系我们' : 'Contact';
-  const footerPrivacy = lang === 'zh' ? '隐私' : 'Privacy';
-  const footerTerms = lang === 'zh' ? '条款' : 'Terms';
-  const footerDisclaimer = lang === 'zh' ? '免责声明' : 'Disclaimer';
-  const footerChangelog = lang === 'zh' ? '更新日志' : 'Changelog';
-  // 结构化数据：指南页 Article、指南索引 CollectionPage、其余 WebPage，统一附 BreadcrumbList
   const siteName = 'Aixuno Restore';
-  const homeUrl = `https://restore.aixuno.com/${lang === 'zh' ? 'zh/' : ''}`;
+  const homeUrl = `https://restore.aixuno.com/${lang === 'zh' ? 'zh/' : lang === 'ko' ? 'ko/' : ''}`;
   const isGuideIndex = path === '/guides/index.html';
   const crumbs = [
-    { '@type': 'ListItem', position: 1, name: lang === 'zh' ? '首页' : 'Home', item: homeUrl },
+    { '@type': 'ListItem', position: 1, name: L.home, item: homeUrl },
   ];
   if (isGuide || isGuideIndex) {
     crumbs.push({
       '@type': 'ListItem',
       position: 2,
-      name: lang === 'zh' ? '修复教程' : 'Guides',
-      item: `https://restore.aixuno.com/${lang === 'zh' ? 'zh/' : ''}guides/`,
+      name: L.guides,
+      item: `https://restore.aixuno.com/${L.dir}/guides/`,
     });
     crumbs.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
   } else {
@@ -183,11 +231,11 @@ function layout({ lang, title, desc, path, body, isGuide }) {
       description: desc,
       url: canonical,
       image: 'https://restore.aixuno.com/og-image.png',
-      inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+      inLanguage: L.inLanguage,
       author: { '@type': 'Organization', name: 'Aixuno', url: 'https://aixuno.com/' },
       publisher: { '@type': 'Organization', name: siteName, url: 'https://restore.aixuno.com/' },
       datePublished: '2026-11-01',
-      dateModified: '2026-11-22',
+      dateModified: '2026-11-26',
       mainEntityOfPage: canonical,
       isAccessibleForFree: true,
     });
@@ -197,7 +245,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
       name: title,
       description: desc,
       url: canonical,
-      inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+      inLanguage: L.inLanguage,
       isPartOf: { '@type': 'WebSite', name: siteName, url: 'https://restore.aixuno.com/' },
     });
   } else {
@@ -206,7 +254,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
       name: title,
       description: desc,
       url: canonical,
-      inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+      inLanguage: L.inLanguage,
       isPartOf: { '@type': 'WebSite', name: siteName, url: 'https://restore.aixuno.com/' },
       publisher: { '@type': 'Organization', name: siteName, url: 'https://restore.aixuno.com/' },
     });
@@ -216,7 +264,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
   const homeLink = path.startsWith('/guides') ? '../index.html' : './index.html';
   const guidesLink = path.startsWith('/guides') ? './index.html' : './guides/index.html';
   return `<!doctype html>
-<html lang="${lang === 'zh' ? 'zh-CN' : 'en'}">
+<html lang="${L.htmlLang}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -226,6 +274,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
     <link rel="canonical" href="${canonical}" />
     <link rel="alternate" hreflang="en" href="${enUrl}" />
     <link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
+    <link rel="alternate" hreflang="ko-KR" href="${koUrl}" />
     <link rel="alternate" hreflang="x-default" href="${enUrl}" />
     <meta property="og:type" content="${isGuide ? 'article' : 'website'}" />
     <meta property="og:site_name" content="Aixuno Restore" />
@@ -251,10 +300,10 @@ var _hmt = _hmt || [];
     <div id="network" class="network"></div>
     <header class="site-header">
       <div class="site-header__inner container">
-        <a class="brand" href="${homeLink}"><span class="brand__mark">A</span>Aixuno <span class="brand__site">${brandSite}</span></a>
+        <a class="brand" href="${homeLink}"><span class="brand__mark">A</span>Aixuno <span class="brand__site">${L.brandSite}</span></a>
         <nav class="mini-nav">
-          <a href="${homeLink}#workspace">${navTool}</a>
-          <a href="${guidesLink}">${navGuides}</a>
+          <a href="${homeLink}#workspace">${L.navTool}</a>
+          <a href="${guidesLink}">${L.navGuides}</a>
         </nav>
         <div class="lang-switch" id="lang-switch" role="group" aria-label="Language"></div>
       </div>
@@ -271,12 +320,12 @@ var _hmt = _hmt || [];
       <div class="container site-footer__inner">
         <span>© 2026 Aixuno</span>
         <span class="footer-links">
-          <a href="${homeLink.replace('index.html', 'about.html')}">${footerAbout}</a>
-          <a href="${homeLink.replace('index.html', 'contact.html')}">${footerContact}</a>
-          <a href="${homeLink.replace('index.html', 'privacy.html')}">${footerPrivacy}</a>
-          <a href="${homeLink.replace('index.html', 'terms.html')}">${footerTerms}</a>
-          <a href="${homeLink.replace('index.html', 'disclaimer.html')}">${footerDisclaimer}</a>
-          <a href="${homeLink.replace('index.html', 'changelog.html')}">${footerChangelog}</a>
+          <a href="${homeLink.replace('index.html', 'about.html')}">${L.footerAbout}</a>
+          <a href="${homeLink.replace('index.html', 'contact.html')}">${L.footerContact}</a>
+          <a href="${homeLink.replace('index.html', 'privacy.html')}">${L.footerPrivacy}</a>
+          <a href="${homeLink.replace('index.html', 'terms.html')}">${L.footerTerms}</a>
+          <a href="${homeLink.replace('index.html', 'disclaimer.html')}">${L.footerDisclaimer}</a>
+          <a href="${homeLink.replace('index.html', 'changelog.html')}">${L.footerChangelog}</a>
         </span>
       </div>
     </footer>
@@ -292,7 +341,7 @@ var _hmt = _hmt || [];
 function writePage(lang, slug, data, isGuide) {
   const path = `${isGuide ? '/guides' : ''}/${slug}.html`;
   const html = layout({ lang, title: data.title, desc: data.desc, path, body: data.body, isGuide });
-  const file = join(root, lang === 'zh' ? 'zh' : '', isGuide ? 'guides' : '', `${slug}.html`);
+  const file = join(root, L10N[lang].dir.replace(/^\//, ''), isGuide ? 'guides' : '', `${slug}.html`);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, html);
   return path;
@@ -301,18 +350,18 @@ function writePage(lang, slug, data, isGuide) {
 const written = [];
 
 for (const page of SUPPORT) {
-  for (const lang of ['en', 'zh']) {
+  for (const lang of LANGS) {
     written.push(writePage(lang, page.slug, page[lang], false));
   }
 }
 
 for (const guide of GUIDES) {
-  for (const lang of ['en', 'zh']) {
+  for (const lang of LANGS) {
     written.push(writePage(lang, guide.slug, guide[lang], true));
   }
 }
 
-for (const lang of ['en', 'zh']) {
+for (const lang of LANGS) {
   const data = {
     en: {
       title: 'Photo Restoration Guides',
@@ -323,6 +372,11 @@ for (const lang of ['en', 'zh']) {
       title: '照片修复教程',
       desc: '老照片修复实操指南：褪色、划痕、AI 与本地修复对比、手机翻拍技巧。',
       body: `<p>针对常见修复任务的实操指南。</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.zh.title}</a> — ${g.zh.desc}</li>`).join('')}</ul>`,
+    },
+    ko: {
+      title: '사진 복원 가이드',
+      desc: '옛날 사진 복원 실전 가이드: 변색, 흠집, AI와 로컬 비교, 휴대폰 촬영 요령.',
+      body: `<p>가장 흔한 복원 작업을 위한 실전 가이드입니다.</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.ko.title}</a> — ${g.ko.desc}</li>`).join('')}</ul>`,
     },
   }[lang];
   written.push(writePage(lang, 'index', data, true));
@@ -340,7 +394,28 @@ const zhHome = home
 mkdirSync(join(root, 'zh'), { recursive: true });
 writeFileSync(join(root, 'zh', 'index.html'), zhHome);
 
-const allPaths = ['/', ...written.filter((p, i) => i % 2 === 0).map((p) => p.replace(/\.html$/, '').replace(/\/index$/, '/'))];
+// 韩语首页：SEO 关键词采用韩国用户实际搜索习惯（옛날사진 복원 / 사진 복구）
+const koHome = home
+  .replace('<html lang="en">', '<html lang="ko">')
+  .replace(/<title>[^<]*<\/title>/, '<title>옛날사진 복원 무료 — AI 사진 복구 | Aixuno Restore</title>')
+  .replace(/<meta name="description" content="[^"]*" \/>/, '<meta name="description" content="바랜 옛날사진을 무료로 온라인에서 복원하세요. 브라우저에서 바로 처리하는 변색·흠집·흐림 보정부터 GFPGAN·Real-ESRGAN AI 딥 복원까지. 가입 불필요, 파일은 24시간 후 자동 삭제됩니다." />')
+  .replace(/<link rel="canonical" href="[^"]*" \/>/, '<link rel="canonical" href="https://restore.aixuno.com/ko/" />')
+  .replace(/content="Old Photo Restoration Online Free \| Aixuno Restore"/, 'content="옛날사진 무료 복원 | Aixuno Restore"')
+  .replace(/content="Fix fading, scratches and blur in seconds\. Local browser fixes plus AI deep restoration\. Free, no sign-up\."/, 'content="변색, 흠집, 흐림을 몇 초 만에 복원합니다. 로컬 브라우저 보정과 AI 딥 복원을 무료로, 가입 없이 이용하세요."')
+  .replace(/<meta property="og:url" content="[^"]*" \/>/, '<meta property="og:url" content="https://restore.aixuno.com/ko/" />')
+  .replace(/"description": "Free online old photo restoration with local browser fixes and AI deep restoration\."/, '"description": "브라우저 로컬 보정과 AI 딥 복원을 지원하는 무료 온라인 옛날사진 복원 도구."')
+  .replace(/"name": "How to restore an old photo online"/, '"name": "옛날사진 온라인에서 복원하는 방법"')
+  .replace(/\{ "@type": "HowToStep", "name": "Upload your photo", "text": "Drag in a scanned print or a phone photo of an old picture\." \}/, '{ "@type": "HowToStep", "name": "사진 업로드", "text": "스캔한 인화지나 휴대폰으로 촬영한 옛날 사진을 끌어다 놓으세요." }')
+  .replace(/\{ "@type": "HowToStep", "name": "Tune or go AI", "text": "Adjust fade correction, sharpening and scratch smoothing, or click AI Enhance\." \}/, '{ "@type": "HowToStep", "name": "슬라이더 조정 또는 AI 사용", "text": "변색 보정, 선명도, 흠집 완화를 조정하거나 AI 향상을 클릭하세요." }')
+  .replace(/\{ "@type": "HowToStep", "name": "Compare and download", "text": "Drag the before\/after slider to inspect the result, then download\." \}/, '{ "@type": "HowToStep", "name": "비교 후 다운로드", "text": "비포/애프터 슬라이더로 결과를 확인한 뒤 다운로드하세요." }');
+mkdirSync(join(root, 'ko'), { recursive: true });
+writeFileSync(join(root, 'ko', 'index.html'), koHome);
+
+// en + zh + ko 三语路径组
+const allPaths = [
+  '/',
+  ...written.filter((p, i) => i % LANGS.length === 0).map((p) => p.replace(/\.html$/, '').replace(/\/index$/, '/')),
+];
 
 // lastmod 取页面对应 HTML 文件的最后一次 git 提交日期（yyyy-MM-dd）。
 // 页面每次构建都会重新生成，用 mtime 会让 lastmod 天天刷新，降低搜索引擎信任度。
@@ -376,8 +451,9 @@ for (const p of allPaths) {
   const rel = clean === '/' ? 'index.html' : clean.endsWith('/') ? `${clean.slice(1)}index.html` : clean.slice(1);
   const enUrl = `https://restore.aixuno.com${clean}`;
   const zhUrl = `https://restore.aixuno.com/zh${clean}`;
-  // 每个页面都有中英双语版本，因此两条 URL 都附带完整的 hreflang 交替标注
-  for (const [loc, relFile] of [[enUrl, rel], [zhUrl, `zh/${rel}`]]) {
+  const koUrl = `https://restore.aixuno.com/ko${clean}`;
+  // 每个页面都有英/中/韩三语版本，因此每条 URL 都附带完整的 hreflang 交替标注
+  for (const [loc, relFile] of [[enUrl, rel], [zhUrl, `zh/${rel}`], [koUrl, `ko/${rel}`]]) {
     urls.push(
       [
         '  <url>',
@@ -385,6 +461,7 @@ for (const p of allPaths) {
         `    <lastmod>${lastmod(relFile)}</lastmod>`,
         `    <xhtml:link rel="alternate" hreflang="zh-CN" href="${zhUrl}"/>`,
         `    <xhtml:link rel="alternate" hreflang="en" href="${enUrl}"/>`,
+        `    <xhtml:link rel="alternate" hreflang="ko-KR" href="${koUrl}"/>`,
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl}"/>`,
         '  </url>',
       ].join('\n')
@@ -414,6 +491,10 @@ const SEO_BOTS = [
   'msnbot',
   'Googlebot',
   'Googlebot-Image',
+  // 한국 검색 엔진: Naver(Yeti) / Daum(Daumoa·scoutjet)
+  'Yeti',
+  'Daumoa',
+  'scoutjet',
 ];
 
 const robotGroup = (ua) =>
@@ -428,7 +509,7 @@ writeFileSync(
 
 writeFileSync(
   join(root, 'public', 'llms.txt'),
-  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n`
+  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n`
 );
 
-console.log(`generated ${written.length + 1} pages + sitemap/robots/llms`);
+console.log(`generated ${written.length + 2} pages + sitemap/robots/llms (${LANGS.length} languages)`);

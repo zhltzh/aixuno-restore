@@ -293,27 +293,178 @@ const STRINGS = {
     footer_disclaimer: '免责声明',
     footer_changelog: '更新日志',
   },
+  ko: {
+    brand_site: '옛날사진 복원',
+    nav_tool: '복원 도구',
+    nav_guides: '복원 가이드',
+    nav_faq: '자주 묻는 질문',
+    lang_label: '언어',
+
+    hero_eyebrow: '무료 · 가입 불필요 · 로컬 & AI 지원',
+    hero_title: '바랜 옛날 사진을 무료로 복원하세요',
+    hero_lead: '변색, 누렇게 바램, 흠집, 흐림을 몇 초 만에 고치세요. 브라우저에서 즉시 처리되는 로컬 보정과, 필요할 때 쓰는 GFPGAN·Real-ESRGAN AI 딥 복원까지.',
+    hero_cta_primary: '지금 바로 사진 복원하기',
+    hero_cta_secondary: '복원 가이드 보기',
+    hero_badge_1: '무료 이용',
+    hero_badge_2: '계정 불필요',
+    hero_badge_3: '파일 24시간 후 자동 삭제',
+
+    ws_eyebrow: '온라인 사진 복원',
+    ws_title: '옛날 사진을 업로드하세요',
+    ws_sub: 'JPG, PNG, WebP, 최대 20MB까지 지원합니다. 빠른 보정은 브라우저에서 로컬로 실행되며, AI 향상을 누를 때만 업로드됩니다.',
+    r_dz_main_strong: '옛날 사진을 여기에 끌어다 놓으세요',
+    r_dz_main_rest: '또는 클릭해서 선택',
+    r_dz_hint: 'JPG · PNG · WebP · 최대 20MB',
+    r_local_badge: '로컬 처리 · 어떤 것도 업로드되지 않습니다',
+    r_controls_h2: '보정 옵션',
+    r_ctl_defade: '변색 보정',
+    r_ctl_defade_auto: '자동',
+    r_ctl_sharpen: '선명도',
+    r_ctl_denoise: '흠집·입자 제거',
+    r_ctl_denoise_off: '끔',
+    r_processing: '처리 중…',
+    r_compare_hint: '슬라이더로 전후를 비교하세요',
+    r_compare_before: '이전',
+    r_compare_after: '이후',
+    r_btn_reset: '다른 사진 선택',
+    r_btn_download: '복원된 사진 다운로드',
+    r_ai_h2: 'AI 딥 복원',
+    r_ai_desc: '얼굴 보정, 2배–4배 업스케일, 깊은 흠집 복원, 채색까지 — 서버의 오픈소스 모델(GFPGAN + Real-ESRGAN)으로 처리합니다.',
+    r_ai_btn: 'AI 향상',
+    r_ai_note: '클라우드 처리 · 사진은 24시간 후 자동 삭제됩니다',
+    r_ai_coming: 'AI 향상이 곧 출시됩니다 — 지금은 로컬 복원을 바로 사용할 수 있어요.',
+    r_toast_too_large: '이미지가 20MB를 초과합니다',
+    r_toast_not_image: '이미지 파일을 선택해 주세요',
+    r_toast_read_failed: '이미지를 읽지 못했습니다',
+    r_toast_failed: 'AI 복원에 실패했습니다 — 다시 시도해 주세요',
+    r_toast_saved: '복원된 사진이 저장되었습니다',
+
+    ex_eyebrow: '복원 전후',
+    ex_title: '복원이 만드는 변화를 확인하세요',
+    ex_sub: '변색 보정, 입자 제거, 선명화로 얻을 수 있는 개선 효과를 보여주는 예시입니다.',
+    ex1_title: '누렇게 변색된 인화지',
+    ex1_desc: '화이트밸런스 보정으로 누런 색조를 제거하고, 자동 레벨이 대비를 되살립니다.',
+    ex2_title: '입자 많고 대비 낮은 스캔본',
+    ex2_desc: '미디언 필터가 입자와 흠집을 완화하고, 언샤프 마스킹이 윤곽을 되살립니다.',
+    ex_before: '복원 전',
+    ex_after: '복원 후',
+
+    steps_eyebrow: '이용 방법',
+    steps_title: '세 단계로 옛날 인화지를 되살리세요',
+    steps_sub: '설치할 소프트웨어도, 만들 계정도 없습니다. 모든 것이 이 페이지에서 바로 이루어집니다.',
+    step1_title: '사진 업로드',
+    step1_desc: '스캔한 인화지나 휴대폰으로 촬영한 옛날사진을 끌어다 놓으세요. 로컬 미리보기가 즉시 나타납니다.',
+    step2_title: '슬라이더 조정 또는 AI',
+    step2_desc: '변색 보정, 선명도, 흠집 완화를 조절하거나, AI 향상을 눌러 GFPGAN과 Real-ESRGAN으로 깊이 복원하세요.',
+    step3_title: '비교 후 다운로드',
+    step3_desc: '비포/애프터 슬라이더로 결과를 확인한 뒤 복원된 사진을 내려받으세요. 클라우드 파일은 24시간 이내에 삭제됩니다.',
+
+    feat_eyebrow: 'Aixuno Restore를 선택해야 하는 이유',
+    feat_title: '프라이버시를 지키는 사진 복원 스튜디오',
+    feat1_title: '로컬 우선 처리',
+    feat1_desc: '빠른 보정은 브라우저의 Canvas에서 전적으로 처리됩니다. 직접 AI를 선택하지 않는 한 가족 사진은 기기를 벗어나지 않습니다.',
+    feat2_title: '진짜 AI 모델',
+    feat2_desc: 'GFPGAN이 얼굴을 복원하고 Real-ESRGAN이 2배–4배 업스케일합니다 — 전문 도구와 같은 오픈소스 모델입니다.',
+    feat3_title: '비포/애프터 비교',
+    feat3_desc: '드래그 가능한 슬라이더로 내려받기 전에 모든 변화를 확인할 수 있습니다.',
+    feat4_title: '계정도 워터마크도 없습니다',
+    feat4_desc: '가입 없이 전체 도구를 사용하세요. 내려받는 PNG에는 워터마크가 추가되지 않습니다.',
+    feat5_title: '기본이 프라이버시',
+    feat5_desc: '로컬 보정은 업로드하지 않습니다. 클라우드 작업은 한 번만 처리되며, 업로드와 결과 모두 24시간 이내에 삭제됩니다.',
+    feat6_title: '휴대폰에서도 잘 됩니다',
+    feat6_desc: '레이아웃이 완전히 반응형이라 모바일 브라우저에서 바로 사진을 복원할 수 있습니다.',
+
+    use_eyebrow: '활용 사례',
+    use_title: '소중한 사진을 위해 만들었습니다',
+    use1_title: '가족 앨범',
+    use1_desc: '부모님과 조부모님의 바랜 인화지를 되살려 공유하고 오래 보관하세요.',
+    use2_title: '증명·서류 사진',
+    use2_desc: '신청 서류, 기념 자료, 가족 기록용 오래된 인물사진을 깔끔하게 정리하세요.',
+    use3_title: '크리에이터 아카이브',
+    use3_desc: '블로그, 다큐멘터리, SNS 추억 콘텐츠를 위해 오래된 스캔본을 새단장하세요.',
+    use4_title: '인화·액자 제작',
+    use4_desc: 'AI로 작은 인화지를 업스케일해 액자나 포토북에 다시 선명하게 담으세요.',
+
+    guides_eyebrow: '배우기',
+    guides_title: '사진 복원 가이드',
+    guides_sub: '흔한 복원 작업을 위한 실전 안내서입니다.',
+    guide1_title: '바랜 가족사진 복원하기',
+    guide1_desc: '변색되고 흐려진 인화지를 위한 단계별 워크플로.',
+    guide2_title: '흠집과 먼지 제거',
+    guide2_desc: '미디언 스무딩으로 충분할 때와 AI가 필요할 때.',
+    guide3_title: 'AI 복원 vs 로컬 보정',
+    guide3_desc: '사진 상태와 프라이버시 필요에 따라 알맞은 도구 고르기.',
+    guides_all: '모든 복원 가이드 보기',
+
+    faq_eyebrow: '자주 묻는 질문',
+    faq_title: '자주 묻는 질문',
+    faq1_q: 'Aixuno Restore는 정말 무료인가요?',
+    faq1_a: '네. 로컬 보정과 AI 향상 모두 출시 단계에서는 무료입니다. 이후 과도한 클라우드 사용에 한해 일일 공정 이용 한도가 적용될 수 있습니다.',
+    faq2_q: '사진이 서버로 업로드되나요?',
+    faq2_a: 'AI 향상을 누를 때만 업로드됩니다. 빠른 로컬 보정은 브라우저에서만 처리되며 아무것도 업로드하지 않습니다.',
+    faq3_q: '어떤 형식과 크기를 지원하나요?',
+    faq3_a: 'JPG, PNG, WebP를 한 장당 20MB까지 지원합니다. 매우 큰 이미지는 처리 속도를 위해 작업 해상도로 축소됩니다.',
+    faq4_q: 'AI 향상은 얼마나 걸리나요?',
+    faq4_a: '모델이 CPU에서 실행되기 때문에 이미지 크기와 서버 상태에 따라 보통 10–60초 걸립니다. 페이지에서 진행 상황을 볼 수 있습니다.',
+    faq5_q: '찢어지거나 크게 손상된 사진도 복원되나요?',
+    faq5_a: '가벼운 흠집, 입자, 변색은 잘 복원됩니다. 찢어짐, 결손, 심한 손상은 수작업 보정이 필요해 이 도구의 범위를 벗어납니다.',
+    faq6_q: '제 사진을 보관하나요?',
+    faq6_a: '아니요. 로컬 보정은 기기에 남습니다. 클라우드 업로드와 결과는 24시간 이내에 자동 삭제되며, 판매하거나 공유하지 않습니다.',
+    faq7_q: '모바일에서도 작동하나요?',
+    faq7_a: '네. 완전한 반응형이라 최신 모바일 브라우저에서 잘 작동합니다.',
+
+    eco_eyebrow: 'Aixuno 생태계',
+    eco_title: 'Aixuno의 무료 도구 더 보기',
+    eco_site_md: '마크다운 변환',
+    eco_desc_md: 'AI 답변을 Word, PDF, 깔끔한 Markdown으로 바꿔 드립니다.',
+    eco_site_img: 'Pixkit 이미지 도구',
+    eco_desc_img: '브라우저에서 이미지 변환·리사이즈·최적화.',
+    eco_site_zip: '파일 압축',
+    eco_desc_zip: '이미지와 문서를 압축해 더 빠르게 공유하세요.',
+    eco_site_pdf: 'PDF 도구',
+    eco_desc_pdf: '브라우저 기반의 간결한 PDF 유틸리티.',
+    eco_site_bg: 'AI 배경 제거',
+    eco_desc_bg: 'AI로 이미지 배경을 깔끔하게 제거하세요.',
+    eco_site_scan: '문서 스캔',
+    eco_desc_scan: '휴대폰 사진을 로컬 OCR으로 깔끔한 PDF 스캔본으로.',
+    eco_site_restore: '옛날사진 복원',
+    eco_desc_restore: '옛날 사진 무료 복원 — 로컬 보정 + AI 딥 복원.',
+    eco_site_watermark: '영상 워터마크 제거',
+    eco_desc_watermark: '본인이 소유한 영상의 워터마크를 제거하세요.',
+
+    footer_rights: '당신의 사진을 정성껏 처리합니다.',
+    footer_about: '소개',
+    footer_contact: '문의하기',
+    footer_privacy: '개인정보',
+    footer_terms: '약관',
+    footer_disclaimer: '면책조항',
+    footer_changelog: '업데이트 내역',
+  },
 };
 
 export const LANGUAGES = [
   { id: 'en', label: 'EN' },
   { id: 'zh', label: '中文' },
+  { id: 'ko', label: '한국어' },
 ];
 
 const STORAGE_KEY = 'aixuno-restore-lang';
 let current = detectLanguage();
 
 function detectLanguage() {
-  const fromPath = typeof location !== 'undefined' && location.pathname.startsWith('/zh/');
+  const path = typeof location !== 'undefined' ? location.pathname : '';
+  const fromPath = path.startsWith('/zh/') ? 'zh' : path.startsWith('/ko/') ? 'ko' : null;
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
     if (saved && STRINGS[saved]) return saved;
   } catch (err) {
     // ignore
   }
-  if (fromPath) return 'zh';
+  if (fromPath) return fromPath;
   const nav = (navigator.language || 'en').toLowerCase();
-  return nav.startsWith('zh') ? 'zh' : 'en';
+  if (nav.startsWith('zh')) return 'zh';
+  if (nav.startsWith('ko')) return 'ko';
+  return 'en';
 }
 
 export function t(key, params) {
@@ -343,7 +494,7 @@ export function setLang(lang) {
 }
 
 export function applyStaticTexts() {
-  document.documentElement.lang = current === 'zh' ? 'zh-CN' : 'en';
+  document.documentElement.lang = { zh: 'zh-CN', ko: 'ko' }[current] || 'en';
   for (const el of document.querySelectorAll('[data-i18n]')) {
     const value = t(el.dataset.i18n);
     if (value != null) el.textContent = value;

@@ -16,7 +16,7 @@ const pages = [
   'guides/phone-photo-restore-tips',
 ];
 
-const all = [...pages, ...pages.map((p) => `zh/${p}`)];
+const all = [...pages, ...pages.map((p) => `zh/${p}`), ...pages.map((p) => `ko/${p}`)];
 
 export default defineConfig({
   build: {

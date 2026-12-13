@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno Restore</title>
+    <meta name="description" content="미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우." />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="canonical" href="https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html" />
+    <link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/scratch-and-dust-repair.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html" />
+    <link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html" />
+    <link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/scratch-and-dust-repair.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Aixuno Restore" />
+    <meta property="og:title" content="옛날 사진의 흠집·먼지·입자 복원하기" />
+    <meta property="og:description" content="미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우." />
+    <meta property="og:url" content="https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f46e5'/%3E%3Cpath fill='%23fff' d='M12 4.5A5.5 5.5 0 0 0 6.5 10c0 1.2.4 2.3 1 3.2l-2 3.3h3.1l1.5 2.5 2.6-4.4A5.5 5.5 0 1 0 12 4.5Zm0 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/site.css" />
+    <link rel="preconnect" href="https://hm.baidu.com">
+    <link rel="dns-prefetch" href="https://hm.baidu.com">
+  <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"옛날 사진의 흠집·먼지·입자 복원하기","description":"미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우.","url":"https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html","image":"https://restore.aixuno.com/og-image.png","inLanguage":"ko-KR","author":{"@type":"Organization","name":"Aixuno","url":"https://aixuno.com/"},"publisher":{"@type":"Organization","name":"Aixuno Restore","url":"https://restore.aixuno.com/"},"datePublished":"2026-11-01","dateModified":"2026-11-26","mainEntityOfPage":"https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html","isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://restore.aixuno.com/ko/"},{"@type":"ListItem","position":2,"name":"복원 가이드","item":"https://restore.aixuno.com//ko/guides/"},{"@type":"ListItem","position":3,"name":"옛날 사진의 흠집·먼지·입자 복원하기","item":"https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html"}]}]}</script>
+</head>
+  <body>
+    <div id="network" class="network"></div>
+    <header class="site-header">
+      <div class="site-header__inner container">
+        <a class="brand" href="../index.html"><span class="brand__mark">A</span>Aixuno <span class="brand__site">옛날사진 복원</span></a>
+        <nav class="mini-nav">
+          <a href="../index.html#workspace">복원 도구</a>
+          <a href="./index.html">복원 가이드</a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="Language"></div>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="section">
+        <div class="container prose">
+          <h1>옛날 사진의 흠집·먼지·입자 복원하기</h1>
+          <p>흠집과 먼지는 가늘고 밝거나 어두운 선으로 나타나고, 입자는 고른 반점처럼 보입니다. 처리 방식은 조금 다릅니다.</p><h2>로컬 도구의 원리</h2><p>흠집·입자 슬라이더는 3×3 미디언 필터를 적용합니다. 각 픽셀이 주변 픽셀의 중앙값으로 대체되어, 블러보다 실제 윤곽을 덜 흐리면서 고립된 반점을 제거합니다. 강도는 원본과 혼합되어 디테일을 지킵니다.</p><h2>아껴서 사용하기</h2><p>낮은 값에서 시작해 비포/애프터 슬라이더로 확인하세요. 미디언 필터를 과하게 적용하면 피부가 플라스틱처럼 보이고, 머리카락이나 직물 결 같은 섬세한 디테일이 지워질 수 있습니다.</p><h2>AI를 선택해야 할 때</h2><p>얼굴을 가로지르는 깊은 흠집, 넓은 얼룩, 균열은 콘텐츠 인식 재구성이 필요합니다. AI 향상의 GFPGAN은 단순 필터로는 되살릴 수 없는 얼굴 특징을 재구성합니다.</p><h2>다음 스캔을 위한 예방</h2><p>스캔 전에 깨끗하고 마른 부드러운 천으로 인화지를 닦고, 스캐너 유리도 깨끗이 닦으세요. 물리적인 먼지 제거가 디지털 제거보다 항상 낫습니다.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2026 Aixuno</span>
+        <span class="footer-links">
+          <a href="../about.html">소개</a>
+          <a href="../contact.html">문의하기</a>
+          <a href="../privacy.html">개인정보</a>
+          <a href="../terms.html">약관</a>
+          <a href="../disclaimer.html">면책조항</a>
+          <a href="../changelog.html">업데이트 내역</a>
+        </span>
+      </div>
+    </footer>
+    <script type="module">
+      import { initPage } from '/src/main.js';
+      initPage('restore');
+    </script>
+  </body>
+</html>

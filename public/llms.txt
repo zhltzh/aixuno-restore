@@ -5,6 +5,7 @@ Free online old photo restoration. Local browser fixes (fade correction, sharpen
 ## Pages
 - Home: https://restore.aixuno.com/
 - Chinese home: https://restore.aixuno.com/zh/
+- Korean home: https://restore.aixuno.com/ko/
 - Guides: https://restore.aixuno.com/guides/
 - Privacy: https://restore.aixuno.com/privacy.html
 
