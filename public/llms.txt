@@ -16,5 +16,6 @@ Free online old photo restoration. Local browser fixes (fade correction, sharpen
 - PDF tools: https://pdf.aixuno.com/
 - AI background removal: https://bg.aixuno.com/
 - Document scanner: https://scan.aixuno.com/
+- ID photo maker: https://idphoto.aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
