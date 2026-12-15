@@ -188,6 +188,21 @@ const SUPPORT = [
       desc: 'Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입니다.',
       body: `<h2>복원 결과</h2><p>사진 복원은 자동화된 과정입니다. 결과는 이미지 품질에 따라 달라지며, 특정 기준까지 복원됨을 보장하지 않습니다. 가벼운 흠집, 입자, 변색에 가장 효과적이며, 찢어지거나 크게 손상된 사진은 수작업 보정이 필요합니다.</p><h2>이용자 책임</h2><p>업로드하는 사진과 그 편집 권리에 대한 책임은 이용자에게 있습니다. 제3자의 저작권, 프라이버시 또는 기타 권리를 침해하는 콘텐츠는 업로드하지 말아 주세요.</p><h2>전문적 조언이 아닙니다</h2><p>본 사이트의 내용은 전문적인 아카이빙이나 보존 처리에 대한 조언이 아닙니다.</p>`,
     },
+    ja: {
+      title: '免責事項',
+      desc: 'Aixuno Restore の復元結果と著作権に関する責任についての表明。',
+      body: `<h2>復元結果</h2><p>写真復元は自動処理です。結果は画像の品質によって変わります。どの写真も特定の基準まで復元されることは保証しません。軽いキズ・粒状感・色あせに最も効果があり、破れや大きな損傷は手作業の修正が必要です。</p><h2>利用者の責任</h2><p>アップロードする写真とその編集権限に関する責任は利用者にあります。第三者の著作権・プライバシーその他の権利を侵害するコンテンツはアップロードしないでください。</p><h2>専門的助言ではありません</h2><p>本サイトの内容は、専門的なアーカイブや保存処理に関する助言を構成するものではありません。</p>`,
+    },
+    fr: {
+      title: 'Avertissement',
+      desc: 'Avertissement sur les résultats d’Aixuno Restore et la responsabilité en matière de droit d’auteur.',
+      body: `<h2>Résultats de restauration</h2><p>La restauration est un processus automatisé. Les résultats varient selon la qualité de l’image et nous ne garantissons aucun rendu particulier. Rayures légères, grain et délavage répondent le mieux ; les photos déchirées ou très abîmées exigent une retouche manuelle.</p><h2>Votre responsabilité</h2><p>Vous êtes responsable des photos téléversées et de la détention des droits de les modifier. Ne téléversez pas de contenus portant atteinte aux droits d’auteur, à la vie privée ou à d’autres droits de tiers.</p><h2>Pas un avis professionnel</h2><p>Rien sur ce site ne constitue un conseil professionnel d’archivage ou de conservation.</p>`,
+    },
+    de: {
+      title: 'Haftungsausschluss',
+      desc: 'Hinweis zu Ergebnissen von Aixuno Restore und zur Urheberrechtsverantwortung.',
+      body: `<h2>Restaurierungsergebnisse</h2><p>Die Fotorestaurierung läuft automatisch. Ergebnisse variieren mit der Bildqualität; wir garantieren keinen bestimmten Standard. Leichte Kratzer, Korn und Verblassen sprechen am besten an; zerrissene oder stark beschädigte Fotos brauchen manuelle Retusche.</p><h2>Ihre Verantwortung</h2><p>Sie sind verantwortlich für die hochgeladenen Fotos und die Rechte zu deren Bearbeitung. Laden Sie keine Inhalte hoch, die Urheberrechte, Privatsphäre oder andere Rechte Dritter verletzen.</p><h2>Keine professionelle Beratung</h2><p>Nichts auf dieser Seite stellt eine professionelle Archivierungs- oder Konservierungsberatung dar.</p>`,
+    },
   },
 ];
 
@@ -209,6 +224,21 @@ const GUIDES = [
       desc: '변색되고 흐려진 옛날 가족사진을 위한 실전 복원 워크플로: 스캔, 보정, 선명화, 업스케일.',
       body: `<p>옛날 가족 인화지는 보통 세 가지 문제를 겪습니다. 종이가 누렇게 변하고, 대비가 빠지고, 입자가 생깁니다. 다행히 세 가지 모두 자동 보정에 잘 반응합니다.</p><h2>1. 좋은 디지털 사본 만들기</h2><p>가능하면 300 dpi 이상으로 스캔하세요. 스캐너가 없다면 밝고 고른 간접광 아래에서 휴대폰으로 촬영해도 좋습니다. 플래시와 그림자는 피하세요.</p><h2>2. 로컬 보정으로 시작하기</h2><p>사진을 Aixuno Restore에 업로드하세요. 변색 보정은 그레이월드 화이트밸런스로 누런 색조를 제거하고, 자동 레벨이 히스토그램을 원래의 대비로 되돌립니다. 대부분의 인화지는 이 단계만으로도 눈에 띄게 개선됩니다.</p><h2>3. 선명화는 조심스럽게</h2><p>선명도 강화는 적당히 유지하세요. 과하면 얼굴 주변에 헤일로가 생기고 입자가 더 도드라집니다. 스캔본에 노이즈가 많다면 먼저 흠집·입자 제거를 켠 뒤 선명화하세요.</p><h2>4. 얼굴과 작은 사진은 AI로</h2><p>얼굴이 흐릿하거나 원본이 작을 때 AI 향상을 클릭하세요. GFPGAN이 얼굴 디테일을 재구성하고 Real-ESRGAN이 2배–4배 업스케일해 다시 인화할 수 있게 합니다.</p><h2>5. 저장과 아카이빙</h2><p>PNG를 다운로드하고, 원본 스캔본은 그대로 보존한 채 둘 다 저장하세요. 앞으로 나올 도구는 더 좋아질 겁니다.</p>`,
     },
+    ja: {
+      title: '色あせた家族写真をオンラインで復元する方法',
+      desc: '黄ばんで白っぽくなった家族の古いプリントのための実践フロー：スキャン、補正、シャープ化、拡大。',
+      body: `<p>家族の古いプリントが抱える問題はたいてい3つ：紙の黄ばみ、コントラストの低下、粒状感の増加。幸い、この3つはどれも自動補正と相性が良いです。</p><h2>1. 良質なデジタルコピーを作る</h2><p>可能なら 300 dpi 以上でスキャンします。スキャナーがなければ、明るく均一な間接光の下でスマホ撮影でも十分——フラッシュと影は避けてください。</p><h2>2. まずローカル修正から</h2><p>写真を Aixuno Restore にアップロード。色あせ補正はグレーワールド白平衡で黄ばみを除去し、自動レベルがヒストグラムを本来のコントラストへ引き戻します。多くのプリントはこれだけで劇的に改善します。</p><h2>3. シャープ化は控えめに</h2><p>シャープ化は中程度に。過度に行うと顔の周りにハロが生じ、粒状感が目立ちます。スキャンのノイズが多い場合は、先にキズ・ノイズ除去をオンにしてからシャープ化してください。</p><h2>4. 顔と小さいプリントは AI で</h2><p>顔がぼやけている、または原画が小さい場合は AI 拡張をクリック。GFPGAN が顔のディテールを再構築し、Real-ESRGAN が2～4倍に拡大して、もう一度プリントできるようにします。</p><h2>5. 保存とアーカイブ</h2><p>PNG をダウンロードし、元のスキャンは手を加えず両方を保管。今後のツールはさらに良くなっていきます。</p>`,
+    },
+    fr: {
+      title: 'Restaurer en ligne les photos de famille passées',
+      desc: 'Un flux pratique pour les tirages jaunis et délavés : numériser, corriger, affûter, agrandir.',
+      body: `<p>Les vieux tirages familiaux échouent généralement de trois façons : le papier jaunit, le contraste se lave, le grain s’installe. Bonne nouvelle : les trois répondent bien à la correction automatique.</p><h2>1. Obtenir une bonne copie numérique</h2><p>Numérisez à 300 dpi ou plus si possible. Pas de scanner ? Une photo au téléphone sous une lumière vive, uniforme et indirecte fonctionne — évitez flash et ombres.</p><h2>2. Commencer par la retouche locale</h2><p>Téléversez la photo sur Aixuno Restore. La correction du délavage applique une balance des blancs en monde gris pour ôter la dominante jaune, et les niveaux automatiques réétirent l’histogramme. Pour la plupart des tirages, l’amélioration est déjà spectaculaire.</p><h2>3. Affûter avec mesure</h2><p>Gardez la netteté modérée : trop, elle crée des halos autour des visages et rend le grain plus visible. Si le scan est bruité, activez d’abord le retrait de rayures et de bruit, puis affûtez.</p><h2>4. IA pour les visages et petits tirages</h2><p>Si les visages manquent de netteté ou si l’original est petit, cliquez sur Amélioration IA. GFPGAN reconstruit les traits du visage et Real-ESRGAN agrandit de 2×–4× pour pouvoir réimprimer la photo.</p><h2>5. Sauvegarder et archiver</h2><p>Téléchargez le PNG, gardez le scan original intact et conservez les deux. Les futurs outils ne feront que s’améliorer.</p>`,
+    },
+    de: {
+      title: 'Verblasste Familienfotos online restaurieren',
+      desc: 'Ein praktischer Workflow für vergilbte, ausgewaschene Abzüge: scannen, korrigieren, schärfen, hochskalieren.',
+      body: `<p>Alte Familienabzüge leiden meist an drei Dingen: Das Papier vergilbt, der Kontrast wäscht aus, das Korn zieht ein. Die gute Nachricht: Alle drei reagieren gut auf automatische Korrektur.</p><h2>1. Eine gute digitale Kopie erstellen</h2><p>Möglichst mit 300 dpi oder mehr scannen. Kein Scanner? Ein Handyfoto bei hellem, gleichmäßigem, indirektem Licht genügt — Blitz und Schatten vermeiden.</p><h2>2. Mit der lokalen Korrektur beginnen</h2><p>Foto auf Aixuno Restore hochladen. Die Verblassen-Korrektur entfernt per Grauwelt-Weißabgleich den Gelbstich, automatische Pegel strecken das Histogramm zurück. Bei den meisten Abzügen allein schon ein dramatischer Fortschritt.</p><h2>3. Behutsam schärfen</h2><p>Die Schärfung moderat halten: Zu viel erzeugt Halos um Gesichter und verstärkt sichtbares Korn. Bei rauschigem Scan zuerst Kratzer- & Rauschentfernung einschalten, dann schärfen.</p><h2>4. KI für Gesichter und kleine Abzüge</h2><p>Wirken Gesichter weich oder ist das Original klein, klicken Sie auf KI-Verbesserung. GFPGAN baut Gesichtsdetails wieder auf, Real-ESRGAN skaliert 2–4× hoch — so lässt das Foto sich erneut drucken.</p><h2>5. Speichern und archivieren</h2><p>PNG herunterladen, den Originalscan unangetastet lassen und beide aufbewahren. Künftige Werkzeuge werden nur besser.</p>`,
+    },
   },
   {
     slug: 'scratch-and-dust-repair',
@@ -226,6 +256,21 @@ const GUIDES = [
       title: '옛날 사진의 흠집·먼지·입자 복원하기',
       desc: '미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우.',
       body: `<p>흠집과 먼지는 가늘고 밝거나 어두운 선으로 나타나고, 입자는 고른 반점처럼 보입니다. 처리 방식은 조금 다릅니다.</p><h2>로컬 도구의 원리</h2><p>흠집·입자 슬라이더는 3×3 미디언 필터를 적용합니다. 각 픽셀이 주변 픽셀의 중앙값으로 대체되어, 블러보다 실제 윤곽을 덜 흐리면서 고립된 반점을 제거합니다. 강도는 원본과 혼합되어 디테일을 지킵니다.</p><h2>아껴서 사용하기</h2><p>낮은 값에서 시작해 비포/애프터 슬라이더로 확인하세요. 미디언 필터를 과하게 적용하면 피부가 플라스틱처럼 보이고, 머리카락이나 직물 결 같은 섬세한 디테일이 지워질 수 있습니다.</p><h2>AI를 선택해야 할 때</h2><p>얼굴을 가로지르는 깊은 흠집, 넓은 얼룩, 균열은 콘텐츠 인식 재구성이 필요합니다. AI 향상의 GFPGAN은 단순 필터로는 되살릴 수 없는 얼굴 특징을 재구성합니다.</p><h2>다음 스캔을 위한 예방</h2><p>스캔 전에 깨끗하고 마른 부드러운 천으로 인화지를 닦고, 스캐너 유리도 깨끗이 닦으세요. 물리적인 먼지 제거가 디지털 제거보다 항상 낫습니다.</p>`,
+    },
+    ja: {
+      title: '古い写真のキズ・ホコリ・粒状感を直す',
+      desc: 'メディアン平滑化で済む場合と、AI 復元を待つ価値がある場合。',
+      body: `<p>キズとホコリは細い明るい線または暗い線として現れ、粒状感は均一な斑点に見えます。処理の仕方は少し異なります。</p><h2>ローカルツールの原理</h2><p>キズ・ノイズのスライダーは 3×3 メディアンフィルタを適用します。各ピクセルが近傍の中央値に置き換わるため、孤立した斑点を、ぼかしよりも実輪郭を崩さずに除去できます。強度は元画像とブレンドされ、ディテールが保たれます。</p><h2>控えめに使う</h2><p>低い値から始め、ビフォー/アフターのスライダーで確認してください。メディアン処理が過ぎると肌がプラスチックっぽくなり、髪や布地の質感などの細部が消えることがあります。</p><h2>AI に切り替えるべき時</h2><p>顔を横切る深いキズ、広範囲のシミ、ひび割れは、内容を認識した再構築が必要です。AI 拡張の GFPGAN は、単純なフィルタでは復元できない顔の特徴を再構築します。</p><h2>次回スキャンに向けた予防</h2><p>スキャン前に、きれいで乾いた柔らかい布でプリントを拭き、スキャナーのガラスも清掃してください。ホコリは物理的に除去する方が、デジタルで除去するより常に優れています。</p>`,
+    },
+    fr: {
+      title: 'Corriger rayures, poussière et grain',
+      desc: 'Quand le lissage médian suffit — et quand la restauration IA vaut l’attente.',
+      body: `<p>Rayures et poussière apparaissent comme de fines lignes claires ou sombres, le grain comme un chatoiement uniforme. Le traitement diffère légèrement.</p><h2>Ce que fait l’outil local</h2><p>Le curseur rayures & bruit applique un filtre médian 3×3 : chaque pixel devient la médiane de son voisinage, ce qui supprime les points isolés sans flouter les vrais contours comme un flou classique. La force est fondue avec l’original pour préserver les détails.</p><h2>À utiliser avec parcimonie</h2><p>Partez d’une valeur basse et inspectez avec le curseur avant/après. Trop de filtrage médian donne un aspect plastique à la peau et peut effacer des détails fins comme les cheveux et les textiles.</p><h2>Quand passer à l’IA</h2><p>Les rayures profondes traversant les visages, les grandes taches ou les fissures exigent une reconstruction sensible au contenu. L’amélioration IA avec GFPGAN reconstruit des traits du visage qu’aucun filtre simple ne retrouve.</p><h2>Prévention pour le prochain scan</h2><p>Essuyez les tirages avec un chiffon propre, sec et doux avant numérisation, et nettoyez la vitre du scanner. Retirer la poussière physiquement vaut toujours mieux que numériquement.</p>`,
+    },
+    de: {
+      title: 'Kratzer, Staub und Korn in alten Fotos korrigieren',
+      desc: 'Wann Mittelungsglättung reicht — und wann sich die KI-Restaurierung lohnt.',
+      body: `<p>Kratzer und Staub zeigen sich als dünne helle oder dunkle Linien, Korn als gleichmäßiges Sprenkel. Die Behandlung unterscheidet sich leicht.</p><h2>Was das lokale Werkzeug tut</h2><p>Der Kratzer- & Rausch-Slider wendet einen 3×3-Medianfilter an: Jedes Pixel wird durch den Median seiner Nachbarschaft ersetzt — das entfernt isolierte Flecken, ohne echte Kanten so stark zu verwischen wie ein Weichzeichner. Die Stärke wird mit dem Original gemischt, Details bleiben erhalten.</p><h2>Sparsam einsetzen</h2><p>Starten Sie mit niedrigen Werten und prüfen Sie mit dem Vorher/Nachher-Slider. Zu viel Medianfilterung lässt Haut plastisch wirken und kann feine Details wie Haare und Stofftextur auslöschen.</p><h2>Wann die KI besser ist</h2><p>Tiefe Kratzer über Gesichtern, großflächige Flecken oder Risse brauchen inhaltsbewusste Rekonstruktion. Die KI-Verbesserung mit GFPGAN stellt Gesichtszüge wieder her, die einfache Filter nicht zurückholen.</p><h2>Vorbeugen für den nächsten Scan</h2><p>Abzüge vor dem Scannen mit sauberem, trockenem, weichem Tuch abwischen und die Scannerplatte reinigen. Staub physisch zu entfernen ist immer besser als digital.</p>`,
     },
   },
   {
@@ -245,6 +290,21 @@ const GUIDES = [
       desc: '로컬 브라우저 보정과 AI 향상의 속도·프라이버시·복원 품질을 비교합니다.',
       body: `<p>Aixuno Restore는 의도적으로 두 가지 엔진을 제공합니다. 즉시 결과를 내는 로컬 보정과 더 깊이 들어가는 AI 향상입니다. 상황에 맞게 고르면 시간도 아끼고 프라이버시도 지킬 수 있습니다.</p><h2>속도</h2><p>로컬 보정은 큰 사진에서도 거의 즉시 끝납니다. AI 향상은 모델이 CPU에서 실행되기 때문에 보통 10–60초 걸립니다.</p><h2>프라이버시</h2><p>로컬 처리는 아무것도 업로드하지 않아 민감한 가족사진에 가장 적합합니다. AI 향상은 한 번만 업로드되며, 업로드 파일과 결과 모두 24시간 이내에 삭제됩니다.</p><h2>각각 잘하는 일</h2><p>로컬: 변색, 누렇게 바램, 낮은 대비, 가벼운 입자, 살짝 흐릿함. AI: 얼굴 디테일 재구성, 2배–4배 업스케일, 더 깊은 손상.</p><h2>실전 요령</h2><p>먼저 로컬 보정을 적용하고 비포/애프터 슬라이더로 확인하세요. 얼굴 디테일이 여전히 부족하거나 사진이 너무 작아 쓰기 어렵다면, 그 사진에만 AI 향상을 사용하세요.</p>`,
     },
+    ja: {
+      title: 'AI 復元とローカル修正、どちらを使う？',
+      desc: 'ローカル修正と AI 拡張の速度・プライバシー・復元品質を比較します。',
+      body: `<p>Aixuno Restore はあえて2つのエンジンを用意しています。即時のローカル修正と、より重い AI 拡張です。正しく選べば時間の節約になり、プライバシーも守れます。</p><h2>速度</h2><p>ローカル修正は大きな写真でもほぼ一瞬。AI 拡張はモデルが CPU で動くため、通常 10～60 秒かかります。</p><h2>プライバシー</h2><p>ローカル処理は何もアップロードしません——センシティブな家族写真に最適です。AI 拡張は一度だけアップロードされ、送信と結果の両方が24時間以内に削除されます。</p><h2>それぞれの得意分野</h2><p>ローカル：黄ばみ、色あせ、低コントラスト、軽い粒状感、かすかなぼけ。AI：顔の再構築、2～4倍のアップスケール、より深い損傷。</p><h2>実用ルール</h2><p>まずローカル修正を試し、ビフォー/アフターのスライダーで確認。それでも顔にディテールが足りない、またはプリントが小さすぎて使えない場合、その写真だけ AI 拡張を実行しましょう。</p>`,
+    },
+    fr: {
+      title: 'Restauration IA ou retouche locale : que choisir ?',
+      desc: 'Comparez vitesse, confidentialité et qualité entre la retouche locale et l’amélioration IA.',
+      body: `<p>Aixuno Restore propose volontairement deux moteurs : une retouche locale instantanée et une amélioration IA plus lourde. Bien choisir fait gagner du temps et protège votre vie privée.</p><h2>Vitesse</h2><p>La retouche locale est quasi instantanée, même sur de grandes photos. L’amélioration IA prend généralement 10–60 secondes, les modèles tournant sur CPU.</p><h2>Confidentialité</h2><p>Le traitement local ne téléverse rien — idéal pour les photos de famille sensibles. L’amélioration IA envoie une fois, puis supprime envoi et résultat sous 24 heures.</p><h2>Points forts respectifs</h2><p>Local : jaunissement, délavage, faible contraste, grain léger, flou léger. IA : reconstruction des visages, upscaling 2×–4×, dégâts plus profonds.</p><h2>Règle pratique</h2><p>Essayez d’abord la retouche locale et regardez le curseur avant/après. Si les visages manquent toujours de détail ou si le tirage est trop petit, lancez l’amélioration IA sur cette photo.</p>`,
+    },
+    de: {
+      title: 'KI-Restaurierung vs. lokale Korrektur: Was nehmen?',
+      desc: 'Geschwindigkeit, Datenschutz und Restaurierungsqualität im Vergleich.',
+      body: `<p>Aixuno Restore bietet bewusst zwei Engines: die sofortige lokale Korrektur und die schwerere KI-Verbesserung. Die richtige Wahl spart Zeit und schützt die Privatsphäre.</p><h2>Geschwindigkeit</h2><p>Die lokale Korrektur ist selbst bei großen Fotos quasi sofort fertig. Die KI-Verbesserung dauert typischerweise 10–60 Sekunden, da die Modelle auf CPU laufen.</p><h2>Datenschutz</h2><p>Lokale Verarbeitung lädt nichts hoch — ideal für sensible Familienfotos. Die KI-Verbesserung lädt einmal hoch und löscht Upload und Ergebnis innerhalb von 24 Stunden.</p><h2>Stärken</h2><p>Lokal: Vergilbung, Verblassen, niedriger Kontrast, leichtes Korn, leichte Unschärfe. KI: Gesichtsrekonstruktion, 2–4× Upscaling, tiefere Schäden.</p><h2>Praktische Regel</h2><p>Zuerst die lokale Korrektur probieren und den Vorher/Nachher-Slider prüfen. Fehlen Gesichtsdetails weiterhin oder ist der Abzug zu klein, führen Sie für dieses Foto die KI-Verbesserung aus.</p>`,
+    },
   },
   {
     slug: 'phone-photo-restore-tips',
@@ -262,6 +322,21 @@ const GUIDES = [
       title: '복원 효과를 높이는 휴대폰 촬영 요령',
       desc: '휴대폰으로 옛날 인화지를 잘 촬영하는 방법으로 복원 결과까지 개선하세요.',
       body: `<p>디지털 사본의 품질이 이후 모든 결과의 한계를 정합니다. 작은 습관 몇 가지가 큰 차이를 만듭니다.</p><h2>고른 간접광 사용하기</h2><p>창가의 자연광이 가장 좋습니다. 직사광선, 플래시, 혼합 조명은 보정하기 어려운 반사와 색캐스트를 만들므로 피하세요.</p><h2>정면에서 수직으로 촬영하기</h2><p>휴대폰을 인화지와 평행하게 두세요. 기울어진 촬영은 이미지를 늘어나게 하고 한쪽의 실효 해상도를 떨어뜨립니다.</p><h2>화면을 채우되, 사진을 잘라내지 않기</h2><p>인화지 주위에 작은 여백을 남기세요. 나중에 잘라낼 수는 있지만, 담지 못한 디테일은 되살릴 수 없습니다.</p><h2>인화지를 평평하게 유지하기</h2><p>평평한 곳에 놓고, 깨끗하고 마른 손이나 두꺼운 책으로 몇 분간 살며시 눌러 뒤집힌 귀퉁이를 펴주세요.</p><h2>그다음 복원하기</h2><p>Aixuno Restore에 업로드하고 로컬 보정으로 시작하세요. 얼굴이나 작은 디테일이 여전히 흐릿할 때만 AI 향상을 사용하세요.</p>`,
+    },
+    ja: {
+      title: '復元効果を高めるスマホ撮影のコツ',
+      desc: '古いプリントをスマホで上手に撮る方法で、復元結果まで良くしましょう。',
+      body: `<p>デジタルコピーの品質が、その後すべての上限を決めます。小さな習慣が大きな差を生みます。</p><h2>均一な間接光を使う</h2><p>窓際の自然光が理想的です。直射日光・フラッシュ・混合光源は、補正しづらい反射と色かぶりを生むため避けてください。</p><h2>真上から真っすぐ撮る</h2><p>スマホをプリントと平行に保ちます。傾いた撮影は画像を引き伸ばし、片側の実効解像度を下げてしまいます。</p><h2>画面を埋めるが、写真を切り込まない</h2><p>プリントの周りに少し余白を残します。後から切り取ることはできても、撮られていないディテールは取り戻せません。</p><h2>プリントを平らに保つ</h2><p>平らな場所に置き、きれいで乾いた両手や分厚い本で数分やさしく抑えて、丸まった角を伸ばしてください。</p><h2>そして復元へ</h2><p>Aixuno Restore にアップロードし、まずローカル修正から始める。顔や細部がまだぼやしているときだけ AI 拡張を使いましょう。</p>`,
+    },
+    fr: {
+      title: 'Conseils photo au téléphone pour une meilleure restauration',
+      desc: 'Comment photographier les vieux tirages avec votre téléphone pour de meilleurs résultats.',
+      body: `<p>La qualité de votre copie numérique borne tout ce qui suit. Quelques petites habitudes changent tout.</p><h2>Une lumière indirecte et uniforme</h2><p>La lumière du jour près d’une fenêtre est idéale. Évitez plein soleil, flash et lumières mêlées : ils créent reflets et dominantes difficiles à corriger.</p><h2>Tirez bien d’aplomb</h2><p>Tenez le téléphone parallèle au tirage. Un cadrage incliné étire l’image et réduit la résolution utile d’un côté.</p><h2>Remplissez le cadre, sans rogner la photo</h2><p>Laissez une petite marge autour du tirage. Vous rognerez plus tard ; on ne récupère jamais des détails jamais capturés.</p><h2>Gardez le tirage bien à plat</h2><p>Posé sur une surface plane ; lissez doucement les coins gondolés avec des mains propres et sèches, ou sous un gros livre quelques minutes.</p><h2>Restaurez ensuite</h2><p>Téléversez sur Aixuno Restore, commencez par la retouche locale, et n’utilisez l’amélioration IA que si les visages ou petits détails restent mous.</p>`,
+    },
+    de: {
+      title: 'Handyfoto-Tipps für bessere Restaurierung',
+      desc: 'Wie Sie alte Abzüge mit dem Handy fotografieren, damit die Restaurierung besser gelingt.',
+      body: `<p>Die Qualität der digitalen Kopie begrenzt alles Weitere. Kleine Gewohnheiten machen einen großen Unterschied.</p><h2>Gleichmäßiges, indirektes Licht nutzen</h2><p>Tageslicht am Fenster ist ideal. Vermeiden Sie direkte Sonne, Blitz und Mischlicht — sie erzeugen schwer korrigierbare Reflexionen und Farbstiche.</p><h2>Genau von oben fotografieren</h2><p>Das Handy parallel zum Abzug halten. Geneigte Aufnahmen strecken das Bild und senken die effektive Auflösung auf einer Seite.</p><h2>Den Rahmen füllen, aber nicht ins Foto schneiden</h2><p>Ein kleiner Rand um den Abzug bleibt. Später lässt sich zuschneiden — nie erfasste Details sind unwiederbringlich.</p><h2>Den Abzug flach halten</h2><p>Auf ebener Fläche legen und gekräuselte Ecken mit sauberen, trockenen Händen oder einem dicken Buch sanft einige Minuten glätten.</p><h2>Dann restaurieren</h2><p>Auf Aixuno Restore hochladen, mit der lokalen Korrektur beginnen — KI-Verbesserung nur nutzen, wenn Gesichter oder feine Details noch weich wirken.</p>`,
     },
   },
 ];
@@ -455,6 +530,21 @@ for (const lang of LANGS) {
       desc: '옛날 사진 복원 실전 가이드: 변색, 흠집, AI와 로컬 비교, 휴대폰 촬영 요령.',
       body: `<p>가장 흔한 복원 작업을 위한 실전 가이드입니다.</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.ko.title}</a> — ${g.ko.desc}</li>`).join('')}</ul>`,
     },
+    ja: {
+      title: '写真復元ガイド',
+      desc: '古い写真の復元実践ガイド：色あせ、キズ、AI とローカルの比較、スマホ撮影のコツ。',
+      body: `<p>よくある復元タスクのための実践ガイドです。</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.ja.title}</a> — ${g.ja.desc}</li>`).join('')}</ul>`,
+    },
+    fr: {
+      title: 'Guides de restauration photo',
+      desc: 'Guides pratiques : délavage, rayures, IA vs local, conseils de photo au téléphone.',
+      body: `<p>Des parcours pratiques pour les tâches de restauration courantes.</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.fr.title}</a> — ${g.fr.desc}</li>`).join('')}</ul>`,
+    },
+    de: {
+      title: 'Anleitungen zur Fotorestaurierung',
+      desc: 'Praktische Anleitungen: Verblassen, Kratzer, KI vs. lokal, Handyfoto-Tipps.',
+      body: `<p>Praktische Rundgänge für häufige Restaurierungsaufgaben.</p><ul>${GUIDES.map((g) => `<li><a href="./${g.slug}.html">${g.de.title}</a> — ${g.de.desc}</li>`).join('')}</ul>`,
+    },
   }[lang];
   written.push(writePage(lang, 'index', data, true));
 }
@@ -487,6 +577,70 @@ const koHome = home
   .replace(/\{ "@type": "HowToStep", "name": "Compare and download", "text": "Drag the before\/after slider to inspect the result, then download\." \}/, '{ "@type": "HowToStep", "name": "비교 후 다운로드", "text": "비포/애프터 슬라이더로 결과를 확인한 뒤 다운로드하세요." }');
 mkdirSync(join(root, 'ko'), { recursive: true });
 writeFileSync(join(root, 'ko', 'index.html'), koHome);
+
+// ja/fr/de 首页：与 zh/ko 同一派生模式（替换 SEO 头部与 HowTo JSON-LD）
+const HOME_INTL = {
+  ja: {
+    htmlLang: 'ja',
+    title: '古い写真の無料オンライン復元 — AI 写真修復 | Aixuno Restore',
+    desc: '色あせた古い写真を無料でオンライン復元。ブラウザ内のローカル補正で黄ばみ・キズ・ぼけを数秒で改善、GFPGAN・Real-ESRGAN による AI 深度復元も。登録不要、ファイルは24時間後に自動削除。',
+    ogSiteName: '古い写真の無料オンライン復元 | Aixuno Restore',
+    ogDesc: '色あせ・キズ・ぼけを数秒で修正。ローカルのブラウザ補正と AI 深度復元を、無料・登録不要で。',
+    ldDesc: 'ブラウザ内ローカル補正と AI 深度復元に対応する、無料のオンライン古写真復元ツール。',
+    howto: {
+      name: '古い写真をオンラインで復元する方法',
+      s1: { name: '写真をアップロード', text: 'スキャンしたプリントや古い写真のスマホ撮影をドラッグしてください。' },
+      s2: { name: '調整または AI へ', text: '色あせ補正・シャープ化・キズ平滑化を調整するか、AI 拡張をクリックしてください。' },
+      s3: { name: '比較してダウンロード', text: 'ビフォー/アフターのスライダーで結果を確認してから、ダウンロードしてください。' },
+    },
+  },
+  fr: {
+    htmlLang: 'fr',
+    title: 'Restauration de vieilles photos gratuite en ligne — IA | Aixuno Restore',
+    desc: 'Restaurez gratuitement vos vieilles photos en ligne. Correction locale dans le navigateur du jaunissement, des rayures et du flou en secondes — plus restauration profonde par IA GFPGAN et Real-ESRGAN. Sans inscription, fichiers supprimés sous 24h.',
+    ogSiteName: 'Restauration photo gratuite en ligne | Aixuno Restore',
+    ogDesc: 'Corrigez délavage, rayures et flou en quelques secondes. Retouche locale dans le navigateur et restauration IA, gratuites et sans inscription.',
+    ldDesc: 'Outil gratuit de restauration de vieilles photos en ligne : retouches locales dans le navigateur et restauration profonde par IA.',
+    howto: {
+      name: 'Comment restaurer une vieille photo en ligne',
+      s1: { name: 'Téléverser la photo', text: 'Glissez un tirage scannisé ou la photo d’un vieux cliché prise au téléphone.' },
+      s2: { name: 'Ajuster ou utiliser l’IA', text: 'Réglez le délavage, la netteté et le lissage des rayures, ou cliquez sur Amélioration IA.' },
+      s3: { name: 'Comparer et télécharger', text: 'Vérifiez le résultat avec le curseur avant/après, puis téléchargez.' },
+    },
+  },
+  de: {
+    htmlLang: 'de',
+    title: 'Alte Fotos kostenlos online restaurieren — mit KI | Aixuno Restore',
+    desc: 'Alte Fotos kostenlos online restaurieren. Lokale Browser-Korrektur von Vergilbung, Kratzern und Unschärfe in Sekunden — plus KI-Tiefenrestaurierung mit GFPGAN und Real-ESRGAN. Ohne Anmeldung, Dateien werden nach 24h gelöscht.',
+    ogSiteName: 'Alte Fotos kostenlos online restaurieren | Aixuno Restore',
+    ogDesc: 'Verblassen, Kratzer und Unschärfe in Sekunden korrigieren. Lokale Browser-Korrektur und KI-Restaurierung — kostenlos, ohne Anmeldung.',
+    ldDesc: 'Kostenloses Online-Werkzeug zur Restaurierung alter Fotos: lokale Browser-Korrekturen und KI-Tiefenrestaurierung.',
+    howto: {
+      name: 'So restaurieren Sie ein altes Foto online',
+      s1: { name: 'Foto hochladen', text: 'Ziehen Sie einen gescannten Abzug oder ein Handyfoto eines alten Bilds hinein.' },
+      s2: { name: 'Justieren oder KI nutzen', text: 'Verblassen-Korrektur, Schärfung und Kratzerglättung anpassen — oder KI-Verbesserung klicken.' },
+      s3: { name: 'Vergleichen und herunterladen', text: 'Ergebnis mit dem Vorher/Nachher-Slider prüfen, dann herunterladen.' },
+    },
+  },
+};
+
+for (const [lang, cfg] of Object.entries(HOME_INTL)) {
+  const localeHome = home
+    .replace('<html lang="en">', `<html lang="${cfg.htmlLang}">`)
+    .replace(/<title>[^<]*<\/title>/, `<title>${cfg.title}</title>`)
+    .replace(/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${cfg.desc}" />`)
+    .replace(/<link rel="canonical" href="[^"]*" \/>/, `<link rel="canonical" href="https://restore.aixuno.com/${lang}/" />`)
+    .replace(/content="Old Photo Restoration Online Free \| Aixuno Restore"/, `content="${cfg.ogSiteName}"`)
+    .replace(/content="Fix fading, scratches and blur in seconds\. Local browser fixes plus AI deep restoration\. Free, no sign-up\."/, `content="${cfg.ogDesc}"`)
+    .replace(/<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="https://restore.aixuno.com/${lang}/" />`)
+    .replace(/"description": "Free online old photo restoration with local browser fixes and AI deep restoration\."/, `"description": "${cfg.ldDesc}"`)
+    .replace(/"name": "How to restore an old photo online"/, `"name": "${cfg.howto.name}"`)
+    .replace(/\{ "@type": "HowToStep", "name": "Upload your photo", "text": "Drag in a scanned print or a phone photo of an old picture\." \}/, `{ "@type": "HowToStep", "name": "${cfg.howto.s1.name}", "text": "${cfg.howto.s1.text}" }`)
+    .replace(/\{ "@type": "HowToStep", "name": "Tune or go AI", "text": "Adjust fade correction, sharpening and scratch smoothing, or click AI Enhance\." \}/, `{ "@type": "HowToStep", "name": "${cfg.howto.s2.name}", "text": "${cfg.howto.s2.text}" }`)
+    .replace(/\{ "@type": "HowToStep", "name": "Compare and download", "text": "Drag the before\/after slider to inspect the result, then download\." \}/, `{ "@type": "HowToStep", "name": "${cfg.howto.s3.name}", "text": "${cfg.howto.s3.text}" }`);
+  mkdirSync(join(root, lang), { recursive: true });
+  writeFileSync(join(root, lang, 'index.html'), localeHome);
+}
 
 // en + zh + ko 三语路径组
 const allPaths = [
@@ -587,7 +741,7 @@ writeFileSync(
 
 writeFileSync(
   join(root, 'public', 'llms.txt'),
-  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
+  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Japanese home: https://restore.aixuno.com/ja/\n- French home: https://restore.aixuno.com/fr/\n- German home: https://restore.aixuno.com/de/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
 );
 
 console.log(`generated ${written.length + 2} pages + sitemap/robots/llms (${LANGS.length} languages)`);

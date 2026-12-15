@@ -16,7 +16,10 @@ const pages = [
   'guides/phone-photo-restore-tips',
 ];
 
-const all = [...pages, ...pages.map((p) => `zh/${p}`), ...pages.map((p) => `ko/${p}`)];
+const all = [
+  ...pages,
+  ...['zh', 'ko', 'ja', 'fr', 'de'].flatMap((lang) => pages.map((p) => `${lang}/${p}`)),
+];
 
 export default defineConfig({
   build: {
