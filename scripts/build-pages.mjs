@@ -23,6 +23,21 @@ const SUPPORT = [
       desc: 'Aixuno Restore는 브라우저 로컬 보정과 AI 딥 복원을 지원하는 무료 온라인 옛날사진 복원 도구입니다.',
       body: `<p>Aixuno Restore는 바랜 옛날 사진에 생기를 되살려 드립니다. 변색된 인화지, 누렇게 바랜 스캔본, 가벼운 흠집과 입자까지 몇 초 만에 브라우저에서 개선할 수 있습니다.</p><h2>로컬 우선, 필요할 때 AI</h2><p>빠른 보정은 Canvas 처리로 어떤 것도 기기를 벗어나지 않습니다. 사진이 더 큰 도움이 필요할 때는 AI 향상이 서버에서 오픈소스 모델 — 얼굴 보정용 GFPGAN, 2배–4배 업스케일링용 Real-ESRGAN — 을 실행하며, 업로드 파일과 결과물은 24시간 이내에 삭제됩니다.</p><h2>Aixuno 도구 가족</h2><p>Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 만듭니다: 마크다운 변환, 이미지 도구, 파일 압축, PDF 도구, AI 배경 제거, 문서 스캔, 옛날사진 복원, 영상 워터마크 제거.</p>`,
     },
+    ja: {
+      title: 'Aixuno Restore について',
+      desc: 'Aixuno Restore は、ブラウザ内のローカル修正と AI 深度復元を備えた無料オンライン写真復元ツールです。',
+      body: `<p>Aixuno Restore は、古い写真に新しい息を吹き込むお手伝いをします。色あせたプリント、黄ばんだスキャン、軽いキズや粒状感は、すべてブラウザの中で数秒で改善できます。</p><h2>ローカルファースト、必要なときだけ AI</h2><p>即時修正は Canvas 処理で行われ、端末の外に何も出ません。写真がより強い助けを必要とするときは、AI 拡張がオープンソースモデル——顔の高精細化 GFPGAN、2～4倍アップスケール Real-ESRGAN——をサーバーで実行し、アップロードと結果は24時間以内に削除されます。</p><h2>Aixuno ツールファミリー</h2><p>Aixuno は無料でプライバシーを尊重するブラウザツールを提供します：Markdown 変換、画像ツール、ファイル圧縮、PDF ツール、AI 切り抜き、ドキュメントスキャン、写真復元、動画ウォーターマーク削除。</p>`,
+    },
+    fr: {
+      title: 'À propos d’Aixuno Restore',
+      desc: 'Aixuno Restore est un outil gratuit de restauration photo en ligne : retouches locales dans le navigateur et restauration profonde par IA.',
+      body: `<p>Aixuno Restore aide vos vieilles photos à revivre. Tirages délavés, scans jaunis, rayures légères et grain : tout s’améliore en quelques secondes, directement dans votre navigateur.</p><h2>Local d’abord, IA si besoin</h2><p>La retouche instantanée utilise Canvas et ne quitte jamais votre appareil. Quand une photo a besoin de plus, l’amélioration IA exécute sur notre serveur des modèles open source — GFPGAN pour les visages, Real-ESRGAN pour l’upscaling 2×–4× — avec envois et résultats supprimés sous 24 heures.</p><h2>La famille Aixuno</h2><p>Aixuno conçoit des outils de navigateur gratuits et respectueux de la vie privée : conversion Markdown, outils d’image, compression, PDF, détourage, numérisation, restauration photo et suppression de filigrane vidéo.</p>`,
+    },
+    de: {
+      title: 'Über Aixuno Restore',
+      desc: 'Aixuno Restore ist ein kostenloses Online-Werkzeug zur Fotorestaurierung mit lokalen Browser-Korrekturen und KI-Tiefenrestaurierung.',
+      body: `<p>Aixuno Restore bringt alte Fotos zurück ins Leben. Verblichene Abzüge, vergilbte Scans, leichte Kratzer und Korn lassen sich in Sekunden direkt im Browser verbessern.</p><h2>Lokal zuerst, KI bei Bedarf</h2><p>Die Sofortkorrektur läuft per Canvas und verlässt Ihr Gerät nie. Braucht ein Foto mehr, führt die KI-Verbesserung auf unserem Server Open-Source-Modelle aus — GFPGAN für Gesichter, Real-ESRGAN für 2–4× Upscaling — mit Löschung von Upload und Ergebnis innerhalb von 24 Stunden.</p><h2>Die Aixuno-Familie</h2><p>Aixuno baut kostenlose, datenschutzfreundliche Browser-Tools: Markdown-Konvertierung, Bild-Tools, Komprimierung, PDF-Werkzeuge, Freistellung, Dokument-Scan, Fotorestaurierung und Wasserzeichen-Entfernung.</p>`,
+    },
   },
   {
     slug: 'contact',
@@ -41,6 +56,21 @@ const SUPPORT = [
       desc: 'Aixuno Restore 팀에 궁금한 점, 피드백 또는 제안을 보내주세요.',
       body: `<p>보내주신 모든 메시지를 확인하며, 보통 며칠 이내에 답변드립니다.</p><h2>이메일</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>피드백</h2><p>버그를 발견하셨거나 기능 제안이 있으신가요? 사용하신 브라우저를 알려주시고, 가능하다면 예시 이미지를 함께 첨부해 주세요(사적인 가족 사진은 보내지 말아 주세요).</p>`,
     },
+    ja: {
+      title: 'お問い合わせ',
+      desc: 'Aixuno Restore チームへのご質問・フィードバック・連携のご相談を承ります。',
+      body: `<p>頂いたすべてのメッセージを確認し、通常数日以内にご返信します。</p><h2>メール</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>フィードバック</h2><p>バグの発見や機能のご提案はこちら。ご使用のブラウザをお知らせください。可能ならサンプル画像も添付してください（プライベートな家族写真はご遠慮ください）。</p>`,
+    },
+    fr: {
+      title: 'Nous contacter',
+      desc: 'Écrivez à l’équipe Aixuno Restore : questions, retours ou idées de partenariat.',
+      body: `<p>Nous lisons chaque message et répondons généralement sous quelques jours.</p><h2>E-mail</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>Retours</h2><p>Un bug repéré, une idée de fonction ? Indiquez le navigateur utilisé et joignez si possible une image d’exemple (merci d’éviter les photos de famille privées).</p>`,
+    },
+    de: {
+      title: 'Kontakt',
+      desc: 'Schreiben Sie dem Aixuno Restore Team: Fragen, Feedback oder Kooperationsideen.',
+      body: `<p>Wir lesen jede Nachricht und antworten meist innerhalb weniger Tage.</p><h2>E-Mail</h2><p><a href="mailto:hello@aixuno.com">hello@aixuno.com</a></p><h2>Feedback</h2><p>Fehler gefunden oder eine Feature-Idee? Nennen Sie uns Ihren Browser und hängen Sie nach Möglichkeit ein Beispielbild an (bitte keine privaten Familienfotos senden).</p>`,
+    },
   },
   {
     slug: 'changelog',
@@ -51,13 +81,28 @@ const SUPPORT = [
     },
     zh: {
       title: '更新日志',
-      desc: 'Aixuno 老照片修复的版本记录。',
+      desc: 'Aixuno 老照片修复的功能更新与版本记录：本地修复、AI 增强、批量处理等新特性均在此页面同步发布。',
       body: `<h2>v1.1.0 — 2026-11-26</h2><ul><li>新增韩语版本：全站页面、教程与政策页。</li></ul><h2>v1.0.0 — 2026-11-17</h2><ul><li>首次发布：本地褪色校正、锐化与划痕平滑。</li><li>AI 增强：GFPGAN 人脸增强与 Real-ESRGAN 超分。</li><li>前后对比滑块与 PNG 下载。</li><li>中英文版本、修复教程、FAQ 与完整政策页面。</li></ul>`,
     },
     ko: {
       title: '업데이트 내역',
-      desc: 'Aixuno Restore 출시 이력입니다.',
+      desc: 'Aixuno Restore의 기능 업데이트와 출시 이력입니다. 로컬 복원, AI 향상, 배치 처리 등 새 기능을 이 페이지에서 확인하세요.',
       body: `<h2>v1.1.0 — 2026년 11월 26일</h2><ul><li>한국어 버전 추가: 전체 페이지, 복원 가이드, 정책 페이지.</li></ul><h2>v1.0.0 — 2026년 11월 17일</h2><ul><li>첫 출시: 로컬 변색 보정, 선명도 강화, 흠집 완화.</li><li>AI 향상: GFPGAN 얼굴 보정 및 Real-ESRGAN 업스케일링.</li><li>비포/애프터 비교 슬라이더와 PNG 다운로드.</li><li>영어·중국어 버전, 복원 가이드, FAQ, 전체 정책 페이지.</li></ul>`,
+    },
+    ja: {
+      title: '更新履歴',
+      desc: 'Aixuno Restore の機能更新とリリース履歴。ローカル復元・AI 拡張などの新機能はこのページで確認できます。',
+      body: `<h2>v1.1.0 — 2026年11月26日</h2><ul><li>韓国語版を追加：全ページ・ガイド・ポリシーページ。</li></ul><h2>v1.0.0 — 2026年11月17日</h2><ul><li>初回リリース：ローカルの色あせ補正、シャープ化、キズ平滑化。</li><li>AI 拡張：GFPGAN による顔の高精細化と Real-ESRGAN のアップスケール。</li><li>ビフォー/アフター比較スライダーと PNG ダウンロード。</li><li>英語・中国語版、ガイド、FAQ、完全なポリシーページ。</li></ul>`,
+    },
+    fr: {
+      title: 'Journal des modifications',
+      desc: 'Historique des mises à jour d’Aixuno Restore : restauration locale, amélioration IA et autres nouveautés.',
+      body: `<h2>v1.1.0 — 26 novembre 2026</h2><ul><li>Ajout de la version coréenne : toutes les pages, guides et politiques.</li></ul><h2>v1.0.0 — 17 novembre 2026</h2><ul><li>Première version : correction du délavage, netteté et lissage des rayures en local.</li><li>Amélioration IA : visages avec GFPGAN et upscaling Real-ESRGAN.</li><li>Curseur avant/après et téléchargement PNG.</li><li> Versions anglaise et chinoise, guides, FAQ et pages de politique complètes.</li></ul>`,
+    },
+    de: {
+      title: 'Änderungsprotokoll',
+      desc: 'Versionsgeschichte von Aixuno Restore: lokale Restaurierung, KI-Verbesserung und weitere Neuigkeiten.',
+      body: `<h2>v1.1.0 — 26.11.2026</h2><ul><li>Koreanische Version hinzugefügt: alle Seiten, Anleitungen und Richtlinien.</li></ul><h2>v1.0.0 — 17.11.2026</h2><ul><li>Erstveröffentlichung: lokale Verblassen-Korrektur, Schärfung und Kratzerglättung.</li><li>KI-Verbesserung: GFPGAN-Gesichter und Real-ESRGAN-Upscaling.</li><li>Vorher/Nachher-Slider und PNG-Download.</li><li>Englische und chinesische Version, Anleitungen, FAQ und vollständige Richtlinien.</li></ul>`,
     },
   },
   {
@@ -77,6 +122,21 @@ const SUPPORT = [
       desc: 'Aixuno Restore가 사진을 처리하는 방식: 로컬 보정은 기기를 벗어나지 않으며, 클라우드 작업은 24시간 이내에 삭제됩니다.',
       body: `<p class="updated">최종 업데이트: 2026년 11월 17일</p><h2>로컬 도구 — 어떤 것도 기기를 벗어나지 않습니다</h2><p>빠른 사진 보정은 브라우저에서 전적으로 처리됩니다. 이미지는 업로드되지 않으며, 탭을 닫으면 모두 사라집니다.</p><h2>클라우드 도구 — 임시 처리</h2><ul><li>업로드하신 파일은 요청하신 작업을 수행하기 위해서만 보관됩니다.</li><li>업로드 파일과 결과물은 24시간 이내에 자동 삭제됩니다.</li><li>계정 가입이 필요 없으며, 파일을 판매하거나 제3자와 공유하지 않습니다.</li><li>AI 복원은 복원 이미지를 만들기 위해서만 사진을 처리 서버로 전송합니다.</li></ul><h2>보관하는 항목</h2><p>작업 수행에 필요한 파일과 작업 상태 기록만 보관하며, 둘 다 24시간 이내에 삭제됩니다. 언어 설정은 브라우저에만 저장됩니다.</p><h2>궁금한 점이 있으신가요?</h2><p>본 방침에 대한 문의는 privacy@aixuno.com으로 보내주세요.</p>`,
     },
+    ja: {
+      title: 'プライバシーポリシー',
+      desc: 'Aixuno Restore の写真の取り扱い：ローカル修正は端末外に出ず、クラウド処理は24時間以内に削除。',
+      body: `<p class="updated">最終更新：2026年11月17日</p><h2>ローカルツール——何も端末の外に出ません</h2><p>写真の即時修正は完全にブラウザ内で行われます。画像はアップロードされず、タブを閉じればすべて破棄されます。</p><h2>クラウドツール——一時的な処理</h2><ul><li>アップロードされたファイルは、ご依頼の処理を実行するためだけに保存されます。</li><li>アップロードと結果は24時間以内に自動削除されます。</li><li>アカウント登録は不要で、ファイルを販売・共有することはありません。</li><li>AI 復元は復元画像を生成するためだけに、写真を処理サービスへ送信します。</li></ul><h2>保存するもの</h2><p>処理の実行に必要なファイルとジョブ状態の記録のみで、どちらも24時間以内に削除されます。言語設定はブラウザ内にのみ保存されます。</p><h2>ご質問がある場合</h2><p>本ポリシーに関するお問い合わせは privacy@aixuno.com まで。</p>`,
+    },
+    fr: {
+      title: 'Politique de confidentialité',
+      desc: 'Comment Aixuno Restore traite vos photos : les retouches locales ne quittent jamais votre appareil, les tâches cloud sont supprimées sous 24 heures.',
+      body: `<p class="updated">Dernière mise à jour : 17 novembre 2026</p><h2>Outils locaux — rien ne quitte votre appareil</h2><p>La retouche instantanée tourne entièrement dans votre navigateur. Vos images ne sont jamais envoyées ; fermer l’onglet efface tout.</p><h2>Outils cloud — traitement temporaire</h2><ul><li>Les fichiers envoyés ne servent qu’à exécuter la tâche demandée.</li><li>Envois et résultats sont supprimés automatiquement sous 24 heures.</li><li>Aucun compte requis ; nous ne vendons ni ne partageons vos fichiers.</li><li>La restauration IA transmet votre photo à notre service uniquement pour produire l’image restaurée.</li></ul><h2>Ce que nous conservons</h2><p>Uniquement les fichiers nécessaires à votre tâche, plus le statut du traitement. Les deux disparaissent sous 24 heures. Votre préférence de langue reste locale à votre navigateur.</p><h2>Des questions ?</h2><p>Écrivez à privacy@aixuno.com pour toute question sur cette politique.</p>`,
+    },
+    de: {
+      title: 'Datenschutzerklärung',
+      desc: 'Wie Aixuno Restore mit Ihren Fotos umgeht: lokale Korrekturen verlassen nie Ihr Gerät, Cloud-Aufträge werden innerhalb von 24 Stunden gelöscht.',
+      body: `<p class="updated">Zuletzt aktualisiert: 17. November 2026</p><h2>Lokale Werkzeuge — nichts verlässt Ihr Gerät</h2><p>Die Sofortkorrektur läuft vollständig im Browser. Ihre Bilder werden nie hochgeladen; das Schließen des Tabs verwirft alles.</p><h2>Cloud-Werkzeuge — temporäre Verarbeitung</h2><ul><li>Hochgeladene Dateien dienen nur der Ausführung des gewünschten Auftrags.</li><li>Uploads und Ergebnisse werden innerhalb von 24 Stunden automatisch gelöscht.</li><li>Kein Konto nötig; wir verkaufen oder teilen Ihre Dateien nicht.</li><li>Die KI-Restaurierung sendet Ihr Foto ausschließlich zum Erzeugen des restaurierten Bildes an unseren Dienst.</li></ul><h2>Was wir speichern</h2><p>Nur die für Ihren Auftrag nötigen Dateien plus den Statusdatensatz. Beides wird innerhalb von 24 Stunden entfernt. Ihre Sprachwahl liegt lokal im Browser.</p><h2>Fragen?</h2><p>Zur Datenschutzerklärung erreichen Sie uns unter privacy@aixuno.com.</p>`,
+    },
   },
   {
     slug: 'terms',
@@ -87,13 +147,28 @@ const SUPPORT = [
     },
     zh: {
       title: '服务条款',
-      desc: 'Aixuno 老照片修复的使用条款。',
+      desc: 'Aixuno 老照片修复服务的使用条款：本地处理与 AI 增强功能的使用规范、隐私说明与免责声明，请在使用前仔细阅读。',
       body: `<p class="updated">最后更新：2026-11-17</p><h2>服务内容</h2><p>Aixuno 老照片修复提供免费在线照片修复，包括浏览器本地处理与可选的云端 AI 增强。服务按"现状"提供，不作任何形式的保证。</p><h2>可接受使用</h2><p>你承诺只上传自己拥有或有权编辑的照片，不得将本服务用于违法、侵权或有害内容。</p><h2>公平使用</h2><p>为保证免费服务对所有人可用，我们可能设置合理的每日配额或文件大小限制。</p><h2>责任限制</h2><p>我们不对间接损失、数据丢失或修复效果不满意承担责任。请始终保留原始照片的副本。</p>`,
     },
     ko: {
       title: '서비스 이용약관',
-      desc: 'Aixuno Restore 이용약관입니다.',
+      desc: 'Aixuno Restore 서비스의 이용약관입니다. 로컬 처리와 AI 향상 기능의 사용 규범과 개인정보 안내를 사용 전에 확인하세요.',
       body: `<p class="updated">최종 업데이트: 2026년 11월 17일</p><h2>서비스</h2><p>Aixuno Restore는 브라우저 로컬 처리와 선택적 클라우드 AI 향상을 포함한 무료 온라인 사진 복원을 제공합니다. 서비스는 어떠한 보증도 없이 "있는 그대로" 제공됩니다.</p><h2>이용 준수</h2><p>본인이 소유하거나 편집할 권리가 있는 사진만 업로드하셔야 하며, 불법적이거나 권리를 침해하거나 유해한 목적으로 서비스를 사용해서는 안 됩니다.</p><h2>공정 이용</h2><p>무료 서비스를 모두에게 지속적으로 제공하기 위해 합리적인 일일 사용량이나 파일 크기 제한을 적용할 수 있습니다.</p><h2>책임 제한</h2><p>간접 손해, 데이터 손실, 복원 결과에 대한 불만에 대해서는 책임을 지지 않습니다. 원본 사진은 항상 별도로 보관해 주세요.</p>`,
+    },
+    ja: {
+      title: '利用規約',
+      desc: 'Aixuno Restore の利用規約。ローカル処理と AI 拡張機能の使用規範を、ご利用前にご確認ください。',
+      body: `<p class="updated">最終更新：2026年11月17日</p><h2>サービス内容</h2><p>Aixuno Restore は、ブラウザ内のローカル処理とオプションのクラウド AI 拡張を含む無料オンライン写真復元を提供します。サービスはいかなる保証もなく「現状のまま」提供されます。</p><h2>許可される利用</h2><p>ご自身が所有しているか編集権利のある写真のみをアップロードし、違法・権利侵害・有害な目的で本サービスを使用しないことに同意するものとします。</p><h2>公平な利用</h2><p>無料サービスをすべての方に提供し続けるため、妥当な1日の利用枠やファイルサイズ制限を設ける場合があります。</p><h2>責任の制限</h2><p>間接的損害、データ損失、復元結果への不満について責任を負いません。元の写真は必ず別途保管してください。</p>`,
+    },
+    fr: {
+      title: 'Conditions d’utilisation',
+      desc: 'Conditions d’utilisation d’Aixuno Restore. Veuillez lire les règles d’usage du traitement local et de l’IA avant de commencer.',
+      body: `<p class="updated">Dernière mise à jour : 17 novembre 2026</p><h2>Le service</h2><p>Aixuno Restore fournit une restauration photo en ligne gratuite, incluant le traitement local dans le navigateur et l’amélioration IA en cloud en option. Le service est fourni « en l’état », sans garantie d’aucune sorte.</p><h2>Usage acceptable</h2><p>Vous acceptez de téléverser uniquement des photos que vous possédez ou avez le droit de modifier, et de ne pas utiliser le service pour des contenus illicites, contrefaisants ou nuisibles.</p><h2>Usage équitable</h2><p>Nous pouvons appliquer des quotas quotidiens ou des limites de taille raisonnables pour garder le service gratuit et accessible à tous.</p><h2>Responsabilité</h2><p>Nous ne sommes pas responsables des dommages indirects, pertes de données ou résultats insatisfaisants. Conservez toujours une copie de vos photos d’origine.</p>`,
+    },
+    de: {
+      title: 'Nutzungsbedingungen',
+      desc: 'Nutzungsbedingungen für Aixuno Restore. Bitte lesen Sie vor der Nutzung die Regeln für lokale Verarbeitung und KI-Verbesserung.',
+      body: `<p class="updated">Zuletzt aktualisiert: 17. November 2026</p><h2>Der Dienst</h2><p>Aixuno Restore bietet kostenlose Online-Fotorestaurierung mit lokaler Browser-Verarbeitung und optionaler Cloud-KI-Verbesserung. Der Dienst wird „wie besehen“ und ohne jegliche Gewährleistung bereitgestellt.</p><h2>Zulässige Nutzung</h2><p>Sie stimmen zu, nur Fotos hochzuladen, die Ihnen gehören oder die Sie bearbeiten dürfen, und den Dienst nicht für rechtswidrige, rechtverletzende oder schädliche Inhalte zu nutzen.</p><h2>Faire Nutzung</h2><p>Um den kostenlosen Dienst für alle verfügbar zu halten, können wir angemessene Tageskontingente oder Größenlimits anwenden.</p><h2>Haftung</h2><p>Wir haften nicht für indirekte Schäden, Datenverluste oder unbefriedigende Ergebnisse. Bewahren Sie immer eine Kopie Ihrer Originalfotos auf.</p>`,
     },
   },
   {
@@ -180,7 +255,7 @@ const GUIDES = [
     },
     zh: {
       title: '手机翻拍技巧，让修复效果更好',
-      desc: '如何用手机翻拍老照片，让后续修复事半功倍。',
+      desc: '如何用手机翻拍老照片：光线、角度与分辨率的实用技巧，让翻拍底子更好，后续 AI 修复事半功倍。',
       body: `<p>数字副本的质量决定了后续修复的上限。几个小习惯能带来很大差别。</p><h2>使用均匀、间接的光线</h2><p>窗边的自然光最理想。避免直射阳光、闪光灯和混合光源，它们会产生难以校正的反光与色偏。</p><h2>垂直向下拍摄</h2><p>让手机与照片保持平行。倾斜拍摄会拉伸画面，并降低一侧的有效分辨率。</p><h2>画面填满，但不要裁进照片</h2><p>在照片四周留一点边距。之后可以再裁剪，但未拍到的细节无法找回。</p><h2>保持照片平整</h2><p>把照片放在平面上，用干净干燥的双手或厚书轻压几分钟，抚平卷角。</p><h2>然后开始修复</h2><p>上传到 Aixuno 老照片修复，先用本地修复，仅当人脸或小细节仍然模糊时再使用 AI 增强。</p>`,
     },
     ko: {
@@ -192,22 +267,26 @@ const GUIDES = [
 ];
 
 // 语言注册表：每站新增语言时在此扩展一次即可
-const LANGS = ['en', 'zh', 'ko'];
+const LANGS = ['en', 'zh', 'ko', 'ja', 'fr', 'de'];
 const L10N = {
   en: { htmlLang: 'en', hrefLang: 'en', dir: '', inLanguage: 'en', brandSite: 'Restore', navGuides: 'Guides', navTool: 'Restore tool', footerAbout: 'About', footerContact: 'Contact', footerPrivacy: 'Privacy', footerTerms: 'Terms', footerDisclaimer: 'Disclaimer', footerChangelog: 'Changelog', home: 'Home', guides: 'Guides' },
   zh: { htmlLang: 'zh-CN', hrefLang: 'zh-CN', dir: '/zh', inLanguage: 'zh-CN', brandSite: '老照片修复', navGuides: '修复教程', navTool: '修复工具', footerAbout: '关于', footerContact: '联系我们', footerPrivacy: '隐私', footerTerms: '条款', footerDisclaimer: '免责声明', footerChangelog: '更新日志', home: '首页', guides: '修复教程' },
   ko: { htmlLang: 'ko', hrefLang: 'ko-KR', dir: '/ko', inLanguage: 'ko-KR', brandSite: '옛날사진 복원', navGuides: '복원 가이드', navTool: '복원 도구', footerAbout: '소개', footerContact: '문의하기', footerPrivacy: '개인정보', footerTerms: '약관', footerDisclaimer: '면책조항', footerChangelog: '업데이트 내역', home: '홈', guides: '복원 가이드' },
+  ja: { htmlLang: 'ja', hrefLang: 'ja', dir: '/ja', inLanguage: 'ja', brandSite: '写真復元', navGuides: 'ガイド', navTool: '復元ツール', footerAbout: '概要', footerContact: 'お問い合わせ', footerPrivacy: 'プライバシー', footerTerms: '利用規約', footerDisclaimer: '免責事項', footerChangelog: '更新履歴', home: 'ホーム', guides: 'ガイド' },
+  fr: { htmlLang: 'fr', hrefLang: 'fr', dir: '/fr', inLanguage: 'fr', brandSite: 'Restauration', navGuides: 'Guides', navTool: 'Outil de restauration', footerAbout: 'À propos', footerContact: 'Contact', footerPrivacy: 'Confidentialité', footerTerms: 'Conditions', footerDisclaimer: 'Avertissement', footerChangelog: 'Modifications', home: 'Accueil', guides: 'Guides' },
+  de: { htmlLang: 'de', hrefLang: 'de', dir: '/de', inLanguage: 'de', brandSite: 'Fotorestaurierung', navGuides: 'Anleitungen', navTool: 'Restaurierungswerkzeug', footerAbout: 'Über uns', footerContact: 'Kontakt', footerPrivacy: 'Datenschutz', footerTerms: 'Nutzungsbedingungen', footerDisclaimer: 'Haftungsausschluss', footerChangelog: 'Änderungsprotokoll', home: 'Startseite', guides: 'Anleitungen' },
 };
 
 function layout({ lang, title, desc, path, body, isGuide }) {
   const L = L10N[lang];
   const canonical = `https://restore.aixuno.com${L.dir}${path}`;
+  const altLinks = LANGS.map(
+    (l) => `<link rel="alternate" hreflang="${L10N[l].hrefLang}" href="https://restore.aixuno.com${L10N[l].dir}${path}" />`
+  ).join('');
   const enUrl = `https://restore.aixuno.com${path}`;
-  const zhUrl = `https://restore.aixuno.com/zh${path}`;
-  const koUrl = `https://restore.aixuno.com/ko${path}`;
   const cssHref = '/src/site.css';
   const siteName = 'Aixuno Restore';
-  const homeUrl = `https://restore.aixuno.com/${lang === 'zh' ? 'zh/' : lang === 'ko' ? 'ko/' : ''}`;
+  const homeUrl = `https://restore.aixuno.com/${L.dir ? `${L.dir}/` : ''}`;
   const isGuideIndex = path === '/guides/index.html';
   const crumbs = [
     { '@type': 'ListItem', position: 1, name: L.home, item: homeUrl },
@@ -217,7 +296,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
       '@type': 'ListItem',
       position: 2,
       name: L.guides,
-      item: `https://restore.aixuno.com/${L.dir}/guides/`,
+      item: `https://restore.aixuno.com/${L.dir ? `${L.dir}/` : ''}guides/`,
     });
     crumbs.push({ '@type': 'ListItem', position: 3, name: title, item: canonical });
   } else {
@@ -272,9 +351,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
     <meta name="description" content="${desc}" />
     <meta name="theme-color" content="#4f46e5" />
     <link rel="canonical" href="${canonical}" />
-    <link rel="alternate" hreflang="en" href="${enUrl}" />
-    <link rel="alternate" hreflang="zh-CN" href="${zhUrl}" />
-    <link rel="alternate" hreflang="ko-KR" href="${koUrl}" />
+    ${altLinks}
     <link rel="alternate" hreflang="x-default" href="${enUrl}" />
     <meta property="og:type" content="${isGuide ? 'article' : 'website'}" />
     <meta property="og:site_name" content="Aixuno Restore" />
@@ -450,19 +527,20 @@ for (const p of allPaths) {
   const clean = p.endsWith('/') ? p : `${p}.html`;
   const rel = clean === '/' ? 'index.html' : clean.endsWith('/') ? `${clean.slice(1)}index.html` : clean.slice(1);
   const enUrl = `https://restore.aixuno.com${clean}`;
-  const zhUrl = `https://restore.aixuno.com/zh${clean}`;
-  const koUrl = `https://restore.aixuno.com/ko${clean}`;
-  // 每个页面都有英/中/韩三语版本，因此每条 URL 都附带完整的 hreflang 交替标注
-  for (const [loc, relFile] of [[enUrl, rel], [zhUrl, `zh/${rel}`], [koUrl, `ko/${rel}`]]) {
+  // 每个页面都有全部语言版本，因此每条 URL 都附带完整的 hreflang 交替标注
+  const alternates = LANGS.map(
+    (l) => `    <xhtml:link rel="alternate" hreflang="${L10N[l].hrefLang}" href="https://restore.aixuno.com${L10N[l].dir}${clean}"/>`
+  );
+  alternates.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl}"/>`);
+  for (const l of LANGS) {
+    const loc = `https://restore.aixuno.com${L10N[l].dir}${clean}`;
+    const relFile = l === 'en' ? rel : `${L10N[l].dir.replace(/^\//, '')}/${rel}`;
     urls.push(
       [
         '  <url>',
         `    <loc>${loc}</loc>`,
         `    <lastmod>${lastmod(relFile)}</lastmod>`,
-        `    <xhtml:link rel="alternate" hreflang="zh-CN" href="${zhUrl}"/>`,
-        `    <xhtml:link rel="alternate" hreflang="en" href="${enUrl}"/>`,
-        `    <xhtml:link rel="alternate" hreflang="ko-KR" href="${koUrl}"/>`,
-        `    <xhtml:link rel="alternate" hreflang="x-default" href="${enUrl}"/>`,
+        ...alternates,
         '  </url>',
       ].join('\n')
     );
