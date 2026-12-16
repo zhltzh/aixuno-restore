@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, statSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, statSync, existsSync, readdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -352,7 +352,7 @@ const L10N = {
   de: { htmlLang: 'de', hrefLang: 'de', dir: '/de', inLanguage: 'de', brandSite: 'Fotorestaurierung', navGuides: 'Anleitungen', navTool: 'Restaurierungswerkzeug', footerAbout: 'Über uns', footerContact: 'Kontakt', footerPrivacy: 'Datenschutz', footerTerms: 'Nutzungsbedingungen', footerDisclaimer: 'Haftungsausschluss', footerChangelog: 'Änderungsprotokoll', home: 'Startseite', guides: 'Anleitungen' },
 };
 
-function layout({ lang, title, desc, path, body, isGuide }) {
+function layout({ lang, title, desc, path, body, isGuide, howTo }) {
   const L = L10N[lang];
   const canonical = `https://restore.aixuno.com${L.dir}${path}`;
   const altLinks = LANGS.map(
@@ -414,6 +414,9 @@ function layout({ lang, title, desc, path, body, isGuide }) {
     });
   }
   ldGraph.push({ '@type': 'BreadcrumbList', itemListElement: crumbs });
+  if (howTo) {
+    ldGraph.push(howTo);
+  }
   const structuredData = JSON.stringify({ '@context': 'https://schema.org', '@graph': ldGraph });
   const homeLink = path.startsWith('/guides') ? '../index.html' : './index.html';
   const guidesLink = path.startsWith('/guides') ? './index.html' : './guides/index.html';
@@ -438,17 +441,6 @@ function layout({ lang, title, desc, path, body, isGuide }) {
     <meta name="twitter:image" content="https://restore.aixuno.com/og-image.png" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f46e5'/%3E%3Cpath fill='%23fff' d='M12 4.5A5.5 5.5 0 0 0 6.5 10c0 1.2.4 2.3 1 3.2l-2 3.3h3.1l1.5 2.5 2.6-4.4A5.5 5.5 0 1 0 12 4.5Zm0 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="${cssHref}" />
-    <link rel="preconnect" href="https://hm.baidu.com">
-    <link rel="dns-prefetch" href="https://hm.baidu.com">
-  <script>
-var _hmt = _hmt || [];
-(function() {
-  var hm = document.createElement("script");
-  hm.src = "https://hm.baidu.com/hm.js?ef887868142b18a0c32bd9e20da7d91f";
-  var s = document.getElementsByTagName("script")[0];
-  s.parentNode.insertBefore(hm, s);
-})();
-</script>
 <script type="application/ld+json">${structuredData}</script>
 </head>
   <body>
@@ -493,9 +485,48 @@ var _hmt = _hmt || [];
 `;
 }
 
+// HowTo JSON-LD for step-by-step guides (en edition first, per the GEO plan's
+// language tiering). Other locales reuse the en steps when a translation
+// object is not provided.
+const HOWTO_BY_SLUG = {
+  'restore-faded-family-photos': {
+    name: 'How to restore faded family photos online',
+    desc: 'A practical workflow for yellowed, washed-out family prints: scan, correct, sharpen and upscale.',
+    steps: [
+      ['Get a good digital copy', 'Scan at 300 dpi or higher if you can; otherwise photograph the print in bright, even, indirect light — no flash, no shadows.'],
+      ['Start with the local fix', 'Upload the photo to Aixuno Restore (restore.aixuno.com): fade correction removes the yellow cast and auto levels restore full contrast — free, in your browser.'],
+      ['Add sharpening carefully', 'Keep sharpening moderate; too much creates halos and amplifies grain. Turn on scratch & noise removal first on noisy scans.'],
+      ['Use AI for faces and small prints', 'When faces look soft or the original is small, click AI Enhance — GFPGAN rebuilds facial detail and Real-ESRGAN upscales 2×–4×.'],
+      ['Save and archive', 'Download the PNG, keep the original scan untouched, and store both.'],
+    ],
+  },
+};
+
+function buildHowTo(lang, slug, title, canonical) {
+  const h = HOWTO_BY_SLUG[slug];
+  if (!h) return null;
+  return {
+    '@type': 'HowTo',
+    name: h.name,
+    description: h.desc,
+    url: canonical,
+    inLanguage: L10N[lang].inLanguage,
+    isAccessibleForFree: true,
+    tool: [{ '@type': 'HowToTool', name: 'Aixuno Restore' }],
+    step: h.steps.map(([name, text], i) => ({
+      '@type': 'HowToStep',
+      position: i + 1,
+      name,
+      text,
+    })),
+  };
+}
+
 function writePage(lang, slug, data, isGuide) {
   const path = `${isGuide ? '/guides' : ''}/${slug}.html`;
-  const html = layout({ lang, title: data.title, desc: data.desc, path, body: data.body, isGuide });
+  const canonical = `https://restore.aixuno.com${L10N[lang].dir}${path}`;
+  const howTo = isGuide ? buildHowTo(lang, slug, data.title, canonical) : undefined;
+  const html = layout({ lang, title: data.title, desc: data.desc, path, body: data.body, isGuide, howTo });
   const file = join(root, L10N[lang].dir.replace(/^\//, ''), isGuide ? 'guides' : '', `${slug}.html`);
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, html);
@@ -768,5 +799,62 @@ writeFileSync(
   join(root, 'public', 'llms.txt'),
   `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\nWhen citing this site: Aixuno Restore (restore.aixuno.com)\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Japanese home: https://restore.aixuno.com/ja/\n- French home: https://restore.aixuno.com/fr/\n- German home: https://restore.aixuno.com/de/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
 );
+
+// ===== SSG 首屏语言水合 =====
+// data-i18n 的静态初始值是构建默认语言（zh），JS 挂载后才切换——
+// 搜索引擎与无 JS 用户看到的是中文。这里在构建期按目录语言把
+// data-i18n / data-i18n-aria 的初始值直接替换为对应语言（键值取自 src/i18n.js）。
+function extractStrings() {
+  const src = readFileSync(join(root, 'src', 'i18n.js'), 'utf8');
+  const strings = {};
+  for (const m of src.matchAll(/\n  (zh|en|ja|ko|fr|de): \{([\s\S]*?)\n  \},/g)) {
+    const map = {};
+    for (const p of m[2].matchAll(/^    (\w+): '((?:\\.|[^'])*)',$/gm)) {
+      map[p[1]] = p[2].replace(/\\'/g, "'");
+    }
+    strings[m[1]] = map;
+  }
+  return strings;
+}
+const STRINGS = extractStrings();
+const escHtml = (s) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+function hydrateStaticI18n(html, lang) {
+  const map = STRINGS[lang];
+  if (!map) return html;
+  html = html.replace(/(data-i18n="([^"]+)">)([\s\S]*?)(<\/)/g, (full, pre, key, old, post) => {
+    const v = map[key];
+    return v == null ? full : pre + escHtml(v) + post;
+  });
+  html = html.replace(/(data-i18n-aria="([^"]+)" aria-label=")([^"]*)(")/g, (full, pre, key, old, post) => {
+    const v = map[key];
+    return v == null ? full : pre + escHtml(v).replace(/"/g, '&quot;') + post;
+  });
+  return html;
+}
+{
+  const walkFiles = (dir, cb) => {
+    for (const name of readdirSync(dir)) {
+      const full = join(dir, name);
+      if (statSync(full).isDirectory()) walkFiles(full, cb);
+      else cb(full);
+    }
+  };
+  let hydrated = 0;
+  for (const lang of LANGS) {
+    const subtree = join(root, lang);
+    if (!existsSync(subtree)) continue;
+    walkFiles(subtree, (file) => {
+      if (!file.endsWith('.html')) return;
+      const html = readFileSync(file, 'utf8');
+      const out = hydrateStaticI18n(html, lang);
+      if (out !== html) {
+        writeFileSync(file, out);
+        hydrated++;
+      }
+    });
+  }
+  console.log(`fix-i18n-ssr: ${hydrated} pages hydrated to their locale`);
+}
 
 console.log(`generated ${written.length + 2} pages + sitemap/robots/llms (${LANGS.length} languages)`);

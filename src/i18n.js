@@ -38,6 +38,14 @@ const STRINGS = {
     r_ai_desc: 'Face enhancement, 2×–4× upscaling, deep scratch repair and colorization — processed on our server with open-source models (GFPGAN + Real-ESRGAN).',
     r_ai_btn: 'AI Enhance',
     r_ai_note: 'Cloud processing · your photo is auto-deleted after 24h',
+    r_ai_local_loading: 'Loading the local AI engine (~34MB, first time only)…',
+
+    r_ai_local_processing: 'Restoring locally',
+
+    r_ai_local_done: 'Restored locally — your photo never left this device.',
+
+    r_ai_local_failed: 'Local AI failed — switching to cloud processing.',
+
     r_ai_coming: 'AI Enhance is coming online soon — local restore works right now.',
     r_toast_too_large: 'Image is larger than 20MB',
     r_toast_not_image: 'Please choose an image file',
@@ -139,6 +147,10 @@ const STRINGS = {
     eco_desc_restore: 'Restore old photos free — local fixes plus AI deep restoration.',
     eco_site_watermark: 'Watermark Remover',
     eco_desc_watermark: 'Remove watermarks from videos you own.',
+    eco_site_idphoto: 'ID Photo Maker',
+    eco_desc_idphoto: 'Make standard ID photos online with size and background presets.',
+    eco_site_devtools: 'Dev Tools',
+    eco_desc_devtools: '40+ free browser utilities in one place.',
 
     footer_rights: 'Your photos, processed with care.',
     footer_about: 'About',
@@ -187,6 +199,14 @@ const STRINGS = {
     r_ai_desc: '人脸增强、2–4 倍超分、深度划痕修复与上色——由服务器上的开源模型（GFPGAN + Real-ESRGAN）处理。',
     r_ai_btn: 'AI 增强',
     r_ai_note: '云端处理 · 照片 24 小时后自动删除',
+    r_ai_local_loading: '正在加载本地 AI 引擎（约 34MB，仅首次）…',
+
+    r_ai_local_processing: '本地修复中',
+
+    r_ai_local_done: '本地修复完成——照片从未离开你的设备。',
+
+    r_ai_local_failed: '本地 AI 失败——已切换到云端处理。',
+
     r_ai_coming: 'AI 增强即将上线——本地修复现在即可使用。',
     r_toast_too_large: '图片超过 20MB',
     r_toast_not_image: '请选择图片文件',
@@ -288,6 +308,10 @@ const STRINGS = {
     eco_desc_restore: '免费修复老照片——本地即时修复 + AI 深度修复。',
     eco_site_watermark: '视频去水印',
     eco_desc_watermark: '去除你自有视频中的水印。',
+    eco_site_idphoto: '证件照制作',
+    eco_desc_idphoto: '标准证件照在线制作，多种尺寸与背景。',
+    eco_site_devtools: '效率工具箱',
+    eco_desc_devtools: '40+ 浏览器效率工具合集。',
 
     footer_rights: '你的照片，用心处理。',
     footer_about: '关于',
@@ -336,6 +360,14 @@ const STRINGS = {
     r_ai_desc: '얼굴 보정, 2배–4배 업스케일, 깊은 흠집 복원, 채색까지 — 서버의 오픈소스 모델(GFPGAN + Real-ESRGAN)으로 처리합니다.',
     r_ai_btn: 'AI 향상',
     r_ai_note: '클라우드 처리 · 사진은 24시간 후 자동 삭제됩니다',
+    r_ai_local_loading: '로컬 AI 엔진 로딩 중(약 34MB, 최초 1회)…',
+
+    r_ai_local_processing: '로컬 복원 중',
+
+    r_ai_local_done: '로컬 복원 완료 — 사진이 기기를 떠나지 않았습니다.',
+
+    r_ai_local_failed: '로컬 AI 실패 — 클라우드 처리로 전환합니다.',
+
     r_ai_coming: 'AI 향상이 곧 출시됩니다 — 지금은 로컬 복원을 바로 사용할 수 있어요.',
     r_toast_too_large: '이미지가 20MB를 초과합니다',
     r_toast_not_image: '이미지 파일을 선택해 주세요',
@@ -437,6 +469,10 @@ const STRINGS = {
     eco_desc_restore: '옛날 사진 무료 복원 — 로컬 보정 + AI 딥 복원.',
     eco_site_watermark: '영상 워터마크 제거',
     eco_desc_watermark: '본인이 소유한 영상의 워터마크를 제거하세요.',
+    eco_site_idphoto: '증명사진 제작',
+    eco_desc_idphoto: '표준 증명사진을 온라인으로 만들어 보세요.',
+    eco_site_devtools: '효율 도구상자',
+    eco_desc_devtools: '40개 이상의 브라우저 유용 도구 모음.',
 
     footer_rights: '당신의 사진을 정성껏 처리합니다.',
     footer_about: '소개',
@@ -485,6 +521,14 @@ const STRINGS = {
     r_ai_desc: '顔の高精細化、2～4倍のアップスケール、キズの深度修復と着色——オープンソースモデル（GFPGAN + Real-ESRGAN）でサーバー上で処理します。',
     r_ai_btn: 'AI 拡張',
     r_ai_note: 'クラウド処理 · 写真は24時間後に自動削除',
+    r_ai_local_loading: 'ローカル AI エンジンを読み込み中（約34MB、初回のみ）…',
+
+    r_ai_local_processing: 'ローカルで修復中',
+
+    r_ai_local_done: 'ローカル修復が完了しました — 写真は端末の外に出ていません。',
+
+    r_ai_local_failed: 'ローカル AI に失敗 — クラウド処理に切り替えます。',
+
     r_ai_coming: 'AI 拡張は近日提供予定——今はローカル復元が使えます。',
     r_toast_too_large: '画像が20MBを超えています',
     r_toast_not_image: '画像ファイルを選択してください',
@@ -586,6 +630,10 @@ const STRINGS = {
     eco_desc_restore: '古い写真を無料で復元——ローカル修正 + AI 深度復元。',
     eco_site_watermark: '動画ウォーターマーク削除',
     eco_desc_watermark: '自分の動画のウォーターマークを削除。',
+    eco_site_idphoto: '証明写真',
+    eco_desc_idphoto: '規格に合った証明写真をオンラインで作成。',
+    eco_site_devtools: '効率ツールボックス',
+    eco_desc_devtools: '40 以上のブラウザ用ユーティリティ集。',
 
     footer_rights: 'あなたの写真を、丁寧に。',
     footer_about: '概要',
@@ -634,6 +682,14 @@ const STRINGS = {
     r_ai_desc: 'Amélioration des visages, upscaling 2×–4×, réparation profonde des rayures et colorisation — traitées sur notre serveur avec des modèles open source (GFPGAN + Real-ESRGAN).',
     r_ai_btn: 'Amélioration IA',
     r_ai_note: 'Traitement cloud · votre photo est supprimée après 24h',
+    r_ai_local_loading: 'Chargement du moteur IA local (~34 Mo, première fois seulement)…',
+
+    r_ai_local_processing: 'Restauration locale',
+
+    r_ai_local_done: 'Restauré localement — votre photo n\'a jamais quitté votre appareil.',
+
+    r_ai_local_failed: 'Échec de l IA locale — bascule vers le traitement cloud.',
+
     r_ai_coming: 'L’amélioration IA arrive bientôt — la restauration locale fonctionne dès maintenant.',
     r_toast_too_large: 'L’image dépasse 20 Mo',
     r_toast_not_image: 'Veuillez choisir un fichier image',
@@ -735,6 +791,10 @@ const STRINGS = {
     eco_desc_restore: 'Restaurez vos vieilles photos gratuitement — retouches locales plus IA profonde.',
     eco_site_watermark: 'Suppression de filigrane',
     eco_desc_watermark: 'Supprimez les filigranes de vos propres vidéos.',
+    eco_site_idphoto: 'Photo d’identité',
+    eco_desc_idphoto: 'Créez des photos d’identité aux formats standard.',
+    eco_site_devtools: 'Utilitaires dev',
+    eco_desc_devtools: 'Plus de 40 utilitaires de navigateur gratuits.',
 
     footer_rights: 'Vos photos, traitées avec soin.',
     footer_about: 'À propos',
@@ -783,6 +843,14 @@ const STRINGS = {
     r_ai_desc: 'Gesichtsverbesserung, 2–4× Upscaling, tiefe Kratzerreparatur und Kolorierung — verarbeitet auf unserem Server mit Open-Source-Modellen (GFPGAN + Real-ESRGAN).',
     r_ai_btn: 'KI-Verbesserung',
     r_ai_note: 'Cloud-Verarbeitung · Ihr Foto wird nach 24h automatisch gelöscht',
+    r_ai_local_loading: 'Lokale KI-Engine wird geladen (~34 MB, nur beim ersten Mal)…',
+
+    r_ai_local_processing: 'Lokale Restaurierung',
+
+    r_ai_local_done: 'Lokal restauriert — Ihr Foto hat Ihr Gerät nie verlassen.',
+
+    r_ai_local_failed: 'Lokale KI fehlgeschlagen — Umschalten auf Cloud-Verarbeitung.',
+
     r_ai_coming: 'Die KI-Verbesserung startet in Kürze — die lokale Restaurierung funktioniert bereits.',
     r_toast_too_large: 'Bild ist größer als 20 MB',
     r_toast_not_image: 'Bitte eine Bilddatei wählen',
@@ -884,6 +952,10 @@ const STRINGS = {
     eco_desc_restore: 'Alte Fotos kostenlos restaurieren — lokale Korrekturen plus KI-Tiefenrestaurierung.',
     eco_site_watermark: 'Wasserzeichen-Entfernung',
     eco_desc_watermark: 'Wasserzeichen aus Ihren eigenen Videos entfernen.',
+    eco_site_idphoto: 'ID-Foto',
+    eco_desc_idphoto: 'ID-Fotos online in Standardformaten erstellen.',
+    eco_site_devtools: 'Dev-Werkzeuge',
+    eco_desc_devtools: 'Über 40 kostenlose Browser-Utilities.',
 
     footer_rights: 'Ihre Fotos, mit Sorgfalt bearbeitet.',
     footer_about: 'Über uns',
