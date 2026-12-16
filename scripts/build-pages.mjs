@@ -854,6 +854,33 @@ function hydrateStaticI18n(html, lang) {
       }
     });
   }
+  // 根目录页面 = en 版（源文件以 zh 书写，data-i18n 初始值是中文）。
+  // 逐个水合根下的 HTML（跳过语言子目录，它们已按各自语言处理）。
+  const langDirs = new Set(LANGS);
+  for (const name of readdirSync(root)) {
+    if (langDirs.has(name)) continue;
+    const full = join(root, name);
+    if (statSync(full).isFile() && name.endsWith('.html')) {
+      const html = readFileSync(full, 'utf8');
+      const out = hydrateStaticI18n(html, 'en');
+      if (out !== html) {
+        writeFileSync(full, out);
+        hydrated++;
+      }
+    }
+    // 根 guides/ 等静态子目录（非语言目录）也按 en 水合
+    if (statSync(full).isDirectory() && name !== 'scripts' && name !== 'src' && name !== 'public' && name !== 'dist' && name !== 'node_modules' && name !== '.git' && name !== '.github' && name !== 'e2e') {
+      walkFiles(full, (file) => {
+        if (!file.endsWith('.html')) return;
+        const html = readFileSync(file, 'utf8');
+        const out = hydrateStaticI18n(html, 'en');
+        if (out !== html) {
+          writeFileSync(file, out);
+          hydrated++;
+        }
+      });
+    }
+  }
   console.log(`fix-i18n-ssr: ${hydrated} pages hydrated to their locale`);
 }
 
