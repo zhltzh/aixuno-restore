@@ -648,6 +648,9 @@ for (const [lang, cfg] of Object.entries(HOME_INTL)) {
 // en + zh + ko 三语路径组
 const allPaths = [
   '/',
+  // guides 列表页是手写文件（各语言 guides/index.html），不经过 writePage，
+  // 必须显式列入 sitemap，否则六语言的教程列表页全部缺 loc。
+  '/guides/index',
   ...written.filter((p, i) => i % LANGS.length === 0).map((p) => p.replace(/\.html$/, '').replace(/\/index$/, '/')),
 ];
 

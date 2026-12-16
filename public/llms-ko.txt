@@ -22,6 +22,7 @@
 - https://restore.aixuno.com/ko/disclaimer.html
 - https://restore.aixuno.com/ko/guides/
 - https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ko/guides/index.html
 - https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html

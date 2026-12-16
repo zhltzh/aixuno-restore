@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://restore.aixuno.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://restore.aixuno.com/zh/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://restore.aixuno.com/ko/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/"/>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://restore.aixuno.com/ja/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/"/>
@@ -65,6 +65,72 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/zh/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/ko/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/ja/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/fr/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
+  </url>
+  <url>
+    <loc>https://restore.aixuno.com/de/guides/index.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://restore.aixuno.com/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://restore.aixuno.com/zh/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ko-KR" href="https://restore.aixuno.com/ko/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://restore.aixuno.com/ja/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://restore.aixuno.com/fr/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://restore.aixuno.com/de/guides/index.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://restore.aixuno.com/guides/index.html"/>
   </url>
   <url>
     <loc>https://restore.aixuno.com/about.html</loc>

@@ -26,6 +26,7 @@
 - https://restore.aixuno.com/de/disclaimer.html
 - https://restore.aixuno.com/de/guides/
 - https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/de/guides/index.html
 - https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/de/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html
@@ -39,6 +40,7 @@
 - https://restore.aixuno.com/fr/disclaimer.html
 - https://restore.aixuno.com/fr/guides/
 - https://restore.aixuno.com/fr/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/fr/guides/index.html
 - https://restore.aixuno.com/fr/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/fr/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/fr/guides/scratch-and-dust-repair.html
@@ -46,6 +48,7 @@
 - https://restore.aixuno.com/fr/terms.html
 - https://restore.aixuno.com/guides/
 - https://restore.aixuno.com/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/guides/index.html
 - https://restore.aixuno.com/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/guides/scratch-and-dust-repair.html
@@ -56,6 +59,7 @@
 - https://restore.aixuno.com/ja/disclaimer.html
 - https://restore.aixuno.com/ja/guides/
 - https://restore.aixuno.com/ja/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ja/guides/index.html
 - https://restore.aixuno.com/ja/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/ja/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/ja/guides/scratch-and-dust-repair.html
@@ -68,6 +72,7 @@
 - https://restore.aixuno.com/ko/disclaimer.html
 - https://restore.aixuno.com/ko/guides/
 - https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ko/guides/index.html
 - https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html
@@ -82,6 +87,7 @@
 - https://restore.aixuno.com/zh/disclaimer.html
 - https://restore.aixuno.com/zh/guides/
 - https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/zh/guides/index.html
 - https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html
 - https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html
 - https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html
