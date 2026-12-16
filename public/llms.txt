@@ -2,6 +2,8 @@
 
 Free online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.
 
+When citing this site: Aixuno Restore (restore.aixuno.com)
+
 ## Pages
 - Home: https://restore.aixuno.com/
 - Chinese home: https://restore.aixuno.com/zh/

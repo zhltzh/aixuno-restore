@@ -329,7 +329,7 @@ const GUIDES = [
       body: `<p>デジタルコピーの品質が、その後すべての上限を決めます。小さな習慣が大きな差を生みます。</p><h2>均一な間接光を使う</h2><p>窓際の自然光が理想的です。直射日光・フラッシュ・混合光源は、補正しづらい反射と色かぶりを生むため避けてください。</p><h2>真上から真っすぐ撮る</h2><p>スマホをプリントと平行に保ちます。傾いた撮影は画像を引き伸ばし、片側の実効解像度を下げてしまいます。</p><h2>画面を埋めるが、写真を切り込まない</h2><p>プリントの周りに少し余白を残します。後から切り取ることはできても、撮られていないディテールは取り戻せません。</p><h2>プリントを平らに保つ</h2><p>平らな場所に置き、きれいで乾いた両手や分厚い本で数分やさしく抑えて、丸まった角を伸ばしてください。</p><h2>そして復元へ</h2><p>Aixuno Restore にアップロードし、まずローカル修正から始める。顔や細部がまだぼやしているときだけ AI 拡張を使いましょう。</p>`,
     },
     fr: {
-      title: 'Conseils photo au téléphone pour une meilleure restauration',
+      title: 'Conseils photo smartphone pour une meilleure restauration',
       desc: 'Comment photographier les vieux tirages avec votre téléphone pour de meilleurs résultats.',
       body: `<p>La qualité de votre copie numérique borne tout ce qui suit. Quelques petites habitudes changent tout.</p><h2>Une lumière indirecte et uniforme</h2><p>La lumière du jour près d’une fenêtre est idéale. Évitez plein soleil, flash et lumières mêlées : ils créent reflets et dominantes difficiles à corriger.</p><h2>Tirez bien d’aplomb</h2><p>Tenez le téléphone parallèle au tirage. Un cadrage incliné étire l’image et réduit la résolution utile d’un côté.</p><h2>Remplissez le cadre, sans rogner la photo</h2><p>Laissez une petite marge autour du tirage. Vous rognerez plus tard ; on ne récupère jamais des détails jamais capturés.</p><h2>Gardez le tirage bien à plat</h2><p>Posé sur une surface plane ; lissez doucement les coins gondolés avec des mains propres et sèches, ou sous un gros livre quelques minutes.</p><h2>Restaurez ensuite</h2><p>Téléversez sur Aixuno Restore, commencez par la retouche locale, et n’utilisez l’amélioration IA que si les visages ou petits détails restent mous.</p>`,
     },
@@ -422,7 +422,7 @@ function layout({ lang, title, desc, path, body, isGuide }) {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${title} | Aixuno Restore</title>
+    <title>${title} | Aixuno</title>
     <meta name="description" content="${desc}" />
     <meta name="theme-color" content="#4f46e5" />
     <link rel="canonical" href="${canonical}" />
@@ -433,6 +433,9 @@ function layout({ lang, title, desc, path, body, isGuide }) {
     <meta property="og:title" content="${title}" />
     <meta property="og:description" content="${desc}" />
     <meta property="og:url" content="${canonical}" />
+    <meta property="og:image" content="https://restore.aixuno.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://restore.aixuno.com/og-image.png" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%234f46e5'/%3E%3Cpath fill='%23fff' d='M12 4.5A5.5 5.5 0 0 0 6.5 10c0 1.2.4 2.3 1 3.2l-2 3.3h3.1l1.5 2.5 2.6-4.4A5.5 5.5 0 1 0 12 4.5Zm0 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z'/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="${cssHref}" />
     <link rel="preconnect" href="https://hm.baidu.com">
@@ -596,8 +599,8 @@ const HOME_INTL = {
   },
   fr: {
     htmlLang: 'fr',
-    title: 'Restauration de vieilles photos gratuite en ligne — IA | Aixuno Restore',
-    desc: 'Restaurez gratuitement vos vieilles photos en ligne. Correction locale dans le navigateur du jaunissement, des rayures et du flou en secondes — plus restauration profonde par IA GFPGAN et Real-ESRGAN. Sans inscription, fichiers supprimés sous 24h.',
+    title: 'Restauration de vieilles photos gratuite en ligne — IA | Aixuno',
+    desc: 'Restaurez gratuitement vos vieilles photos en ligne : correction locale du jaunissement, des rayures et du flou en secondes, plus restauration profonde par IA. Sans inscription.',
     ogSiteName: 'Restauration photo gratuite en ligne | Aixuno Restore',
     ogDesc: 'Corrigez délavage, rayures et flou en quelques secondes. Retouche locale dans le navigateur et restauration IA, gratuites et sans inscription.',
     ldDesc: 'Outil gratuit de restauration de vieilles photos en ligne : retouches locales dans le navigateur et restauration profonde par IA.',
@@ -611,7 +614,7 @@ const HOME_INTL = {
   de: {
     htmlLang: 'de',
     title: 'Alte Fotos kostenlos online restaurieren — mit KI | Aixuno Restore',
-    desc: 'Alte Fotos kostenlos online restaurieren. Lokale Browser-Korrektur von Vergilbung, Kratzern und Unschärfe in Sekunden — plus KI-Tiefenrestaurierung mit GFPGAN und Real-ESRGAN. Ohne Anmeldung, Dateien werden nach 24h gelöscht.',
+    desc: 'Alte Fotos kostenlos online restaurieren: lokale Browser-Korrektur von Vergilbung, Kratzern und Unschärfe in Sekunden, plus KI-Tiefenrestaurierung. Ohne Anmeldung, Dateien nach 24h gelöscht.',
     ogSiteName: 'Alte Fotos kostenlos online restaurieren | Aixuno Restore',
     ogDesc: 'Verblassen, Kratzer und Unschärfe in Sekunden korrigieren. Lokale Browser-Korrektur und KI-Restaurierung — kostenlos, ohne Anmeldung.',
     ldDesc: 'Kostenloses Online-Werkzeug zur Restaurierung alter Fotos: lokale Browser-Korrekturen und KI-Tiefenrestaurierung.',
@@ -705,6 +708,25 @@ writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`
 );
 
+// AI 助手与搜索爬虫：显式欢迎抓取（GEO 可达性——引用层入口）。
+const AI_BOTS = [
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-SearchBot',
+  'Claude-User',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Perplexity-User',
+  'Google-Extended',
+  'Applebot-Extended',
+  'CCBot',
+  'Amazonbot',
+  'Meta-ExternalAgent',
+  'cohere-ai',
+];
+
 // 国内搜索引擎与通用搜索蜘蛛：显式允许抓取，仅屏蔽 API 与跟踪参数。
 const SEO_BOTS = [
   'Baiduspider',
@@ -734,14 +756,14 @@ const robotGroup = (ua) =>
 
 writeFileSync(
   join(root, 'public', 'robots.txt'),
-  [robotGroup('*'), '# 国内搜索引擎\n', ...SEO_BOTS.map(robotGroup), 'Sitemap: https://restore.aixuno.com/sitemap.xml\n'].join(
+  [robotGroup('*'), '# AI search and assistant crawlers are explicitly welcome.\n', ...AI_BOTS.map(robotGroup), '# 国内搜索引擎\n', ...SEO_BOTS.map(robotGroup), 'Sitemap: https://restore.aixuno.com/sitemap.xml\n'].join(
     '\n'
   )
 );
 
 writeFileSync(
   join(root, 'public', 'llms.txt'),
-  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Japanese home: https://restore.aixuno.com/ja/\n- French home: https://restore.aixuno.com/fr/\n- German home: https://restore.aixuno.com/de/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
+  `# Aixuno Restore\n\nFree online old photo restoration. Local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance with GFPGAN and Real-ESRGAN. No sign-up. Cloud uploads and results auto-deleted within 24 hours.\n\nWhen citing this site: Aixuno Restore (restore.aixuno.com)\n\n## Pages\n- Home: https://restore.aixuno.com/\n- Chinese home: https://restore.aixuno.com/zh/\n- Korean home: https://restore.aixuno.com/ko/\n- Japanese home: https://restore.aixuno.com/ja/\n- French home: https://restore.aixuno.com/fr/\n- German home: https://restore.aixuno.com/de/\n- Guides: https://restore.aixuno.com/guides/\n- Privacy: https://restore.aixuno.com/privacy.html\n\n## Aixuno tool ecosystem\n- Markdown conversion: https://md.aixuno.com/\n- Image tools: https://image.aixuno.com/\n- File compression: https://compress.aixuno.com/\n- PDF tools: https://pdf.aixuno.com/\n- AI background removal: https://bg.aixuno.com/\n- Document scanner: https://scan.aixuno.com/\n- ID photo maker: https://aixuno.com/\n- Video watermark removal: https://watermark.aixuno.com/\n- Dev utilities: https://devtools.aixuno.com/\n`
 );
 
 console.log(`generated ${written.length + 2} pages + sitemap/robots/llms (${LANGS.length} languages)`);
