@@ -5,11 +5,15 @@
   "description": "Aixuno Restore - free online old photo restoration (local + AI)",
   "type": "module",
   "scripts": {
-    "dev": "node scripts/build-pages.mjs && vite",
-    "build": "node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/gen-llms-lang.mjs && node scripts/seo-lint.mjs dist",
-    "preview": "vite preview"
+    "dev": "node scripts/setup-ort.mjs && node scripts/build-pages.mjs && vite",
+    "build": "node scripts/setup-ort.mjs && node scripts/build-pages.mjs && vite build && node scripts/gen-llms-full.mjs && node scripts/gen-llms-lang.mjs && node scripts/seo-lint.mjs dist",
+    "preview": "vite preview",
+    "setup:ort": "node scripts/setup-ort.mjs"
   },
   "devDependencies": {
     "vite": "^5.4.11"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1"
   }
 }

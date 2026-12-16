@@ -3,6 +3,7 @@ import { initPage, showToast, setBusy } from './main.js';
 import { initCompare } from './compare.js';
 import { enhance, loadImageFile, canvasToUrl, MAX_FILE_BYTES } from './enhance.js';
 import { apiAvailable, uploadFile, createJob, pollJob } from './api.js';
+import { restoreLocal, webgpuAvailable } from './webgpu-restore.js';
 
 initPage('restore');
 
@@ -173,6 +174,29 @@ if (els.dropzone) {
   els.btnAi.addEventListener('click', async () => {
     if (!originalFile) return;
     els.btnAi.disabled = true;
+    // local WebGPU first — the photo never leaves the device
+    if (webgpuAvailable() && sourceCanvas) {
+      try {
+        setBusy(true, t('r_ai_local_loading'));
+        const out = await restoreLocal(sourceCanvas, {
+          onProgress: (r) => {
+            const pct = Math.max(0, Math.min(100, Math.round(r * 100)));
+            setBusy(true, `${t('r_ai_local_processing')} ${pct}%`);
+          },
+        });
+        const url = await canvasToUrl(out);
+        if (afterUrl) URL.revokeObjectURL(afterUrl);
+        afterUrl = url;
+        els.cmpAfter.src = url;
+        showToast(t('r_ai_local_done'));
+        return;
+      } catch (err) {
+        showToast(t('r_ai_local_failed'));
+        // fall through to cloud
+      } finally {
+        setBusy(false);
+      }
+    }
     try {
       if (!(await apiAvailable())) {
         showToast(t('r_ai_coming'));
