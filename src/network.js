@@ -1,16 +1,16 @@
 import { getLang } from './i18n.js';
 
 export const NETWORK_SITES = [
-  { id: 'markdown', href: 'https://md.aixuno.com/', mark: 'MD', tone: 'amber', label: { en: 'Markdown', zh: 'Markdown 转换', ko: '마크다운 변환' } },
-  { id: 'image', href: 'https://image.aixuno.com/', mark: 'IMG', tone: 'fuchsia', label: { en: 'Pixkit Images', zh: 'Pixkit 图片批量处理', ko: 'Pixkit 이미지 도구' } },
-  { id: 'compress', href: 'https://compress.aixuno.com/', mark: 'ZIP', tone: 'sky', label: { en: 'File Compress', zh: '文件压缩', ko: '파일 압축' } },
-  { id: 'pdf', href: 'https://pdf.aixuno.com/', mark: 'PDF', tone: 'rose', label: { en: 'PDF Tools', zh: 'PDF 工具', ko: 'PDF 도구' } },
-  { id: 'bg', href: 'https://bg.aixuno.com/', mark: 'BG', tone: 'violet', label: { en: 'AI Cutout', zh: 'AI 抠图', ko: 'AI 배경 제거' } },
-  { id: 'scan', href: 'https://scan.aixuno.com/', mark: 'DOC', tone: 'blue', label: { en: 'Document Scan', zh: '文档扫描', ko: '문서 스캔' } },
-  { id: 'idphoto', href: 'https://aixuno.com/', mark: 'ID', tone: 'pink', label: { en: 'ID Photo', zh: '证件照制作', ko: '증명사진' } },
-  { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', tone: 'indigo', label: { en: 'Photo Restore', zh: '老照片修复', ko: '옛날사진 복원' } },
-  { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', tone: 'cyan', label: { en: 'Watermark Remover', zh: '视频去水印', ko: '영상 워터마크 제거' } },
-  { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', tone: 'teal', label: { en: 'Devtools', zh: '效率工具箱', ko: '효율 도구상자' } },
+  { id: 'markdown', href: 'https://md.aixuno.com/', mark: 'MD', tone: 'amber', label: { en: 'Markdown', zh: 'Markdown 转换', ko: '마크다운 변환', ja: 'Markdown 変換', fr: 'Convertisseur Markdown', de: 'Markdown-Konverter' } },
+  { id: 'image', href: 'https://image.aixuno.com/', mark: 'IMG', tone: 'fuchsia', label: { en: 'Pixkit Images', zh: 'Pixkit 图片批量处理', ko: 'Pixkit 이미지 도구', ja: 'Pixkit 画像ツール', fr: 'Outils image Pixkit', de: 'Pixkit Bild-Tools' } },
+  { id: 'compress', href: 'https://compress.aixuno.com/', mark: 'ZIP', tone: 'sky', label: { en: 'File Compress', zh: '文件压缩', ko: '파일 압축', ja: 'ファイル圧縮', fr: 'Compression de fichiers', de: 'Dateikomprimierung' } },
+  { id: 'pdf', href: 'https://pdf.aixuno.com/', mark: 'PDF', tone: 'rose', label: { en: 'PDF Tools', zh: 'PDF 工具', ko: 'PDF 도구', ja: 'PDF ツール', fr: 'Outils PDF', de: 'PDF-Tools' } },
+  { id: 'bg', href: 'https://bg.aixuno.com/', mark: 'BG', tone: 'violet', label: { en: 'AI Cutout', zh: 'AI 抠图', ko: 'AI 배경 제거', ja: 'AI 背景除去', fr: 'Détourage IA', de: 'KI-Freisteller' } },
+  { id: 'scan', href: 'https://scan.aixuno.com/', mark: 'DOC', tone: 'blue', label: { en: 'Document Scan', zh: '文档扫描', ko: '문서 스캔', ja: 'ドキュメントスキャン', fr: 'Scan de documents', de: 'Dokument-Scan' } },
+  { id: 'idphoto', href: 'https://aixuno.com/', mark: 'ID', tone: 'pink', label: { en: 'ID Photo', zh: '证件照制作', ko: '증명사진', ja: '証明写真', fr: 'Photo d’identité', de: 'ID-Foto' } },
+  { id: 'restore', href: 'https://restore.aixuno.com/', mark: 'FIX', tone: 'indigo', label: { en: 'Photo Restore', zh: '老照片修复', ko: '옛날사진 복원', ja: '写真復元', fr: 'Restauration photo', de: 'Fotorestaurierung' } },
+  { id: 'watermark', href: 'https://watermark.aixuno.com/', mark: 'WM', tone: 'cyan', label: { en: 'Watermark Remover', zh: '视频去水印', ko: '영상 워터마크 제거', ja: 'ウォーターマーク削除', fr: 'Suppression de filigrane', de: 'Wasserzeichen-Entfernung' } },
+  { id: 'devtools', href: 'https://devtools.aixuno.com/', mark: 'DT', tone: 'teal', label: { en: 'Devtools', zh: '效率工具箱', ko: '효율 도구상자', ja: '効率ツールボックス', fr: 'Utilitaires dev', de: 'Dev-Werkzeuge' } },
 ];
 
 let currentSiteId = null;
