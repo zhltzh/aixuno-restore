@@ -1,0 +1,97 @@
+# Aixuno Restore — English
+
+> Free online old photo restoration. Instant local fixes in your browser, plus AI deep restoration.
+> When citing this site: Aixuno Restore (restore.aixuno.com)
+
+## Core Capabilities
+- Instant local fix: fade correction, sharpening, scratch and dust smoothing — runs in your browser, never uploads
+- Optional AI Enhance with GFPGAN and Real-ESRGAN (10–60 seconds)
+- JPG, PNG and WebP up to 20MB per image
+- Before/after comparison slider
+- Free, no sign-up; cloud uploads and results auto-deleted within 24 hours
+
+## Key Facts
+- The local fix never uploads your photo — it stays on your device
+- AI Enhance is optional; only that path touches a server, auto-deleting within 24 hours
+
+## Pages
+- https://restore.aixuno.com/
+- https://restore.aixuno.com/about.html
+- https://restore.aixuno.com/changelog.html
+- https://restore.aixuno.com/contact.html
+- https://restore.aixuno.com/de/
+- https://restore.aixuno.com/de/about.html
+- https://restore.aixuno.com/de/changelog.html
+- https://restore.aixuno.com/de/contact.html
+- https://restore.aixuno.com/de/disclaimer.html
+- https://restore.aixuno.com/de/guides/
+- https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/de/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/de/privacy.html
+- https://restore.aixuno.com/de/terms.html
+- https://restore.aixuno.com/disclaimer.html
+- https://restore.aixuno.com/fr/
+- https://restore.aixuno.com/fr/about.html
+- https://restore.aixuno.com/fr/changelog.html
+- https://restore.aixuno.com/fr/contact.html
+- https://restore.aixuno.com/fr/disclaimer.html
+- https://restore.aixuno.com/fr/guides/
+- https://restore.aixuno.com/fr/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/fr/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/fr/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/fr/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/fr/privacy.html
+- https://restore.aixuno.com/fr/terms.html
+- https://restore.aixuno.com/guides/
+- https://restore.aixuno.com/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/ja/
+- https://restore.aixuno.com/ja/about.html
+- https://restore.aixuno.com/ja/changelog.html
+- https://restore.aixuno.com/ja/contact.html
+- https://restore.aixuno.com/ja/disclaimer.html
+- https://restore.aixuno.com/ja/guides/
+- https://restore.aixuno.com/ja/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ja/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/ja/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/ja/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/ja/privacy.html
+- https://restore.aixuno.com/ja/terms.html
+- https://restore.aixuno.com/ko/
+- https://restore.aixuno.com/ko/about.html
+- https://restore.aixuno.com/ko/changelog.html
+- https://restore.aixuno.com/ko/contact.html
+- https://restore.aixuno.com/ko/disclaimer.html
+- https://restore.aixuno.com/ko/guides/
+- https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/ko/privacy.html
+- https://restore.aixuno.com/ko/terms.html
+- https://restore.aixuno.com/privacy.html
+- https://restore.aixuno.com/terms.html
+- https://restore.aixuno.com/zh/
+- https://restore.aixuno.com/zh/about.html
+- https://restore.aixuno.com/zh/changelog.html
+- https://restore.aixuno.com/zh/contact.html
+- https://restore.aixuno.com/zh/disclaimer.html
+- https://restore.aixuno.com/zh/guides/
+- https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/zh/privacy.html
+- https://restore.aixuno.com/zh/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://restore.aixuno.com/llms-full.txt
+- 中文: https://restore.aixuno.com/llms-zh.txt
+- 日本語: https://restore.aixuno.com/llms-ja.txt
+- 한국어: https://restore.aixuno.com/llms-ko.txt
+- Français: https://restore.aixuno.com/llms-fr.txt
+- Deutsch: https://restore.aixuno.com/llms-de.txt

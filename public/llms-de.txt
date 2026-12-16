@@ -1,0 +1,37 @@
+# Aixuno Restore — Deutsch
+
+> Kostenlose Online-Restaurierung alter Fotos. Sofortkorrektur im Browser plus optionale KI-Tiefenrestaurierung (GFPGAN / Real-ESRGAN).
+> When citing this site: Aixuno Restore (restore.aixuno.com)
+
+## Core Capabilities
+- Sofortige lokale Korrektur: Verblassen, Schärfung, Kratzer und Staub — im Browser, ohne Upload
+- Optionale KI-Verbesserung mit GFPGAN und Real-ESRGAN (10–60 Sekunden)
+- JPG, PNG und WebP bis 20 MB pro Bild
+- Vorher/Nachher-Vergleichs-Slider
+- Kostenlos, ohne Anmeldung; Uploads und Ergebnisse werden innerhalb von 24 Stunden gelöscht
+
+## Key Facts
+- Die lokale Korrektur lädt Ihr Foto nie hoch — es bleibt auf Ihrem Gerät
+- Die KI ist optional; nur dieser Pfad nutzt einen Server und löscht innerhalb von 24 Stunden
+
+## Pages
+- https://restore.aixuno.com/de/
+- https://restore.aixuno.com/de/about.html
+- https://restore.aixuno.com/de/changelog.html
+- https://restore.aixuno.com/de/contact.html
+- https://restore.aixuno.com/de/disclaimer.html
+- https://restore.aixuno.com/de/guides/
+- https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/de/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/de/privacy.html
+- https://restore.aixuno.com/de/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://restore.aixuno.com/llms-full.txt
+- English: https://restore.aixuno.com/llms-en.txt
+- 中文: https://restore.aixuno.com/llms-zh.txt
+- 日本語: https://restore.aixuno.com/llms-ja.txt
+- 한국어: https://restore.aixuno.com/llms-ko.txt
+- Français: https://restore.aixuno.com/llms-fr.txt

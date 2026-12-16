@@ -24,3 +24,12 @@ When citing this site: Aixuno Restore (restore.aixuno.com)
 - ID photo maker: https://aixuno.com/
 - Video watermark removal: https://watermark.aixuno.com/
 - Dev utilities: https://devtools.aixuno.com/
+
+## Languages
+- English: https://restore.aixuno.com/llms-en.txt
+- 中文: https://restore.aixuno.com/llms-zh.txt
+- 日本語: https://restore.aixuno.com/llms-ja.txt
+- 한국어: https://restore.aixuno.com/llms-ko.txt
+- Français: https://restore.aixuno.com/llms-fr.txt
+- Deutsch: https://restore.aixuno.com/llms-de.txt
+- Full text (all languages): https://restore.aixuno.com/llms-full.txt

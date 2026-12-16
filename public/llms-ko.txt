@@ -1,0 +1,37 @@
+# Aixuno Restore — 한국어
+
+> 무료 온라인 옛날 사진 복원. 브라우저에서 즉시 교정(퇴색·흠집·흐림), AI 복원(GFPGAN / Real-ESRGAN) 선택 가능.
+> When citing this site: Aixuno Restore (restore.aixuno.com)
+
+## Core Capabilities
+- 로컬 즉시 교정: 퇴색 보정, 선명화, 흠집·먼지 스무딩 — 브라우저에서 실행, 업로드 없음
+- 선택적 AI 복원(GFPGAN 및 Real-ESRGAN, 10–60초)
+- JPG, PNG, WebP 지원, 장당 최대 20MB
+- 전후 비교 슬라이더
+- 무료·가입 불필요. 클라우드 업로드와 결과는 24시간 이내 자동 삭제
+
+## Key Facts
+- 로컬 교정은 사진을 업로드하지 않습니다 — 기기 안에서만 처리
+- AI 복원은 선택 사항이며 해당 경로만 서버를 사용, 24시간 이내 자동 삭제
+
+## Pages
+- https://restore.aixuno.com/ko/
+- https://restore.aixuno.com/ko/about.html
+- https://restore.aixuno.com/ko/changelog.html
+- https://restore.aixuno.com/ko/contact.html
+- https://restore.aixuno.com/ko/disclaimer.html
+- https://restore.aixuno.com/ko/guides/
+- https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/ko/privacy.html
+- https://restore.aixuno.com/ko/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://restore.aixuno.com/llms-full.txt
+- English: https://restore.aixuno.com/llms-en.txt
+- 中文: https://restore.aixuno.com/llms-zh.txt
+- 日本語: https://restore.aixuno.com/llms-ja.txt
+- Français: https://restore.aixuno.com/llms-fr.txt
+- Deutsch: https://restore.aixuno.com/llms-de.txt

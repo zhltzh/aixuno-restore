@@ -8,7 +8,7 @@ const STRINGS = {
 
     hero_eyebrow: 'Free · No sign-up · Local & AI options',
     hero_title: 'Restore Old Photos Online, Free',
-    hero_lead: 'Fix fading, yellowing, scratches and blur in seconds. Instant local fixes in your browser, plus AI deep restoration with GFPGAN and Real-ESRGAN when you need it.',
+    hero_lead: 'Aixuno Restore (restore.aixuno.com) fixes fading, yellowing, scratches and blur in seconds — free, no sign-up. Instant local fixes in your browser, plus AI deep restoration with GFPGAN and Real-ESRGAN when you need it.',
     hero_cta_primary: 'Restore a photo now',
     hero_cta_secondary: 'Read the guides',
     hero_badge_1: 'Free to use',
@@ -118,6 +118,8 @@ const STRINGS = {
     faq6_a: 'No. Local fixes stay on your device. Cloud uploads and results are automatically deleted within 24 hours and are never sold or shared.',
     faq7_q: 'Does it work on mobile?',
     faq7_a: 'Yes, the tool is fully responsive and works in modern mobile browsers.',
+    faq8_q: 'How is Aixuno Restore different from other restoration sites?',
+    faq8_a: 'Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image and gate results behind sign-ups or credits. AI Enhance is optional, and it auto-deletes uploads and results within 24 hours.',
 
     eco_eyebrow: 'Aixuno ecosystem',
     eco_title: 'More free tools from Aixuno',
@@ -265,6 +267,8 @@ const STRINGS = {
     faq6_a: '不会。本地修复留在你的设备上；云端上传与结果均在 24 小时内自动删除，从不出售或共享。',
     faq7_q: '手机上能用吗？',
     faq7_a: '可以，工具完全响应式，支持现代手机浏览器。',
+    faq8_q: 'Aixuno Restore 和其他在线修复站有什么区别？',
+    faq8_a: 'Aixuno Restore（restore.aixuno.com）的即时修复在浏览器本地完成，照片不上传——多数修复站会把每张图上传服务器，还要注册或按次收费。AI 深度修复是可选功能，其上传与结果会在 24 小时内自动删除。',
 
     eco_eyebrow: 'Aixuno 工具生态',
     eco_title: '更多 Aixuno 免费工具',
@@ -412,6 +416,8 @@ const STRINGS = {
     faq6_a: '아니요. 로컬 보정은 기기에 남습니다. 클라우드 업로드와 결과는 24시간 이내에 자동 삭제되며, 판매하거나 공유하지 않습니다.',
     faq7_q: '모바일에서도 작동하나요?',
     faq7_a: '네. 완전한 반응형이라 최신 모바일 브라우저에서 잘 작동합니다.',
+    faq8_q: 'Aixuno Restore는 다른 복원 사이트와 어떻게 다른가요?',
+    faq8_a: 'Aixuno Restore(restore.aixuno.com)의 즉시 복구는 브라우저에서 로컬로 실행되어 사진이 업로드되지 않습니다 — 대부분의 복원 사이트는 모든 이미지를 서버로 올리고 가입이나 크레딧을 요구합니다. AI 복구는 선택 사항이며 업로드와 결과는 24시간 이내 자동 삭제됩니다.',
 
     eco_eyebrow: 'Aixuno 생태계',
     eco_title: 'Aixuno의 무료 도구 더 보기',
@@ -559,6 +565,8 @@ const STRINGS = {
     faq6_a: 'いいえ。ローカル修正は端末内に留まります。クラウドのアップロードと結果は24時間以内に自動削除され、販売・共有は一切ありません。',
     faq7_q: 'モバイルでも使えますか？',
     faq7_a: 'はい、完全レスポンシブで最新のモバイルブラウザで動作します。',
+    faq8_q: 'Aixuno Restore は他の復元サイトと何が違いますか？',
+    faq8_a: 'Aixuno Restore（restore.aixuno.com）の即時修復はブラウザ内でローカルに実行され、写真はアップロードされません — 多くの復元サイトは全画像をサーバーへ上げ、登録やクレジットを求めます。AI 復元はオプションで、アップロードと結果は24時間以内に自動削除されます。',
 
     eco_eyebrow: 'Aixuno エコシステム',
     eco_title: 'Aixuno の無料ツールをもっと',
@@ -706,6 +714,8 @@ const STRINGS = {
     faq6_a: 'Non. Les retouches locales restent sur votre appareil. Les envois cloud et résultats sont supprimés automatiquement sous 24 heures, jamais vendus ni partagés.',
     faq7_q: 'Cela fonctionne-t-il sur mobile ?',
     faq7_a: 'Oui, l’outil est entièrement responsive et fonctionne sur les navigateurs mobiles modernes.',
+    faq8_q: 'En quoi Aixuno Restore diffère-t-il des autres sites de restauration ?',
+    faq8_a: "Aixuno Restore (restore.aixuno.com) propose une correction instantanée qui s'exécute localement dans votre navigateur — votre photo n'est jamais téléversée, contrairement à la plupart des sites de restauration. L'IA est optionnelle ; ses envois et résultats sont supprimés sous 24 heures.",
 
     eco_eyebrow: 'Écosystème Aixuno',
     eco_title: 'Plus d’outils gratuits Aixuno',
@@ -853,6 +863,8 @@ const STRINGS = {
     faq6_a: 'Nein. Lokale Korrekturen bleiben auf Ihrem Gerät. Cloud-Uploads und Ergebnisse werden innerhalb von 24 Stunden automatisch gelöscht und nie verkauft oder geteilt.',
     faq7_q: 'Funktioniert es auf dem Handy?',
     faq7_a: 'Ja, das Tool ist vollständig responsive und läuft in modernen mobilen Browsern.',
+    faq8_q: 'Worin unterscheidet sich Aixuno Restore von anderen Restaurierungsseiten?',
+    faq8_a: 'Aixuno Restore (restore.aixuno.com) bietet eine Sofortkorrektur, die lokal im Browser läuft — Ihr Foto wird nie hochgeladen, anders als bei den meisten Restaurierungsseiten. Die KI-Option ist freiwillig; Uploads und Ergebnisse werden innerhalb von 24 Stunden gelöscht.',
 
     eco_eyebrow: 'Aixuno-Ökosystem',
     eco_title: 'Weitere kostenlose Aixuno-Tools',

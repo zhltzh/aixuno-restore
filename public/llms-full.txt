@@ -3,111 +3,111 @@
 > Free online old photo restoration: local browser fixes (fade correction, sharpening, scratch smoothing) plus AI Enhance. No sign-up. Cloud uploads and results auto-deleted within 24 hours.
 > Full text of every public page on https://restore.aixuno.com, generated for language models.
 > The condensed index is at https://restore.aixuno.com/llms.txt.
-> Generated 2026-12-15. 98 pages (English, Chinese zh/ and Korean ko/ editions).
+> Generated 2026-12-16. 98 pages (English, Chinese zh/ and Korean ko/ editions).
 
 ## Contents
 
-- [About Aixuno Restore | Aixuno Restore](https://restore.aixuno.com/about.html)
+- [About Aixuno Restore | Aixuno](https://restore.aixuno.com/about.html)
 - [https://restore.aixuno.com/baidu_verify_codeva-vi7uthga3h.html](https://restore.aixuno.com/baidu_verify_codeva-vi7uthga3h.html)
-- [Changelog | Aixuno Restore](https://restore.aixuno.com/changelog.html)
-- [Contact Us | Aixuno Restore](https://restore.aixuno.com/contact.html)
-- [Über Aixuno Restore | Aixuno Restore](https://restore.aixuno.com/de/about.html)
-- [Änderungsprotokoll | Aixuno Restore](https://restore.aixuno.com/de/changelog.html)
-- [Kontakt | Aixuno Restore](https://restore.aixuno.com/de/contact.html)
-- [Haftungsausschluss | Aixuno Restore](https://restore.aixuno.com/de/disclaimer.html)
-- [KI-Restaurierung vs. lokale Korrektur: Was nehmen? | Aixuno Restore](https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html)
-- [Anleitungen zur Fotorestaurierung | Aixuno Restore](https://restore.aixuno.com/de/guides/)
-- [Handyfoto-Tipps für bessere Restaurierung | Aixuno Restore](https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html)
-- [Verblasste Familienfotos online restaurieren | Aixuno Restore](https://restore.aixuno.com/de/guides/restore-faded-family-photos.html)
-- [Kratzer, Staub und Korn in alten Fotos korrigieren | Aixuno Restore](https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html)
+- [Changelog | Aixuno](https://restore.aixuno.com/changelog.html)
+- [Contact Us | Aixuno](https://restore.aixuno.com/contact.html)
+- [Über Aixuno Restore | Aixuno](https://restore.aixuno.com/de/about.html)
+- [Änderungsprotokoll | Aixuno](https://restore.aixuno.com/de/changelog.html)
+- [Kontakt | Aixuno](https://restore.aixuno.com/de/contact.html)
+- [Haftungsausschluss | Aixuno](https://restore.aixuno.com/de/disclaimer.html)
+- [KI-Restaurierung vs. lokale Korrektur: Was nehmen? | Aixuno](https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html)
+- [Anleitungen zur Fotorestaurierung | Aixuno](https://restore.aixuno.com/de/guides/)
+- [Handyfoto-Tipps für bessere Restaurierung | Aixuno](https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html)
+- [Verblasste Familienfotos online restaurieren | Aixuno](https://restore.aixuno.com/de/guides/restore-faded-family-photos.html)
+- [Kratzer, Staub und Korn in alten Fotos korrigieren | Aixuno](https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html)
 - [Alte Fotos kostenlos online restaurieren — mit KI | Aixuno Restore](https://restore.aixuno.com/de/)
-- [Datenschutzerklärung | Aixuno Restore](https://restore.aixuno.com/de/privacy.html)
-- [Nutzungsbedingungen | Aixuno Restore](https://restore.aixuno.com/de/terms.html)
-- [Disclaimer | Aixuno Restore](https://restore.aixuno.com/disclaimer.html)
-- [À propos d’Aixuno Restore | Aixuno Restore](https://restore.aixuno.com/fr/about.html)
-- [Journal des modifications | Aixuno Restore](https://restore.aixuno.com/fr/changelog.html)
-- [Nous contacter | Aixuno Restore](https://restore.aixuno.com/fr/contact.html)
-- [Avertissement | Aixuno Restore](https://restore.aixuno.com/fr/disclaimer.html)
-- [Restauration IA ou retouche locale : que choisir ? | Aixuno Restore](https://restore.aixuno.com/fr/guides/ai-restore-vs-local-fix.html)
-- [Guides de restauration photo | Aixuno Restore](https://restore.aixuno.com/fr/guides/)
-- [Conseils photo au téléphone pour une meilleure restauration | Aixuno Restore](https://restore.aixuno.com/fr/guides/phone-photo-restore-tips.html)
-- [Restaurer en ligne les photos de famille passées | Aixuno Restore](https://restore.aixuno.com/fr/guides/restore-faded-family-photos.html)
-- [Corriger rayures, poussière et grain | Aixuno Restore](https://restore.aixuno.com/fr/guides/scratch-and-dust-repair.html)
-- [Restauration de vieilles photos gratuite en ligne — IA | Aixuno Restore](https://restore.aixuno.com/fr/)
-- [Politique de confidentialité | Aixuno Restore](https://restore.aixuno.com/fr/privacy.html)
-- [Conditions d’utilisation | Aixuno Restore](https://restore.aixuno.com/fr/terms.html)
-- [AI Restore vs Local Fix: Which Should You Use? | Aixuno Restore](https://restore.aixuno.com/guides/ai-restore-vs-local-fix.html)
-- [Photo Restoration Guides | Aixuno Restore](https://restore.aixuno.com/guides/)
-- [Phone Photo Tips for Better Restoration | Aixuno Restore](https://restore.aixuno.com/guides/phone-photo-restore-tips.html)
-- [How to Restore Faded Family Photos Online | Aixuno Restore](https://restore.aixuno.com/guides/restore-faded-family-photos.html)
-- [Fix Scratches, Dust and Grain in Old Photos | Aixuno Restore](https://restore.aixuno.com/guides/scratch-and-dust-repair.html)
+- [Datenschutzerklärung | Aixuno](https://restore.aixuno.com/de/privacy.html)
+- [Nutzungsbedingungen | Aixuno](https://restore.aixuno.com/de/terms.html)
+- [Disclaimer | Aixuno](https://restore.aixuno.com/disclaimer.html)
+- [À propos d’Aixuno Restore | Aixuno](https://restore.aixuno.com/fr/about.html)
+- [Journal des modifications | Aixuno](https://restore.aixuno.com/fr/changelog.html)
+- [Nous contacter | Aixuno](https://restore.aixuno.com/fr/contact.html)
+- [Avertissement | Aixuno](https://restore.aixuno.com/fr/disclaimer.html)
+- [Restauration IA ou retouche locale : que choisir ? | Aixuno](https://restore.aixuno.com/fr/guides/ai-restore-vs-local-fix.html)
+- [Guides de restauration photo | Aixuno](https://restore.aixuno.com/fr/guides/)
+- [Conseils photo smartphone pour une meilleure restauration | Aixuno](https://restore.aixuno.com/fr/guides/phone-photo-restore-tips.html)
+- [Restaurer en ligne les photos de famille passées | Aixuno](https://restore.aixuno.com/fr/guides/restore-faded-family-photos.html)
+- [Corriger rayures, poussière et grain | Aixuno](https://restore.aixuno.com/fr/guides/scratch-and-dust-repair.html)
+- [Restauration de vieilles photos gratuite en ligne — IA | Aixuno](https://restore.aixuno.com/fr/)
+- [Politique de confidentialité | Aixuno](https://restore.aixuno.com/fr/privacy.html)
+- [Conditions d’utilisation | Aixuno](https://restore.aixuno.com/fr/terms.html)
+- [AI Restore vs Local Fix: Which Should You Use? | Aixuno](https://restore.aixuno.com/guides/ai-restore-vs-local-fix.html)
+- [Photo Restoration Guides | Aixuno](https://restore.aixuno.com/guides/)
+- [Phone Photo Tips for Better Restoration | Aixuno](https://restore.aixuno.com/guides/phone-photo-restore-tips.html)
+- [How to Restore Faded Family Photos Online | Aixuno](https://restore.aixuno.com/guides/restore-faded-family-photos.html)
+- [Fix Scratches, Dust and Grain in Old Photos | Aixuno](https://restore.aixuno.com/guides/scratch-and-dust-repair.html)
 - [Old Photo Restoration Online Free — AI Photo Restore | Aixuno Restore](https://restore.aixuno.com/)
-- [Aixuno Restore について | Aixuno Restore](https://restore.aixuno.com/ja/about.html)
-- [更新履歴 | Aixuno Restore](https://restore.aixuno.com/ja/changelog.html)
-- [お問い合わせ | Aixuno Restore](https://restore.aixuno.com/ja/contact.html)
-- [免責事項 | Aixuno Restore](https://restore.aixuno.com/ja/disclaimer.html)
-- [AI 復元とローカル修正、どちらを使う？ | Aixuno Restore](https://restore.aixuno.com/ja/guides/ai-restore-vs-local-fix.html)
-- [写真復元ガイド | Aixuno Restore](https://restore.aixuno.com/ja/guides/)
-- [復元効果を高めるスマホ撮影のコツ | Aixuno Restore](https://restore.aixuno.com/ja/guides/phone-photo-restore-tips.html)
-- [色あせた家族写真をオンラインで復元する方法 | Aixuno Restore](https://restore.aixuno.com/ja/guides/restore-faded-family-photos.html)
-- [古い写真のキズ・ホコリ・粒状感を直す | Aixuno Restore](https://restore.aixuno.com/ja/guides/scratch-and-dust-repair.html)
+- [Aixuno Restore について | Aixuno](https://restore.aixuno.com/ja/about.html)
+- [更新履歴 | Aixuno](https://restore.aixuno.com/ja/changelog.html)
+- [お問い合わせ | Aixuno](https://restore.aixuno.com/ja/contact.html)
+- [免責事項 | Aixuno](https://restore.aixuno.com/ja/disclaimer.html)
+- [AI 復元とローカル修正、どちらを使う？ | Aixuno](https://restore.aixuno.com/ja/guides/ai-restore-vs-local-fix.html)
+- [写真復元ガイド | Aixuno](https://restore.aixuno.com/ja/guides/)
+- [復元効果を高めるスマホ撮影のコツ | Aixuno](https://restore.aixuno.com/ja/guides/phone-photo-restore-tips.html)
+- [色あせた家族写真をオンラインで復元する方法 | Aixuno](https://restore.aixuno.com/ja/guides/restore-faded-family-photos.html)
+- [古い写真のキズ・ホコリ・粒状感を直す | Aixuno](https://restore.aixuno.com/ja/guides/scratch-and-dust-repair.html)
 - [古い写真の無料オンライン復元 — AI 写真修復 | Aixuno Restore](https://restore.aixuno.com/ja/)
-- [プライバシーポリシー | Aixuno Restore](https://restore.aixuno.com/ja/privacy.html)
-- [利用規約 | Aixuno Restore](https://restore.aixuno.com/ja/terms.html)
-- [Aixuno Restore 소개 | Aixuno Restore](https://restore.aixuno.com/ko/about.html)
-- [업데이트 내역 | Aixuno Restore](https://restore.aixuno.com/ko/changelog.html)
-- [문의하기 | Aixuno Restore](https://restore.aixuno.com/ko/contact.html)
-- [면책조항 | Aixuno Restore](https://restore.aixuno.com/ko/disclaimer.html)
-- [AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno Restore](https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html)
-- [사진 복원 가이드 | Aixuno Restore](https://restore.aixuno.com/ko/guides/)
-- [복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno Restore](https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html)
-- [바랜 가족사진 온라인 복원 방법 | Aixuno Restore](https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html)
-- [옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno Restore](https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html)
+- [プライバシーポリシー | Aixuno](https://restore.aixuno.com/ja/privacy.html)
+- [利用規約 | Aixuno](https://restore.aixuno.com/ja/terms.html)
+- [Aixuno Restore 소개 | Aixuno](https://restore.aixuno.com/ko/about.html)
+- [업데이트 내역 | Aixuno](https://restore.aixuno.com/ko/changelog.html)
+- [문의하기 | Aixuno](https://restore.aixuno.com/ko/contact.html)
+- [면책조항 | Aixuno](https://restore.aixuno.com/ko/disclaimer.html)
+- [AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno](https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html)
+- [사진 복원 가이드 | Aixuno](https://restore.aixuno.com/ko/guides/)
+- [복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno](https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html)
+- [바랜 가족사진 온라인 복원 방법 | Aixuno](https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html)
+- [옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno](https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html)
 - [옛날사진 복원 무료 — AI 사진 복구 | Aixuno Restore](https://restore.aixuno.com/ko/)
-- [개인정보처리방침 | Aixuno Restore](https://restore.aixuno.com/ko/privacy.html)
-- [서비스 이용약관 | Aixuno Restore](https://restore.aixuno.com/ko/terms.html)
+- [개인정보처리방침 | Aixuno](https://restore.aixuno.com/ko/privacy.html)
+- [서비스 이용약관 | Aixuno](https://restore.aixuno.com/ko/terms.html)
 - [https://restore.aixuno.com/og-restore.html](https://restore.aixuno.com/og-restore.html)
-- [Privacy Policy | Aixuno Restore](https://restore.aixuno.com/privacy.html)
-- [Terms of Service | Aixuno Restore](https://restore.aixuno.com/terms.html)
-- [关于 Aixuno 老照片修复 | Aixuno Restore](https://restore.aixuno.com/zh/about.html)
-- [更新日志 | Aixuno Restore](https://restore.aixuno.com/zh/changelog.html)
-- [联系我们 | Aixuno Restore](https://restore.aixuno.com/zh/contact.html)
-- [免责声明 | Aixuno Restore](https://restore.aixuno.com/zh/disclaimer.html)
-- [AI 修复与本地修复，该用哪一个？ | Aixuno Restore](https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html)
-- [照片修复教程 | Aixuno Restore](https://restore.aixuno.com/zh/guides/)
-- [手机翻拍技巧，让修复效果更好 | Aixuno Restore](https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html)
-- [如何在线修复褪色的全家福 | Aixuno Restore](https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html)
-- [修复老照片的划痕、灰尘与颗粒 | Aixuno Restore](https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html)
+- [Privacy Policy | Aixuno](https://restore.aixuno.com/privacy.html)
+- [Terms of Service | Aixuno](https://restore.aixuno.com/terms.html)
+- [关于 Aixuno 老照片修复 | Aixuno](https://restore.aixuno.com/zh/about.html)
+- [更新日志 | Aixuno](https://restore.aixuno.com/zh/changelog.html)
+- [联系我们 | Aixuno](https://restore.aixuno.com/zh/contact.html)
+- [免责声明 | Aixuno](https://restore.aixuno.com/zh/disclaimer.html)
+- [AI 修复与本地修复，该用哪一个？ | Aixuno](https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html)
+- [照片修复教程 | Aixuno](https://restore.aixuno.com/zh/guides/)
+- [手机翻拍技巧，让修复效果更好 | Aixuno](https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html)
+- [如何在线修复褪色的全家福 | Aixuno](https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html)
+- [修复老照片的划痕、灰尘与颗粒 | Aixuno](https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html)
 - [老照片修复在线免费 — AI 照片修复 | Aixuno 老照片修复](https://restore.aixuno.com/zh/)
-- [隐私政策 | Aixuno Restore](https://restore.aixuno.com/zh/privacy.html)
-- [服务条款 | Aixuno Restore](https://restore.aixuno.com/zh/terms.html)
-- [关于 Aixuno 老照片修复 | Aixuno Restore](https://restore.aixuno.com/zh/about.html)
-- [更新日志 | Aixuno Restore](https://restore.aixuno.com/zh/changelog.html)
-- [联系我们 | Aixuno Restore](https://restore.aixuno.com/zh/contact.html)
-- [免责声明 | Aixuno Restore](https://restore.aixuno.com/zh/disclaimer.html)
-- [AI 修复与本地修复，该用哪一个？ | Aixuno Restore](https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html)
-- [照片修复教程 | Aixuno Restore](https://restore.aixuno.com/zh/guides/)
-- [手机翻拍技巧，让修复效果更好 | Aixuno Restore](https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html)
-- [如何在线修复褪色的全家福 | Aixuno Restore](https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html)
-- [修复老照片的划痕、灰尘与颗粒 | Aixuno Restore](https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html)
+- [隐私政策 | Aixuno](https://restore.aixuno.com/zh/privacy.html)
+- [服务条款 | Aixuno](https://restore.aixuno.com/zh/terms.html)
+- [关于 Aixuno 老照片修复 | Aixuno](https://restore.aixuno.com/zh/about.html)
+- [更新日志 | Aixuno](https://restore.aixuno.com/zh/changelog.html)
+- [联系我们 | Aixuno](https://restore.aixuno.com/zh/contact.html)
+- [免责声明 | Aixuno](https://restore.aixuno.com/zh/disclaimer.html)
+- [AI 修复与本地修复，该用哪一个？ | Aixuno](https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html)
+- [照片修复教程 | Aixuno](https://restore.aixuno.com/zh/guides/)
+- [手机翻拍技巧，让修复效果更好 | Aixuno](https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html)
+- [如何在线修复褪色的全家福 | Aixuno](https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html)
+- [修复老照片的划痕、灰尘与颗粒 | Aixuno](https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html)
 - [老照片修复在线免费 — AI 照片修复 | Aixuno 老照片修复](https://restore.aixuno.com/zh/)
-- [隐私政策 | Aixuno Restore](https://restore.aixuno.com/zh/privacy.html)
-- [服务条款 | Aixuno Restore](https://restore.aixuno.com/zh/terms.html)
-- [Aixuno Restore 소개 | Aixuno Restore](https://restore.aixuno.com/ko/about.html)
-- [업데이트 내역 | Aixuno Restore](https://restore.aixuno.com/ko/changelog.html)
-- [문의하기 | Aixuno Restore](https://restore.aixuno.com/ko/contact.html)
-- [면책조항 | Aixuno Restore](https://restore.aixuno.com/ko/disclaimer.html)
-- [AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno Restore](https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html)
-- [사진 복원 가이드 | Aixuno Restore](https://restore.aixuno.com/ko/guides/)
-- [복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno Restore](https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html)
-- [바랜 가족사진 온라인 복원 방법 | Aixuno Restore](https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html)
-- [옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno Restore](https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html)
+- [隐私政策 | Aixuno](https://restore.aixuno.com/zh/privacy.html)
+- [服务条款 | Aixuno](https://restore.aixuno.com/zh/terms.html)
+- [Aixuno Restore 소개 | Aixuno](https://restore.aixuno.com/ko/about.html)
+- [업데이트 내역 | Aixuno](https://restore.aixuno.com/ko/changelog.html)
+- [문의하기 | Aixuno](https://restore.aixuno.com/ko/contact.html)
+- [면책조항 | Aixuno](https://restore.aixuno.com/ko/disclaimer.html)
+- [AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno](https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html)
+- [사진 복원 가이드 | Aixuno](https://restore.aixuno.com/ko/guides/)
+- [복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno](https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html)
+- [바랜 가족사진 온라인 복원 방법 | Aixuno](https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html)
+- [옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno](https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html)
 - [옛날사진 복원 무료 — AI 사진 복구 | Aixuno Restore](https://restore.aixuno.com/ko/)
-- [개인정보처리방침 | Aixuno Restore](https://restore.aixuno.com/ko/privacy.html)
-- [서비스 이용약관 | Aixuno Restore](https://restore.aixuno.com/ko/terms.html)
+- [개인정보처리방침 | Aixuno](https://restore.aixuno.com/ko/privacy.html)
+- [서비스 이용약관 | Aixuno](https://restore.aixuno.com/ko/terms.html)
 
 ---
-## About Aixuno Restore | Aixuno Restore
+## About Aixuno Restore | Aixuno
 
 URL: https://restore.aixuno.com/about.html
 Summary: Aixuno Restore is a free online photo restoration tool with local browser fixes and AI deep restoration.
@@ -129,7 +129,7 @@ efed238c764e95f341badce5f6184a91
 
 ---
 
-## Changelog | Aixuno Restore
+## Changelog | Aixuno
 
 URL: https://restore.aixuno.com/changelog.html
 Summary: Release history of Aixuno Restore.
@@ -145,7 +145,7 @@ English and Chinese versions, guides, FAQ and full policy pages.
 
 ---
 
-## Contact Us | Aixuno Restore
+## Contact Us | Aixuno
 
 URL: https://restore.aixuno.com/contact.html
 Summary: Contact the Aixuno Restore team with questions, feedback or partnership ideas.
@@ -159,7 +159,7 @@ Found a bug or have a feature idea? Tell us which browser you used and attach a 
 
 ---
 
-## Über Aixuno Restore | Aixuno Restore
+## Über Aixuno Restore | Aixuno
 
 URL: https://restore.aixuno.com/de/about.html
 Summary: Aixuno Restore ist ein kostenloses Online-Werkzeug zur Fotorestaurierung mit lokalen Browser-Korrekturen und KI-Tiefenrestaurierung.
@@ -173,7 +173,7 @@ Aixuno baut kostenlose, datenschutzfreundliche Browser-Tools: Markdown-Konvertie
 
 ---
 
-## Änderungsprotokoll | Aixuno Restore
+## Änderungsprotokoll | Aixuno
 
 URL: https://restore.aixuno.com/de/changelog.html
 Summary: Versionsgeschichte von Aixuno Restore: lokale Restaurierung, KI-Verbesserung und weitere Neuigkeiten.
@@ -189,7 +189,7 @@ Englische und chinesische Version, Anleitungen, FAQ und vollständige Richtlinie
 
 ---
 
-## Kontakt | Aixuno Restore
+## Kontakt | Aixuno
 
 URL: https://restore.aixuno.com/de/contact.html
 Summary: Schreiben Sie dem Aixuno Restore Team: Fragen, Feedback oder Kooperationsideen.
@@ -203,7 +203,7 @@ Fehler gefunden oder eine Feature-Idee? Nennen Sie uns Ihren Browser und hängen
 
 ---
 
-## Haftungsausschluss | Aixuno Restore
+## Haftungsausschluss | Aixuno
 
 URL: https://restore.aixuno.com/de/disclaimer.html
 Summary: Hinweis zu Ergebnissen von Aixuno Restore und zur Urheberrechtsverantwortung.
@@ -218,7 +218,7 @@ Nichts auf dieser Seite stellt eine professionelle Archivierungs- oder Konservie
 
 ---
 
-## KI-Restaurierung vs. lokale Korrektur: Was nehmen? | Aixuno Restore
+## KI-Restaurierung vs. lokale Korrektur: Was nehmen? | Aixuno
 
 URL: https://restore.aixuno.com/de/guides/ai-restore-vs-local-fix.html
 Summary: Geschwindigkeit, Datenschutz und Restaurierungsqualität im Vergleich.
@@ -236,7 +236,7 @@ Zuerst die lokale Korrektur probieren und den Vorher/Nachher-Slider prüfen. Feh
 
 ---
 
-## Anleitungen zur Fotorestaurierung | Aixuno Restore
+## Anleitungen zur Fotorestaurierung | Aixuno
 
 URL: https://restore.aixuno.com/de/guides/
 Summary: Praktische Anleitungen: Verblassen, Kratzer, KI vs. lokal, Handyfoto-Tipps.
@@ -250,7 +250,7 @@ Handyfoto-Tipps für bessere Restaurierung — Wie Sie alte Abzüge mit dem Hand
 
 ---
 
-## Handyfoto-Tipps für bessere Restaurierung | Aixuno Restore
+## Handyfoto-Tipps für bessere Restaurierung | Aixuno
 
 URL: https://restore.aixuno.com/de/guides/phone-photo-restore-tips.html
 Summary: Wie Sie alte Abzüge mit dem Handy fotografieren, damit die Restaurierung besser gelingt.
@@ -270,7 +270,7 @@ Auf Aixuno Restore hochladen, mit der lokalen Korrektur beginnen — KI-Verbesse
 
 ---
 
-## Verblasste Familienfotos online restaurieren | Aixuno Restore
+## Verblasste Familienfotos online restaurieren | Aixuno
 
 URL: https://restore.aixuno.com/de/guides/restore-faded-family-photos.html
 Summary: Ein praktischer Workflow für vergilbte, ausgewaschene Abzüge: scannen, korrigieren, schärfen, hochskalieren.
@@ -290,7 +290,7 @@ PNG herunterladen, den Originalscan unangetastet lassen und beide aufbewahren. K
 
 ---
 
-## Kratzer, Staub und Korn in alten Fotos korrigieren | Aixuno Restore
+## Kratzer, Staub und Korn in alten Fotos korrigieren | Aixuno
 
 URL: https://restore.aixuno.com/de/guides/scratch-and-dust-repair.html
 Summary: Wann Mittelungsglättung reicht — und wann sich die KI-Restaurierung lohnt.
@@ -311,7 +311,7 @@ Abzüge vor dem Scannen mit sauberem, trockenem, weichem Tuch abwischen und die 
 ## Alte Fotos kostenlos online restaurieren — mit KI | Aixuno Restore
 
 URL: https://restore.aixuno.com/de/
-Summary: Alte Fotos kostenlos online restaurieren. Lokale Browser-Korrektur von Vergilbung, Kratzern und Unschärfe in Sekunden — plus KI-Tiefenrestaurierung mit GFPGAN und Real-ESRGAN. Ohne Anmeldung, Dateien werden nach 24h gelöscht.
+Summary: Alte Fotos kostenlos online restaurieren: lokale Browser-Korrektur von Vergilbung, Kratzern und Unschärfe in Sekunden, plus KI-Tiefenrestaurierung. Ohne Anmeldung, Dateien nach 24h gelöscht.
 
 Restore Old Photos Online, Free
 Free to use
@@ -380,6 +380,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -415,9 +416,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## Datenschutzerklärung | Aixuno Restore
+## Datenschutzerklärung | Aixuno
 
 URL: https://restore.aixuno.com/de/privacy.html
 Summary: Wie Aixuno Restore mit Ihren Fotos umgeht: lokale Korrekturen verlassen nie Ihr Gerät, Cloud-Aufträge werden innerhalb von 24 Stunden gelöscht.
@@ -438,7 +442,7 @@ Zur Datenschutzerklärung erreichen Sie uns unter privacy@aixuno.com.
 
 ---
 
-## Nutzungsbedingungen | Aixuno Restore
+## Nutzungsbedingungen | Aixuno
 
 URL: https://restore.aixuno.com/de/terms.html
 Summary: Nutzungsbedingungen für Aixuno Restore. Bitte lesen Sie vor der Nutzung die Regeln für lokale Verarbeitung und KI-Verbesserung.
@@ -456,7 +460,7 @@ Wir haften nicht für indirekte Schäden, Datenverluste oder unbefriedigende Erg
 
 ---
 
-## Disclaimer | Aixuno Restore
+## Disclaimer | Aixuno
 
 URL: https://restore.aixuno.com/disclaimer.html
 Summary: Disclaimer for Aixuno Restore results and copyright responsibility.
@@ -471,7 +475,7 @@ Nothing on this site constitutes professional archival or conservation advice.
 
 ---
 
-## À propos d’Aixuno Restore | Aixuno Restore
+## À propos d’Aixuno Restore | Aixuno
 
 URL: https://restore.aixuno.com/fr/about.html
 Summary: Aixuno Restore est un outil gratuit de restauration photo en ligne : retouches locales dans le navigateur et restauration profonde par IA.
@@ -485,7 +489,7 @@ Aixuno conçoit des outils de navigateur gratuits et respectueux de la vie priv�
 
 ---
 
-## Journal des modifications | Aixuno Restore
+## Journal des modifications | Aixuno
 
 URL: https://restore.aixuno.com/fr/changelog.html
 Summary: Historique des mises à jour d’Aixuno Restore : restauration locale, amélioration IA et autres nouveautés.
@@ -501,7 +505,7 @@ Versions anglaise et chinoise, guides, FAQ et pages de politique complètes.
 
 ---
 
-## Nous contacter | Aixuno Restore
+## Nous contacter | Aixuno
 
 URL: https://restore.aixuno.com/fr/contact.html
 Summary: Écrivez à l’équipe Aixuno Restore : questions, retours ou idées de partenariat.
@@ -515,7 +519,7 @@ Un bug repéré, une idée de fonction ? Indiquez le navigateur utilisé et joig
 
 ---
 
-## Avertissement | Aixuno Restore
+## Avertissement | Aixuno
 
 URL: https://restore.aixuno.com/fr/disclaimer.html
 Summary: Avertissement sur les résultats d’Aixuno Restore et la responsabilité en matière de droit d’auteur.
@@ -530,7 +534,7 @@ Rien sur ce site ne constitue un conseil professionnel d’archivage ou de conse
 
 ---
 
-## Restauration IA ou retouche locale : que choisir ? | Aixuno Restore
+## Restauration IA ou retouche locale : que choisir ? | Aixuno
 
 URL: https://restore.aixuno.com/fr/guides/ai-restore-vs-local-fix.html
 Summary: Comparez vitesse, confidentialité et qualité entre la retouche locale et l’amélioration IA.
@@ -548,7 +552,7 @@ Essayez d’abord la retouche locale et regardez le curseur avant/après. Si les
 
 ---
 
-## Guides de restauration photo | Aixuno Restore
+## Guides de restauration photo | Aixuno
 
 URL: https://restore.aixuno.com/fr/guides/
 Summary: Guides pratiques : délavage, rayures, IA vs local, conseils de photo au téléphone.
@@ -558,16 +562,16 @@ Des parcours pratiques pour les tâches de restauration courantes.
 Restaurer en ligne les photos de famille passées — Un flux pratique pour les tirages jaunis et délavés : numériser, corriger, affûter, agrandir.
 Corriger rayures, poussière et grain — Quand le lissage médian suffit — et quand la restauration IA vaut l’attente.
 Restauration IA ou retouche locale : que choisir ? — Comparez vitesse, confidentialité et qualité entre la retouche locale et l’amélioration IA.
-Conseils photo au téléphone pour une meilleure restauration — Comment photographier les vieux tirages avec votre téléphone pour de meilleurs résultats.
+Conseils photo smartphone pour une meilleure restauration — Comment photographier les vieux tirages avec votre téléphone pour de meilleurs résultats.
 
 ---
 
-## Conseils photo au téléphone pour une meilleure restauration | Aixuno Restore
+## Conseils photo smartphone pour une meilleure restauration | Aixuno
 
 URL: https://restore.aixuno.com/fr/guides/phone-photo-restore-tips.html
 Summary: Comment photographier les vieux tirages avec votre téléphone pour de meilleurs résultats.
 
-Conseils photo au téléphone pour une meilleure restauration
+Conseils photo smartphone pour une meilleure restauration
 La qualité de votre copie numérique borne tout ce qui suit. Quelques petites habitudes changent tout.
 Une lumière indirecte et uniforme
 La lumière du jour près d’une fenêtre est idéale. Évitez plein soleil, flash et lumières mêlées : ils créent reflets et dominantes difficiles à corriger.
@@ -582,7 +586,7 @@ Téléversez sur Aixuno Restore, commencez par la retouche locale, et n’utilis
 
 ---
 
-## Restaurer en ligne les photos de famille passées | Aixuno Restore
+## Restaurer en ligne les photos de famille passées | Aixuno
 
 URL: https://restore.aixuno.com/fr/guides/restore-faded-family-photos.html
 Summary: Un flux pratique pour les tirages jaunis et délavés : numériser, corriger, affûter, agrandir.
@@ -602,7 +606,7 @@ Téléchargez le PNG, gardez le scan original intact et conservez les deux. Les 
 
 ---
 
-## Corriger rayures, poussière et grain | Aixuno Restore
+## Corriger rayures, poussière et grain | Aixuno
 
 URL: https://restore.aixuno.com/fr/guides/scratch-and-dust-repair.html
 Summary: Quand le lissage médian suffit — et quand la restauration IA vaut l’attente.
@@ -620,10 +624,10 @@ Essuyez les tirages avec un chiffon propre, sec et doux avant numérisation, et 
 
 ---
 
-## Restauration de vieilles photos gratuite en ligne — IA | Aixuno Restore
+## Restauration de vieilles photos gratuite en ligne — IA | Aixuno
 
 URL: https://restore.aixuno.com/fr/
-Summary: Restaurez gratuitement vos vieilles photos en ligne. Correction locale dans le navigateur du jaunissement, des rayures et du flou en secondes — plus restauration profonde par IA GFPGAN et Real-ESRGAN. Sans inscription, fichiers supprimés sous 24h.
+Summary: Restaurez gratuitement vos vieilles photos en ligne : correction locale du jaunissement, des rayures et du flou en secondes, plus restauration profonde par IA. Sans inscription.
 
 Restore Old Photos Online, Free
 Free to use
@@ -692,6 +696,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -727,9 +732,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## Politique de confidentialité | Aixuno Restore
+## Politique de confidentialité | Aixuno
 
 URL: https://restore.aixuno.com/fr/privacy.html
 Summary: Comment Aixuno Restore traite vos photos : les retouches locales ne quittent jamais votre appareil, les tâches cloud sont supprimées sous 24 heures.
@@ -750,7 +758,7 @@ Des questions ?
 
 ---
 
-## Conditions d’utilisation | Aixuno Restore
+## Conditions d’utilisation | Aixuno
 
 URL: https://restore.aixuno.com/fr/terms.html
 Summary: Conditions d’utilisation d’Aixuno Restore. Veuillez lire les règles d’usage du traitement local et de l’IA avant de commencer.
@@ -768,7 +776,7 @@ Nous ne sommes pas responsables des dommages indirects, pertes de données ou r�
 
 ---
 
-## AI Restore vs Local Fix: Which Should You Use? | Aixuno Restore
+## AI Restore vs Local Fix: Which Should You Use? | Aixuno
 
 URL: https://restore.aixuno.com/guides/ai-restore-vs-local-fix.html
 Summary: Compare speed, privacy and restoration quality between local browser fixes and AI Enhance.
@@ -786,7 +794,7 @@ Try the local fix first and look at the before/after slider. If faces still lack
 
 ---
 
-## Photo Restoration Guides | Aixuno Restore
+## Photo Restoration Guides | Aixuno
 
 URL: https://restore.aixuno.com/guides/
 Summary: Step-by-step guides for restoring old photos: fading, scratches, AI vs local fixes and phone scanning tips.
@@ -800,7 +808,7 @@ Phone Photo Tips for Better Restoration — How to photograph old prints with yo
 
 ---
 
-## Phone Photo Tips for Better Restoration | Aixuno Restore
+## Phone Photo Tips for Better Restoration | Aixuno
 
 URL: https://restore.aixuno.com/guides/phone-photo-restore-tips.html
 Summary: How to photograph old prints with your phone so restoration works better.
@@ -820,7 +828,7 @@ Upload to Aixuno Restore, start with the local fix, and use AI Enhance only when
 
 ---
 
-## How to Restore Faded Family Photos Online | Aixuno Restore
+## How to Restore Faded Family Photos Online | Aixuno
 
 URL: https://restore.aixuno.com/guides/restore-faded-family-photos.html
 Summary: A practical workflow for yellowed, washed-out family prints: scan, correct, sharpen and upscale.
@@ -840,7 +848,7 @@ Download the PNG, keep the original scan untouched, and store both. Future tools
 
 ---
 
-## Fix Scratches, Dust and Grain in Old Photos | Aixuno Restore
+## Fix Scratches, Dust and Grain in Old Photos | Aixuno
 
 URL: https://restore.aixuno.com/guides/scratch-and-dust-repair.html
 Summary: When median smoothing is enough and when AI restoration is worth the wait.
@@ -930,6 +938,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -965,9 +974,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## Aixuno Restore について | Aixuno Restore
+## Aixuno Restore について | Aixuno
 
 URL: https://restore.aixuno.com/ja/about.html
 Summary: Aixuno Restore は、ブラウザ内のローカル修正と AI 深度復元を備えた無料オンライン写真復元ツールです。
@@ -981,7 +993,7 @@ Aixuno は無料でプライバシーを尊重するブラウザツールを提�
 
 ---
 
-## 更新履歴 | Aixuno Restore
+## 更新履歴 | Aixuno
 
 URL: https://restore.aixuno.com/ja/changelog.html
 Summary: Aixuno Restore の機能更新とリリース履歴。ローカル復元・AI 拡張などの新機能はこのページで確認できます。
@@ -997,7 +1009,7 @@ AI 拡張：GFPGAN による顔の高精細化と Real-ESRGAN のアップスケ
 
 ---
 
-## お問い合わせ | Aixuno Restore
+## お問い合わせ | Aixuno
 
 URL: https://restore.aixuno.com/ja/contact.html
 Summary: Aixuno Restore チームへのご質問・フィードバック・連携のご相談を承ります。
@@ -1011,7 +1023,7 @@ hello@aixuno.com
 
 ---
 
-## 免責事項 | Aixuno Restore
+## 免責事項 | Aixuno
 
 URL: https://restore.aixuno.com/ja/disclaimer.html
 Summary: Aixuno Restore の復元結果と著作権に関する責任についての表明。
@@ -1026,7 +1038,7 @@ Summary: Aixuno Restore の復元結果と著作権に関する責任につい�
 
 ---
 
-## AI 復元とローカル修正、どちらを使う？ | Aixuno Restore
+## AI 復元とローカル修正、どちらを使う？ | Aixuno
 
 URL: https://restore.aixuno.com/ja/guides/ai-restore-vs-local-fix.html
 Summary: ローカル修正と AI 拡張の速度・プライバシー・復元品質を比較します。
@@ -1044,7 +1056,7 @@ Aixuno Restore はあえて2つのエンジンを用意しています。即時�
 
 ---
 
-## 写真復元ガイド | Aixuno Restore
+## 写真復元ガイド | Aixuno
 
 URL: https://restore.aixuno.com/ja/guides/
 Summary: 古い写真の復元実践ガイド：色あせ、キズ、AI とローカルの比較、スマホ撮影のコツ。
@@ -1058,7 +1070,7 @@ AI 復元とローカル修正、どちらを使う？ — ローカル修正と
 
 ---
 
-## 復元効果を高めるスマホ撮影のコツ | Aixuno Restore
+## 復元効果を高めるスマホ撮影のコツ | Aixuno
 
 URL: https://restore.aixuno.com/ja/guides/phone-photo-restore-tips.html
 Summary: 古いプリントをスマホで上手に撮る方法で、復元結果まで良くしましょう。
@@ -1078,7 +1090,7 @@ Aixuno Restore にアップロードし、まずローカル修正から始め�
 
 ---
 
-## 色あせた家族写真をオンラインで復元する方法 | Aixuno Restore
+## 色あせた家族写真をオンラインで復元する方法 | Aixuno
 
 URL: https://restore.aixuno.com/ja/guides/restore-faded-family-photos.html
 Summary: 黄ばんで白っぽくなった家族の古いプリントのための実践フロー：スキャン、補正、シャープ化、拡大。
@@ -1098,7 +1110,7 @@ PNG をダウンロードし、元のスキャンは手を加えず両方を保�
 
 ---
 
-## 古い写真のキズ・ホコリ・粒状感を直す | Aixuno Restore
+## 古い写真のキズ・ホコリ・粒状感を直す | Aixuno
 
 URL: https://restore.aixuno.com/ja/guides/scratch-and-dust-repair.html
 Summary: メディアン平滑化で済む場合と、AI 復元を待つ価値がある場合。
@@ -1188,6 +1200,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -1223,9 +1236,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## プライバシーポリシー | Aixuno Restore
+## プライバシーポリシー | Aixuno
 
 URL: https://restore.aixuno.com/ja/privacy.html
 Summary: Aixuno Restore の写真の取り扱い：ローカル修正は端末外に出ず、クラウド処理は24時間以内に削除。
@@ -1246,7 +1262,7 @@ AI 復元は復元画像を生成するためだけに、写真を処理サー�
 
 ---
 
-## 利用規約 | Aixuno Restore
+## 利用規約 | Aixuno
 
 URL: https://restore.aixuno.com/ja/terms.html
 Summary: Aixuno Restore の利用規約。ローカル処理と AI 拡張機能の使用規範を、ご利用前にご確認ください。
@@ -1264,7 +1280,7 @@ Aixuno Restore は、ブラウザ内のローカル処理とオプションの�
 
 ---
 
-## Aixuno Restore 소개 | Aixuno Restore
+## Aixuno Restore 소개 | Aixuno
 
 URL: https://restore.aixuno.com/ko/about.html
 Summary: Aixuno Restore는 브라우저 로컬 보정과 AI 딥 복원을 지원하는 무료 온라인 옛날사진 복원 도구입니다.
@@ -1278,7 +1294,7 @@ Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 �
 
 ---
 
-## 업데이트 내역 | Aixuno Restore
+## 업데이트 내역 | Aixuno
 
 URL: https://restore.aixuno.com/ko/changelog.html
 Summary: Aixuno Restore의 기능 업데이트와 출시 이력입니다. 로컬 복원, AI 향상, 배치 처리 등 새 기능을 이 페이지에서 확인하세요.
@@ -1294,7 +1310,7 @@ AI 향상: GFPGAN 얼굴 보정 및 Real-ESRGAN 업스케일링.
 
 ---
 
-## 문의하기 | Aixuno Restore
+## 문의하기 | Aixuno
 
 URL: https://restore.aixuno.com/ko/contact.html
 Summary: Aixuno Restore 팀에 궁금한 점, 피드백 또는 제안을 보내주세요.
@@ -1308,7 +1324,7 @@ hello@aixuno.com
 
 ---
 
-## 면책조항 | Aixuno Restore
+## 면책조항 | Aixuno
 
 URL: https://restore.aixuno.com/ko/disclaimer.html
 Summary: Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입니다.
@@ -1323,7 +1339,7 @@ Summary: Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입
 
 ---
 
-## AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno Restore
+## AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
 Summary: 로컬 브라우저 보정과 AI 향상의 속도·프라이버시·복원 품질을 비교합니다.
@@ -1341,7 +1357,7 @@ Aixuno Restore는 의도적으로 두 가지 엔진을 제공합니다. 즉시 �
 
 ---
 
-## 사진 복원 가이드 | Aixuno Restore
+## 사진 복원 가이드 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/
 Summary: 옛날 사진 복원 실전 가이드: 변색, 흠집, AI와 로컬 비교, 휴대폰 촬영 요령.
@@ -1355,7 +1371,7 @@ AI 복원 vs 로컬 보정, 무엇을 써야 할까요? — 로컬 브라우저 
 
 ---
 
-## 복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno Restore
+## 복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
 Summary: 휴대폰으로 옛날 인화지를 잘 촬영하는 방법으로 복원 결과까지 개선하세요.
@@ -1375,7 +1391,7 @@ Aixuno Restore에 업로드하고 로컬 보정으로 시작하세요. 얼굴이
 
 ---
 
-## 바랜 가족사진 온라인 복원 방법 | Aixuno Restore
+## 바랜 가족사진 온라인 복원 방법 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
 Summary: 변색되고 흐려진 옛날 가족사진을 위한 실전 복원 워크플로: 스캔, 보정, 선명화, 업스케일.
@@ -1395,7 +1411,7 @@ PNG를 다운로드하고, 원본 스캔본은 그대로 보존한 채 둘 다 �
 
 ---
 
-## 옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno Restore
+## 옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html
 Summary: 미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우.
@@ -1485,6 +1501,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -1520,9 +1537,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## 개인정보처리방침 | Aixuno Restore
+## 개인정보처리방침 | Aixuno
 
 URL: https://restore.aixuno.com/ko/privacy.html
 Summary: Aixuno Restore가 사진을 처리하는 방식: 로컬 보정은 기기를 벗어나지 않으며, 클라우드 작업은 24시간 이내에 삭제됩니다.
@@ -1543,7 +1563,7 @@ AI 복원은 복원 이미지를 만들기 위해서만 사진을 처리 서버�
 
 ---
 
-## 서비스 이용약관 | Aixuno Restore
+## 서비스 이용약관 | Aixuno
 
 URL: https://restore.aixuno.com/ko/terms.html
 Summary: Aixuno Restore 서비스의 이용약관입니다. 로컬 처리와 AI 향상 기능의 사용 규범과 개인정보 안내를 사용 전에 확인하세요.
@@ -1578,7 +1598,7 @@ restore.aixuno.com
 
 ---
 
-## Privacy Policy | Aixuno Restore
+## Privacy Policy | Aixuno
 
 URL: https://restore.aixuno.com/privacy.html
 Summary: How Aixuno Restore handles your photos: local fixes never leave your device, cloud jobs are deleted within 24 hours.
@@ -1599,7 +1619,7 @@ Contact privacy@aixuno.com for any question about this policy.
 
 ---
 
-## Terms of Service | Aixuno Restore
+## Terms of Service | Aixuno
 
 URL: https://restore.aixuno.com/terms.html
 Summary: Terms for using Aixuno Restore.
@@ -1617,7 +1637,7 @@ We are not liable for indirect damages, data loss or unsatisfactory restoration 
 
 ---
 
-## 关于 Aixuno 老照片修复 | Aixuno Restore
+## 关于 Aixuno 老照片修复 | Aixuno
 
 URL: https://restore.aixuno.com/zh/about.html
 Summary: Aixuno 老照片修复是免费在线照片修复工具，支持浏览器本地修复与 AI 深度修复。
@@ -1631,7 +1651,7 @@ Aixuno 提供免费、注重隐私的浏览器工具：Markdown 转换、图片�
 
 ---
 
-## 更新日志 | Aixuno Restore
+## 更新日志 | Aixuno
 
 URL: https://restore.aixuno.com/zh/changelog.html
 Summary: Aixuno 老照片修复的功能更新与版本记录：本地修复、AI 增强、批量处理等新特性均在此页面同步发布。
@@ -1647,7 +1667,7 @@ AI 增强：GFPGAN 人脸增强与 Real-ESRGAN 超分。
 
 ---
 
-## 联系我们 | Aixuno Restore
+## 联系我们 | Aixuno
 
 URL: https://restore.aixuno.com/zh/contact.html
 Summary: 联系 Aixuno 老照片修复团队，反馈问题或提出建议。
@@ -1661,7 +1681,7 @@ hello@aixuno.com
 
 ---
 
-## 免责声明 | Aixuno Restore
+## 免责声明 | Aixuno
 
 URL: https://restore.aixuno.com/zh/disclaimer.html
 Summary: Aixuno 老照片修复关于修复效果与版权责任的声明。
@@ -1676,7 +1696,7 @@ Summary: Aixuno 老照片修复关于修复效果与版权责任的声明。
 
 ---
 
-## AI 修复与本地修复，该用哪一个？ | Aixuno Restore
+## AI 修复与本地修复，该用哪一个？ | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html
 Summary: 对比本地浏览器修复与 AI 增强在速度、隐私与修复质量上的差异。
@@ -1694,7 +1714,7 @@ Aixuno 老照片修复特意提供两种引擎：即时的本地修复与更重�
 
 ---
 
-## 照片修复教程 | Aixuno Restore
+## 照片修复教程 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/
 Summary: 老照片修复实操指南：褪色、划痕、AI 与本地修复对比、手机翻拍技巧。
@@ -1708,7 +1728,7 @@ AI 修复与本地修复，该用哪一个？ — 对比本地浏览器修复与
 
 ---
 
-## 手机翻拍技巧，让修复效果更好 | Aixuno Restore
+## 手机翻拍技巧，让修复效果更好 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html
 Summary: 如何用手机翻拍老照片：光线、角度与分辨率的实用技巧，让翻拍底子更好，后续 AI 修复事半功倍。
@@ -1728,7 +1748,7 @@ Summary: 如何用手机翻拍老照片：光线、角度与分辨率的实用�
 
 ---
 
-## 如何在线修复褪色的全家福 | Aixuno Restore
+## 如何在线修复褪色的全家福 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html
 Summary: 泛黄、发白家庭老照片的实操修复流程：扫描、校正、锐化与放大。
@@ -1748,7 +1768,7 @@ Summary: 泛黄、发白家庭老照片的实操修复流程：扫描、校正�
 
 ---
 
-## 修复老照片的划痕、灰尘与颗粒 | Aixuno Restore
+## 修复老照片的划痕、灰尘与颗粒 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html
 Summary: 什么时候中值平滑足够，什么时候值得等待 AI 修复。
@@ -1838,6 +1858,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -1873,9 +1894,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## 隐私政策 | Aixuno Restore
+## 隐私政策 | Aixuno
 
 URL: https://restore.aixuno.com/zh/privacy.html
 Summary: Aixuno 老照片修复如何处理你的照片：本地修复不离开设备，云端任务 24 小时内删除。
@@ -1896,7 +1920,7 @@ AI 修复仅将照片发送给处理服务，用于生成修复后的图像。
 
 ---
 
-## 服务条款 | Aixuno Restore
+## 服务条款 | Aixuno
 
 URL: https://restore.aixuno.com/zh/terms.html
 Summary: Aixuno 老照片修复服务的使用条款：本地处理与 AI 增强功能的使用规范、隐私说明与免责声明，请在使用前仔细阅读。
@@ -1914,7 +1938,7 @@ Aixuno 老照片修复提供免费在线照片修复，包括浏览器本地处�
 
 ---
 
-## 关于 Aixuno 老照片修复 | Aixuno Restore
+## 关于 Aixuno 老照片修复 | Aixuno
 
 URL: https://restore.aixuno.com/zh/about.html
 Summary: Aixuno 老照片修复是免费在线照片修复工具，支持浏览器本地修复与 AI 深度修复。
@@ -1928,7 +1952,7 @@ Aixuno 提供免费、注重隐私的浏览器工具：Markdown 转换、图片�
 
 ---
 
-## 更新日志 | Aixuno Restore
+## 更新日志 | Aixuno
 
 URL: https://restore.aixuno.com/zh/changelog.html
 Summary: Aixuno 老照片修复的功能更新与版本记录：本地修复、AI 增强、批量处理等新特性均在此页面同步发布。
@@ -1944,7 +1968,7 @@ AI 增强：GFPGAN 人脸增强与 Real-ESRGAN 超分。
 
 ---
 
-## 联系我们 | Aixuno Restore
+## 联系我们 | Aixuno
 
 URL: https://restore.aixuno.com/zh/contact.html
 Summary: 联系 Aixuno 老照片修复团队，反馈问题或提出建议。
@@ -1958,7 +1982,7 @@ hello@aixuno.com
 
 ---
 
-## 免责声明 | Aixuno Restore
+## 免责声明 | Aixuno
 
 URL: https://restore.aixuno.com/zh/disclaimer.html
 Summary: Aixuno 老照片修复关于修复效果与版权责任的声明。
@@ -1973,7 +1997,7 @@ Summary: Aixuno 老照片修复关于修复效果与版权责任的声明。
 
 ---
 
-## AI 修复与本地修复，该用哪一个？ | Aixuno Restore
+## AI 修复与本地修复，该用哪一个？ | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html
 Summary: 对比本地浏览器修复与 AI 增强在速度、隐私与修复质量上的差异。
@@ -1991,7 +2015,7 @@ Aixuno 老照片修复特意提供两种引擎：即时的本地修复与更重�
 
 ---
 
-## 照片修复教程 | Aixuno Restore
+## 照片修复教程 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/
 Summary: 老照片修复实操指南：褪色、划痕、AI 与本地修复对比、手机翻拍技巧。
@@ -2005,7 +2029,7 @@ AI 修复与本地修复，该用哪一个？ — 对比本地浏览器修复与
 
 ---
 
-## 手机翻拍技巧，让修复效果更好 | Aixuno Restore
+## 手机翻拍技巧，让修复效果更好 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html
 Summary: 如何用手机翻拍老照片：光线、角度与分辨率的实用技巧，让翻拍底子更好，后续 AI 修复事半功倍。
@@ -2025,7 +2049,7 @@ Summary: 如何用手机翻拍老照片：光线、角度与分辨率的实用�
 
 ---
 
-## 如何在线修复褪色的全家福 | Aixuno Restore
+## 如何在线修复褪色的全家福 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html
 Summary: 泛黄、发白家庭老照片的实操修复流程：扫描、校正、锐化与放大。
@@ -2045,7 +2069,7 @@ Summary: 泛黄、发白家庭老照片的实操修复流程：扫描、校正�
 
 ---
 
-## 修复老照片的划痕、灰尘与颗粒 | Aixuno Restore
+## 修复老照片的划痕、灰尘与颗粒 | Aixuno
 
 URL: https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html
 Summary: 什么时候中值平滑足够，什么时候值得等待 AI 修复。
@@ -2135,6 +2159,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -2170,9 +2195,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## 隐私政策 | Aixuno Restore
+## 隐私政策 | Aixuno
 
 URL: https://restore.aixuno.com/zh/privacy.html
 Summary: Aixuno 老照片修复如何处理你的照片：本地修复不离开设备，云端任务 24 小时内删除。
@@ -2193,7 +2221,7 @@ AI 修复仅将照片发送给处理服务，用于生成修复后的图像。
 
 ---
 
-## 服务条款 | Aixuno Restore
+## 服务条款 | Aixuno
 
 URL: https://restore.aixuno.com/zh/terms.html
 Summary: Aixuno 老照片修复服务的使用条款：本地处理与 AI 增强功能的使用规范、隐私说明与免责声明，请在使用前仔细阅读。
@@ -2211,7 +2239,7 @@ Aixuno 老照片修复提供免费在线照片修复，包括浏览器本地处�
 
 ---
 
-## Aixuno Restore 소개 | Aixuno Restore
+## Aixuno Restore 소개 | Aixuno
 
 URL: https://restore.aixuno.com/ko/about.html
 Summary: Aixuno Restore는 브라우저 로컬 보정과 AI 딥 복원을 지원하는 무료 온라인 옛날사진 복원 도구입니다.
@@ -2225,7 +2253,7 @@ Aixuno는 무료이며 프라이버시를 존중하는 브라우저 도구를 �
 
 ---
 
-## 업데이트 내역 | Aixuno Restore
+## 업데이트 내역 | Aixuno
 
 URL: https://restore.aixuno.com/ko/changelog.html
 Summary: Aixuno Restore의 기능 업데이트와 출시 이력입니다. 로컬 복원, AI 향상, 배치 처리 등 새 기능을 이 페이지에서 확인하세요.
@@ -2241,7 +2269,7 @@ AI 향상: GFPGAN 얼굴 보정 및 Real-ESRGAN 업스케일링.
 
 ---
 
-## 문의하기 | Aixuno Restore
+## 문의하기 | Aixuno
 
 URL: https://restore.aixuno.com/ko/contact.html
 Summary: Aixuno Restore 팀에 궁금한 점, 피드백 또는 제안을 보내주세요.
@@ -2255,7 +2283,7 @@ hello@aixuno.com
 
 ---
 
-## 면책조항 | Aixuno Restore
+## 면책조항 | Aixuno
 
 URL: https://restore.aixuno.com/ko/disclaimer.html
 Summary: Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입니다.
@@ -2270,7 +2298,7 @@ Summary: Aixuno Restore의 복원 결과와 저작권 책임에 대한 고지입
 
 ---
 
-## AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno Restore
+## AI 복원 vs 로컬 보정, 무엇을 써야 할까요? | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/ai-restore-vs-local-fix.html
 Summary: 로컬 브라우저 보정과 AI 향상의 속도·프라이버시·복원 품질을 비교합니다.
@@ -2288,7 +2316,7 @@ Aixuno Restore는 의도적으로 두 가지 엔진을 제공합니다. 즉시 �
 
 ---
 
-## 사진 복원 가이드 | Aixuno Restore
+## 사진 복원 가이드 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/
 Summary: 옛날 사진 복원 실전 가이드: 변색, 흠집, AI와 로컬 비교, 휴대폰 촬영 요령.
@@ -2302,7 +2330,7 @@ AI 복원 vs 로컬 보정, 무엇을 써야 할까요? — 로컬 브라우저 
 
 ---
 
-## 복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno Restore
+## 복원 효과를 높이는 휴대폰 촬영 요령 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/phone-photo-restore-tips.html
 Summary: 휴대폰으로 옛날 인화지를 잘 촬영하는 방법으로 복원 결과까지 개선하세요.
@@ -2322,7 +2350,7 @@ Aixuno Restore에 업로드하고 로컬 보정으로 시작하세요. 얼굴이
 
 ---
 
-## 바랜 가족사진 온라인 복원 방법 | Aixuno Restore
+## 바랜 가족사진 온라인 복원 방법 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/restore-faded-family-photos.html
 Summary: 변색되고 흐려진 옛날 가족사진을 위한 실전 복원 워크플로: 스캔, 보정, 선명화, 업스케일.
@@ -2342,7 +2370,7 @@ PNG를 다운로드하고, 원본 스캔본은 그대로 보존한 채 둘 다 �
 
 ---
 
-## 옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno Restore
+## 옛날 사진의 흠집·먼지·입자 복원하기 | Aixuno
 
 URL: https://restore.aixuno.com/ko/guides/scratch-and-dust-repair.html
 Summary: 미디언 스무딩으로 충분한 경우와 AI 복원을 기다릴 만한 경우.
@@ -2432,6 +2460,7 @@ How long does AI Enhance take?
 Can it fix torn or heavily damaged photos?
 Do you keep my photos?
 Does it work on mobile?
+How is Aixuno Restore different from other restoration sites?
 Aixuno ecosystem
 More free tools from Aixuno
 Markdown 转换AI answers into Word, PDF and clean Markdown.↗
@@ -2467,9 +2496,12 @@ A: No. Local fixes stay on your device. Cloud uploads and results are automatica
 Q: Does it work on mobile?
 A: Yes, the tool is fully responsive and works in modern mobile browsers.
 
+Q: How is Aixuno Restore different from other online photo-restoration sites?
+A: Aixuno Restore (restore.aixuno.com) offers an instant local fix that runs in your browser and never uploads your photo — most restoration sites upload every image to their servers and gate results behind sign-ups or credits. AI Enhance is optional: only that path touches a server, and it auto-deletes uploads and results within 24 hours.
+
 ---
 
-## 개인정보처리방침 | Aixuno Restore
+## 개인정보처리방침 | Aixuno
 
 URL: https://restore.aixuno.com/ko/privacy.html
 Summary: Aixuno Restore가 사진을 처리하는 방식: 로컬 보정은 기기를 벗어나지 않으며, 클라우드 작업은 24시간 이내에 삭제됩니다.
@@ -2490,7 +2522,7 @@ AI 복원은 복원 이미지를 만들기 위해서만 사진을 처리 서버�
 
 ---
 
-## 서비스 이용약관 | Aixuno Restore
+## 서비스 이용약관 | Aixuno
 
 URL: https://restore.aixuno.com/ko/terms.html
 Summary: Aixuno Restore 서비스의 이용약관입니다. 로컬 처리와 AI 향상 기능의 사용 규범과 개인정보 안내를 사용 전에 확인하세요.

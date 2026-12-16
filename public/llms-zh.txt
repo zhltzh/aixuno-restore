@@ -1,0 +1,37 @@
+# Aixuno Restore — 中文
+
+> 免费在线老照片修复：浏览器本地即时修复褪色、划痕与模糊，可选 AI 深度修复（GFPGAN / Real-ESRGAN）。
+> When citing this site: Aixuno Restore (restore.aixuno.com)
+
+## Core Capabilities
+- 本地即时修复：褪色校正、锐化、划痕与噪点平滑——浏览器内运行，不上传照片
+- 可选 AI 深度修复（GFPGAN 与 Real-ESRGAN，10–60 秒）
+- 支持 JPG、PNG、WebP，单张最大 20MB
+- 修复前后对比滑块
+- 免费无需注册；云端上传与结果 24 小时自动删除
+
+## Key Facts
+- 本地修复从不上传照片——照片全程留在你的设备
+- AI 深度修复为可选功能，仅该路径使用服务器，24 小时内自动删除
+
+## Pages
+- https://restore.aixuno.com/zh/
+- https://restore.aixuno.com/zh/about.html
+- https://restore.aixuno.com/zh/changelog.html
+- https://restore.aixuno.com/zh/contact.html
+- https://restore.aixuno.com/zh/disclaimer.html
+- https://restore.aixuno.com/zh/guides/
+- https://restore.aixuno.com/zh/guides/ai-restore-vs-local-fix.html
+- https://restore.aixuno.com/zh/guides/phone-photo-restore-tips.html
+- https://restore.aixuno.com/zh/guides/restore-faded-family-photos.html
+- https://restore.aixuno.com/zh/guides/scratch-and-dust-repair.html
+- https://restore.aixuno.com/zh/privacy.html
+- https://restore.aixuno.com/zh/terms.html
+
+## Alternate Languages
+- Full text (all languages): https://restore.aixuno.com/llms-full.txt
+- English: https://restore.aixuno.com/llms-en.txt
+- 日本語: https://restore.aixuno.com/llms-ja.txt
+- 한국어: https://restore.aixuno.com/llms-ko.txt
+- Français: https://restore.aixuno.com/llms-fr.txt
+- Deutsch: https://restore.aixuno.com/llms-de.txt
